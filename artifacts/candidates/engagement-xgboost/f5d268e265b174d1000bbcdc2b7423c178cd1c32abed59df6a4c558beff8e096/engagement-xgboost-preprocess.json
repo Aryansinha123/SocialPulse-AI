@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "features_in_order": [
+    "duration_log_seconds",
+    "hour_cos",
+    "hour_sin",
+    "surface=0",
+    "surface=1",
+    "surface=10",
+    "surface=11",
+    "surface=12",
+    "surface=13",
+    "surface=14",
+    "surface=2",
+    "surface=3",
+    "surface=4",
+    "surface=5",
+    "surface=6",
+    "surface=7",
+    "surface=8",
+    "surface=9"
+  ],
+  "input_fields": {
+    "duration_ms": {
+      "min": 1,
+      "max": 86400000
+    },
+    "tab": {
+      "min": 0,
+      "max": 14
+    },
+    "time_ms": {
+      "min": 946684800000,
+      "max": 4102444799999
+    }
+  },
+  "input_types": "strict integer; unknown fields rejected",
+  "vectorizer": "DictVectorizer sorted feature order",
+  "dense_model_input": true,
+  "dtype": "float32",
+  "missing_category_behavior": "all category slots zero",
+  "numerical_transforms": {
+    "duration_log_seconds": "log1p(duration_ms/1000)",
+    "hour_sin": "sin(2*pi*(local_hour*60+local_minute)/1440)",
+    "hour_cos": "cos(2*pi*(local_hour*60+local_minute)/1440)"
+  },
+  "fixed_utc_offset_minutes": 480,
+  "tab_to_zero_based_index": {
+    "0": 3,
+    "1": 4,
+    "2": 10,
+    "3": 11,
+    "4": 12,
+    "5": 13,
+    "6": 14,
+    "7": 15,
+    "8": 16,
+    "9": 17,
+    "10": 5,
+    "11": 6,
+    "12": 7,
+    "13": 8,
+    "14": 9
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1"
+  }
+}

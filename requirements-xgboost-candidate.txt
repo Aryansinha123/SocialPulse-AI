@@ -1,0 +1,4 @@
+-r requirements-api.lock.txt
+numpy==2.3.5
+scipy==1.16.3
+xgboost==3.2.0

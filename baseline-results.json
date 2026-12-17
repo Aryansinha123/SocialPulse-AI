@@ -1,0 +1,71 @@
+{
+  "archive": "data\\raw\\kuairand-pure\\KuaiRand-Pure.tar.gz",
+  "archive_md5": "0820331067a3784d9691136f772b35a7",
+  "archive_bytes": 47432272,
+  "interaction_file": "log_standard_4_22_to_5_08_pure.csv",
+  "columns": [
+    "user_id",
+    "video_id",
+    "date",
+    "hourmin",
+    "time_ms",
+    "is_click",
+    "is_like",
+    "is_follow",
+    "is_comment",
+    "is_forward",
+    "is_hate",
+    "long_view",
+    "play_time_ms",
+    "duration_ms",
+    "profile_stay_time",
+    "comment_stay_time",
+    "is_profile_enter",
+    "is_rand",
+    "tab"
+  ],
+  "first_timestamp": "2022-04-21T22:52:47.170000+08:00",
+  "last_timestamp": "2022-05-08T23:52:10.564000+08:00",
+  "holdout_date": "2022-05-08",
+  "days_with_labels": 18,
+  "invalid_labels_skipped": 0,
+  "source_date_disagreements": 2716,
+  "all": {
+    "rows": 295497,
+    "long_view_0": 202894,
+    "long_view_1": 92603,
+    "positive_rate": 0.313381
+  },
+  "train": {
+    "rows": 279916,
+    "long_view_0": 192346,
+    "long_view_1": 87570,
+    "positive_rate": 0.312844
+  },
+  "holdout": {
+    "rows": 15581,
+    "long_view_0": 10548,
+    "long_view_1": 5033,
+    "positive_rate": 0.323022
+  },
+  "baseline": {
+    "sampled_train_rows": 60000,
+    "holdout_rows": 15581,
+    "seed": 42,
+    "features": [
+      "video duration",
+      "recommendation tab",
+      "time of day"
+    ],
+    "constant_training_rate": {
+      "log_loss": 0.629366,
+      "roc_auc": 0.5,
+      "average_precision": 0.323022
+    },
+    "logistic_regression": {
+      "log_loss": 0.598883,
+      "roc_auc": 0.598636,
+      "average_precision": 0.378524
+    }
+  }
+}

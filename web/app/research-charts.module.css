@@ -1,0 +1,23 @@
+.chart{--chart-ink:var(--text,#14273b);--chart-muted:var(--text-secondary,#425b72);--chart-accent:#0a695e;--chart-grid:#d5e2ea;--chart-selected:#e8f5f1;margin:1rem 0;padding:clamp(12px,3vw,20px);border:1px solid var(--chart-grid);border-radius:14px;color:var(--chart-ink)}
+.chart figcaption strong{font-size:1.05rem}
+.chart figcaption p,.note{font-size:.88rem;color:var(--chart-muted);margin:.45rem 0 .85rem}
+.rows{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.row{min-width:0;padding:.55rem .65rem;border-radius:8px;border:1px solid transparent}
+.row[data-selected]{background:var(--chart-selected);border-color:var(--chart-grid)}
+.header,.details{display:flex;align-items:baseline;flex-wrap:wrap;gap:.15rem .7rem}
+.details{color:var(--chart-muted);font-size:.83rem;margin-top:.25rem}
+.details span+span,.details strong~span{border-inline-start:1px solid var(--chart-grid);padding-inline-start:.5rem}
+.badge{display:inline-block;font-size:.72rem;font-weight:650;color:var(--chart-accent)}
+.rate{font-weight:750;color:var(--chart-accent);margin-inline-start:auto}
+.track,.axis{position:relative;margin-inline:.43rem}
+.axis{height:1.2rem;margin-inline:1.06rem;color:var(--chart-muted);font-size:.7rem;font-variant-numeric:tabular-nums}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.track{height:23px;margin-block:.25rem}
+.tick,.zero{position:absolute;width:1px;background:var(--chart-grid);inset-block:0}
+.zero{width:2px;background:var(--chart-muted)}
+.interval{height:3px;top:10px;background:var(--chart-accent);position:absolute}
+.interval::before,.interval::after{content:"";position:absolute;top:-3px;height:9px;width:2px;background:var(--chart-accent)}
+.interval::before{left:0}.interval::after{right:0}
+.dot{position:absolute;top:11.5px;transform:translate(-50%,-50%);height:10px;width:10px;border-radius:50%;background:var(--chart-accent)}
+.bar{position:absolute;left:0;top:5px;bottom:5px;background:var(--chart-accent);border-radius:0 4px 4px 0}
+.note{margin-bottom:0}

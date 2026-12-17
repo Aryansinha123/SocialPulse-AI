@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "benchmark": "kuairand_engagement_xgboost_v1",
+  "metrics": {
+    "constant_training_rate": {
+      "log_loss": 0.6293656638030385,
+      "roc_auc": 0.5,
+      "average_precision": 0.32302162890700215
+    },
+    "logistic_regression": {
+      "log_loss": 0.5989303189119954,
+      "roc_auc": 0.5982408123826809,
+      "average_precision": 0.37798979983040815
+    },
+    "xgboost": {
+      "log_loss": 0.591400987661456,
+      "roc_auc": 0.6381257703706165,
+      "average_precision": 0.4193934384119415
+    }
+  }
+}

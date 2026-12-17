@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "dataset": "KuaiRand-Pure",
+  "timezone": "Asia/Shanghai",
+  "source_logs": [
+    "log_standard_4_08_to_4_21_pure.csv",
+    "log_standard_4_22_to_5_08_pure.csv"
+  ],
+  "holdout_date": "2022-05-08",
+  "training_viewers": 27057,
+  "selection": {
+    "k": 2,
+    "seed": 42,
+    "training_probe_rows": 2000,
+    "silhouette": 0.21951288679375933,
+    "minimum_pairwise_ari": 0.9798701412598694
+  },
+  "segments": [
+    {
+      "segment_id": "segment-1",
+      "train_viewers": 9307,
+      "training_mean_features": {
+        "count": 14.753948640807995,
+        "active_days": 6.744278500053723,
+        "avg_watch_seconds": 40.112148064670926,
+        "long_view_rate": 0.48060661200637783,
+        "share_0": 0.08080227105649937,
+        "share_1": 0.20328184170785168,
+        "share_2": 0.29592140838476777,
+        "share_3": 0.41999447885088126
+      },
+      "holdout_returning_viewers": 1641,
+      "holdout_interactions": 2650,
+      "holdout_long_views": 1143,
+      "holdout_long_view_rate": 0.4313207547169811
+    },
+    {
+      "segment_id": "segment-2",
+      "train_viewers": 17750,
+      "training_mean_features": {
+        "count": 72.32185915492958,
+        "active_days": 15.702929577464788,
+        "avg_watch_seconds": 21.854237352403832,
+        "long_view_rate": 0.3178284433525094,
+        "share_0": 0.09107287393579097,
+        "share_1": 0.21525077929475822,
+        "share_2": 0.30928131696291494,
+        "share_3": 0.38439502980653584
+      },
+      "holdout_returning_viewers": 6776,
+      "holdout_interactions": 12902,
+      "holdout_long_views": 3878,
+      "holdout_long_view_rate": 0.3005735544876763
+    }
+  ]
+}

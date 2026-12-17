@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "model_name": "kuairand_logistic_regression",
+  "model_sha256": "7f8ebd7123e888078f26fde74a6942d91bc63ac8b88af7026a9ad763339f768c",
+  "dataset": "KuaiRand-Pure",
+  "archive_md5": "0820331067a3784d9691136f772b35a7",
+  "interaction_file": "log_standard_4_22_to_5_08_pure.csv",
+  "holdout_day": "2022-05-08",
+  "holdout_rows": 15581,
+  "sampled_train_rows": 60000,
+  "seed": 42,
+  "sklearn_version": "1.6.1",
+  "metrics": {
+    "constant_training_rate": {
+      "log_loss": 0.6293656638030385,
+      "roc_auc": 0.5,
+      "average_precision": 0.32302162890700215
+    },
+    "logistic_regression": {
+      "log_loss": 0.5988841976925203,
+      "roc_auc": 0.598494880696768,
+      "average_precision": 0.37834164648451474
+    }
+  },
+  "trained_at_utc": "2026-12-15T10:09:44.258254+00:00"
+}

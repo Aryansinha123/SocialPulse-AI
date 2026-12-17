@@ -1,0 +1,4 @@
+*.pdf binary
+
+# Preserve exact manifest-linked release bytes on every platform.
+artifacts/**/*.json -text

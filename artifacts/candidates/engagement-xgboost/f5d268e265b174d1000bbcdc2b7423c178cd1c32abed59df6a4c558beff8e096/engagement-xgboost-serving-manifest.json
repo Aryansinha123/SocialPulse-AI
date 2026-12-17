@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "bundle": "kuairand_long_view_xgboost_serving_v1",
+  "model_format": "native XGBoost JSON (not pickle)",
+  "target": "long_view",
+  "class_order": [
+    0,
+    1
+  ],
+  "identity": {
+    "dataset": "KuaiRand-Pure",
+    "archive_sha256": "c814bf6f3624c0cfae83c57de3df26b2ed206e5c57bab4c4dcbfabbabe20cbf0",
+    "archive_md5": "0820331067a3784d9691136f772b35a7",
+    "archive_bytes": 47432272,
+    "interaction_file": "log_standard_4_22_to_5_08_pure.csv",
+    "holdout_timezone": "UTC+08:00",
+    "holdout_day": "2022-05-08",
+    "holdout_rows": 15581,
+    "eligible_train_rows": 279916,
+    "sampled_train_rows": 60000,
+    "sampling": "stream_order_seeded_reservoir_v1",
+    "seed": 42,
+    "train_fingerprint": "ea70787da117fff9db550e581986d3d1ea08fac2f92be7efbf18f42052a09e02",
+    "holdout_fingerprint": "4fe6e6639f7de6300d53b1b620da05618f5ee2e2efe6cedfa3f596c2f81472c6"
+  },
+  "training_config": {
+    "n_estimators": 180,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "min_child_weight": 10,
+    "reg_lambda": 1.0,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "n_jobs": 2,
+    "random_state": 42
+  },
+  "holdout_metrics": {
+    "log_loss": 0.591400987661456,
+    "roc_auc": 0.6381257703706165,
+    "average_precision": 0.4193934384119415
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1"
+  },
+  "files": {
+    "engagement-xgboost-model.json": {
+      "sha256": "76b56a20f3633dc04377ead02a4d38ba4d2a855e7204ab653d4e9241dffcf43b",
+      "bytes": 197410
+    },
+    "engagement-xgboost-preprocess.json": {
+      "sha256": "cee0c2c6861c0ebfc93d694e8e6cf6b3fc927b73326f02d561ae804d1abbd736",
+      "bytes": 1385
+    },
+    "engagement-xgboost-parity.json": {
+      "sha256": "668c7b694427a9c068f3e183d484a3368df55af75598ffdf47ff7a424fe914a6",
+      "bytes": 1535
+    }
+  },
+  "trained_at_utc": "2026-12-16T06:57:48.852065+00:00"
+}

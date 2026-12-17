@@ -1,0 +1,727 @@
+track,run,split,group,metric,value,unit,support,source
+engagement,Historical recorded benchmark,2022-05-08 holdout,constant_training_rate,log_loss,0.629366,,15581,baseline-results.json
+engagement,Historical recorded benchmark,2022-05-08 holdout,constant_training_rate,roc_auc,0.5,fraction,15581,baseline-results.json
+engagement,Historical recorded benchmark,2022-05-08 holdout,constant_training_rate,average_precision,0.323022,fraction,15581,baseline-results.json
+engagement,Historical recorded benchmark,2022-05-08 holdout,logistic_regression,log_loss,0.598883,,15581,baseline-results.json
+engagement,Historical recorded benchmark,2022-05-08 holdout,logistic_regression,roc_auc,0.598636,fraction,15581,baseline-results.json
+engagement,Historical recorded benchmark,2022-05-08 holdout,logistic_regression,average_precision,0.378524,fraction,15581,baseline-results.json
+engagement,Historical recorded benchmark,2022-05-08 holdout,,holdout_interactions,15581,interactions,,baseline-results.json
+engagement,Historical recorded benchmark,earlier training,,sampled_train_interactions,60000,interactions,,baseline-results.json
+engagement,Historical recorded benchmark,2022-05-08 holdout,logistic_vs_constant,relative_log_loss_reduction,0.04843445626233378,fraction,15581,baseline-results.json
+engagement,Serving logistic export,2022-05-08 holdout,constant_training_rate,log_loss,0.6293656638030385,,15581,artifacts/engagement/engagement-manifest.json
+engagement,Serving logistic export,2022-05-08 holdout,constant_training_rate,roc_auc,0.5,fraction,15581,artifacts/engagement/engagement-manifest.json
+engagement,Serving logistic export,2022-05-08 holdout,constant_training_rate,average_precision,0.32302162890700215,fraction,15581,artifacts/engagement/engagement-manifest.json
+engagement,Serving logistic export,2022-05-08 holdout,logistic_regression,log_loss,0.5988841976925203,,15581,artifacts/engagement/engagement-manifest.json
+engagement,Serving logistic export,2022-05-08 holdout,logistic_regression,roc_auc,0.598494880696768,fraction,15581,artifacts/engagement/engagement-manifest.json
+engagement,Serving logistic export,2022-05-08 holdout,logistic_regression,average_precision,0.37834164648451474,fraction,15581,artifacts/engagement/engagement-manifest.json
+engagement,Serving logistic export,2022-05-08 holdout,,holdout_interactions,15581,interactions,,artifacts/engagement/engagement-manifest.json
+engagement,Serving logistic export,earlier training,,sampled_train_interactions,60000,interactions,,artifacts/engagement/engagement-manifest.json
+engagement,Serving logistic export,2022-05-08 holdout,logistic_vs_constant,relative_log_loss_reduction,0.04843204493605391,fraction,15581,artifacts/engagement/engagement-manifest.json
+engagement,Paired XGBoost,2022-05-08 holdout,constant_training_rate,log_loss,0.6293656638030385,,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,constant_training_rate,roc_auc,0.5,fraction,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,constant_training_rate,average_precision,0.32302162890700215,fraction,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,logistic_regression,log_loss,0.5989303189119954,,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,logistic_regression,roc_auc,0.5982408123826809,fraction,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,logistic_regression,average_precision,0.37798979983040815,fraction,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,xgboost,log_loss,0.591400987661456,,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,xgboost,roc_auc,0.6381257703706165,fraction,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,xgboost,average_precision,0.4193934384119415,fraction,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,,holdout_interactions,15581,interactions,,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,earlier training,,sampled_train_interactions,60000,interactions,,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired XGBoost,2022-05-08 holdout,logistic_vs_constant,relative_log_loss_reduction,0.048358762864711746,fraction,15581,artifacts/engagement-xgboost/engagement-xgboost-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,constant_training_rate,log_loss,0.6293656638030385,,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,constant_training_rate,roc_auc,0.5,fraction,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,constant_training_rate,average_precision,0.32302162890700215,fraction,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,logistic_regression,log_loss,0.5989303189119954,,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,logistic_regression,roc_auc,0.5982408123826809,fraction,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,logistic_regression,average_precision,0.37798979983040815,fraction,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,fm,log_loss,0.5979341321699397,,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,fm,roc_auc,0.605725514599472,fraction,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,fm,average_precision,0.39205650960291666,fraction,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,deepfm,log_loss,0.5920939953513287,,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,deepfm,roc_auc,0.6302090691387543,fraction,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,deepfm,average_precision,0.41370050501041256,fraction,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,,holdout_interactions,15581,interactions,,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,earlier training,,sampled_train_interactions,60000,interactions,,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+engagement,Paired DeepFM/FM,2022-05-08 holdout,logistic_vs_constant,relative_log_loss_reduction,0.048358762864711746,fraction,15581,artifacts/engagement-deepfm/engagement-deepfm-metrics.json
+uplift,Installed logistic uplift,validation,split,rows,37500,rows,37500,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,validation,split,visit_rate,0.04805333333333334,fraction,37500,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,validation,split,treatment_rate,0.85,fraction,37500,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,validation,expected_random_targeting,auuc,0.005050980392156997,,37500,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,validation,expected_random_targeting,qini,0.0,,37500,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,validation,logistic_t_learner,auuc,0.011458189106753988,,37500,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,validation,logistic_t_learner,qini,0.006407208714596991,,37500,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,test,split,rows,50000,rows,50000,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,test,split,visit_rate,0.04584,fraction,50000,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,test,split,treatment_rate,0.85,fraction,50000,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,test,expected_random_targeting,auuc,0.0028862745098040404,,50000,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,test,expected_random_targeting,qini,0.0,,50000,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,test,logistic_t_learner,auuc,0.005799098039215832,,50000,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Installed logistic uplift,test,logistic_t_learner,qini,0.0029128235294117915,,50000,artifacts/uplift/criteo-uplift-metrics.json
+uplift,Paired uplift run,validation,split,rows,37500,rows,37500,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,validation,split,visit_rate,0.04805333333333334,fraction,37500,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,validation,split,treatment_rate,0.85,fraction,37500,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,validation,expected_random_targeting,auuc,0.005050980392156864,,37500,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,validation,expected_random_targeting,qini,0.0,,37500,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,validation,logistic_t_learner,auuc,0.011458189106753988,,37500,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,validation,logistic_t_learner,qini,0.006407208714597124,,37500,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,validation,xgboost_t_learner,auuc,0.012910407668845485,,37500,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,validation,xgboost_t_learner,qini,0.00785942727668862,,37500,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,test,split,rows,50000,rows,50000,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,test,split,visit_rate,0.04584,fraction,50000,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,test,split,treatment_rate,0.85,fraction,50000,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,test,expected_random_targeting,auuc,0.002886274509803926,,50000,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,test,expected_random_targeting,qini,0.0,,50000,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,test,logistic_t_learner,auuc,0.005799098039215832,,50000,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,test,logistic_t_learner,qini,0.002912823529411906,,50000,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,test,xgboost_t_learner,auuc,0.004869990274509989,,50000,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+uplift,Paired uplift run,test,xgboost_t_learner,qini,0.001983715764706063,,50000,artifacts/criteo-xgboost-uplift/criteo-xgboost-uplift-metrics.json
+behaviour,standard logs,all,summary,interactions,1436609,,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,summary,long_views,476724,,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,summary,long_view_rate,0.331839769902597,fraction,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,summary,first_date,2022-04-09,,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,summary,last_date,2022-05-08,,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,action_totals,long_view,476724,events,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,action_totals,is_like,26546,events,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,action_totals,is_comment,3657,events,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,action_totals,is_forward,1382,events,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,action_totals,is_follow,1543,events,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,action_totals,is_hate,710,events,1436609,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,log_standard_4_08_to_4_21_pure.csv,interactions,1141112,events,,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,all,log_standard_4_22_to_5_08_pure.csv,interactions,295497,events,,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-09,interactions,54295,events,54295,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-09,long_views,18203,events,54295,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-09,long_view_rate,0.3352610737636983,fraction,54295,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-10,interactions,228109,events,228109,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-10,long_views,77811,events,228109,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-10,long_view_rate,0.3411132397231148,fraction,228109,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-11,interactions,278868,events,278868,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-11,long_views,92829,events,278868,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-11,long_view_rate,0.33287792073669265,fraction,278868,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-12,interactions,165085,events,165085,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-12,long_views,54841,events,165085,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-12,long_view_rate,0.33219856437592754,fraction,165085,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-13,interactions,94463,events,94463,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-13,long_views,29970,events,94463,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-13,long_view_rate,0.3172670781152409,fraction,94463,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-14,interactions,71053,events,71053,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-14,long_views,22715,events,71053,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-14,long_view_rate,0.3196909349358929,fraction,71053,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-15,interactions,59080,events,59080,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-15,long_views,21484,events,59080,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-15,long_view_rate,0.36364251861882196,fraction,59080,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-16,interactions,60714,events,60714,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-16,long_views,22893,events,60714,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-16,long_view_rate,0.3770629508844747,fraction,60714,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-17,interactions,43808,events,43808,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-17,long_views,15948,events,43808,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-17,long_view_rate,0.36404309715120525,fraction,43808,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-18,interactions,24500,events,24500,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-18,long_views,8104,events,24500,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-18,long_view_rate,0.33077551020408164,fraction,24500,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-19,interactions,20445,events,20445,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-19,long_views,6590,events,20445,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-19,long_view_rate,0.322328197603326,fraction,20445,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-20,interactions,20866,events,20866,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-20,long_views,6503,events,20866,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-20,long_view_rate,0.31165532445126043,fraction,20866,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-21,interactions,20014,events,20014,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-21,long_views,6298,events,20014,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-21,long_view_rate,0.31467972419306484,fraction,20014,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-22,interactions,22374,events,22374,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-22,long_views,7110,events,22374,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-22,long_view_rate,0.3177795655671762,fraction,22374,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-23,interactions,26544,events,26544,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-23,long_views,8989,events,26544,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-23,long_view_rate,0.3386452682338758,fraction,26544,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-24,interactions,18203,events,18203,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-24,long_views,5512,events,18203,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-24,long_view_rate,0.30280722957754214,fraction,18203,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-25,interactions,14898,events,14898,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-25,long_views,4656,events,14898,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-25,long_view_rate,0.3125251711639146,fraction,14898,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-26,interactions,14544,events,14544,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-26,long_views,4536,events,14544,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-26,long_view_rate,0.3118811881188119,fraction,14544,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-27,interactions,14300,events,14300,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-27,long_views,4252,events,14300,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-27,long_view_rate,0.29734265734265736,fraction,14300,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-28,interactions,13972,events,13972,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-28,long_views,4039,events,13972,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-28,long_view_rate,0.28907815631262523,fraction,13972,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-29,interactions,15889,events,15889,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-29,long_views,4784,events,15889,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-29,long_view_rate,0.30108880357480017,fraction,15889,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-30,interactions,21232,events,21232,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-30,long_views,6872,events,21232,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-04-30,long_view_rate,0.3236623963828184,fraction,21232,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-01,interactions,20799,events,20799,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-01,long_views,6635,events,20799,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-01,long_view_rate,0.31900572142891487,fraction,20799,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-02,interactions,19532,events,19532,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-02,long_views,6256,events,19532,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-02,long_view_rate,0.32029490067581406,fraction,19532,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-03,interactions,18928,events,18928,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-03,long_views,6000,events,18928,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-03,long_view_rate,0.3169907016060862,fraction,18928,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-04,interactions,17570,events,17570,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-04,long_views,5503,events,17570,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-04,long_view_rate,0.31320432555492317,fraction,17570,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-05,interactions,13372,events,13372,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-05,long_views,4036,events,13372,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-05,long_view_rate,0.30182470834579717,fraction,13372,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-06,interactions,13834,events,13834,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-06,long_views,4097,events,13834,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-06,long_view_rate,0.29615440219748446,fraction,13834,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-07,interactions,13737,events,13737,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-07,long_views,4225,events,13737,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-07,long_view_rate,0.30756351459561765,fraction,13737,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-08,interactions,15581,events,15581,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-08,long_views,5033,events,15581,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,daily,2022-05-08,long_view_rate,0.32302162890700215,fraction,15581,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=00:00,interactions,9805,events,9805,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=00:00,long_views,3211,events,9805,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=00:00,long_view_rate,0.3274859765425803,fraction,9805,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=01:00,interactions,5718,events,5718,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=01:00,long_views,1890,events,5718,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=01:00,long_view_rate,0.3305351521511018,fraction,5718,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=02:00,interactions,3720,events,3720,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=02:00,long_views,1205,events,3720,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=02:00,long_view_rate,0.3239247311827957,fraction,3720,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=03:00,interactions,2616,events,2616,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=03:00,long_views,842,events,2616,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=03:00,long_view_rate,0.32186544342507645,fraction,2616,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=04:00,interactions,2411,events,2411,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=04:00,long_views,871,events,2411,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=04:00,long_view_rate,0.36126088759850683,fraction,2411,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=05:00,interactions,3296,events,3296,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=05:00,long_views,1191,events,3296,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=05:00,long_view_rate,0.3613470873786408,fraction,3296,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=06:00,interactions,7186,events,7186,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=06:00,long_views,2729,events,7186,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=06:00,long_view_rate,0.3797662120790426,fraction,7186,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=07:00,interactions,11074,events,11074,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=07:00,long_views,4101,events,11074,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=07:00,long_view_rate,0.3703268918186744,fraction,11074,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=08:00,interactions,12358,events,12358,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=08:00,long_views,4367,events,12358,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=08:00,long_view_rate,0.3533743324162486,fraction,12358,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=09:00,interactions,13506,events,13506,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=09:00,long_views,4568,events,13506,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=09:00,long_view_rate,0.33822005034799346,fraction,13506,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=10:00,interactions,15118,events,15118,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=10:00,long_views,4980,events,15118,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=10:00,long_view_rate,0.32940865193808705,fraction,15118,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=11:00,interactions,16550,events,16550,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=11:00,long_views,5584,events,16550,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=11:00,long_view_rate,0.33740181268882175,fraction,16550,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=12:00,interactions,21065,events,21065,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=12:00,long_views,7520,events,21065,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=12:00,long_view_rate,0.35699026821742225,fraction,21065,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=13:00,interactions,18848,events,18848,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=13:00,long_views,6525,events,18848,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=13:00,long_view_rate,0.3461905772495755,fraction,18848,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=14:00,interactions,15315,events,15315,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=14:00,long_views,5015,events,15315,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=14:00,long_view_rate,0.3274567417564479,fraction,15315,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=15:00,interactions,14992,events,14992,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=15:00,long_views,4767,events,14992,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=15:00,long_view_rate,0.31796958377801493,fraction,14992,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=16:00,interactions,16124,events,16124,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=16:00,long_views,4851,events,16124,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=16:00,long_view_rate,0.30085586703051354,fraction,16124,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=17:00,interactions,18102,events,18102,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=17:00,long_views,5618,events,18102,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=17:00,long_view_rate,0.3103524472433985,fraction,18102,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=18:00,interactions,19101,events,19101,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=18:00,long_views,6131,events,19101,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=18:00,long_view_rate,0.32097795926914824,fraction,19101,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=19:00,interactions,20029,events,20029,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=19:00,long_views,6589,events,20029,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=19:00,long_view_rate,0.3289729891657097,fraction,20029,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=20:00,interactions,23650,events,23650,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=20:00,long_views,7579,events,23650,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=20:00,long_view_rate,0.32046511627906976,fraction,23650,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=21:00,interactions,26149,events,26149,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=21:00,long_views,8468,events,26149,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=21:00,long_view_rate,0.3238364755822402,fraction,26149,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=22:00,interactions,23478,events,23478,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=22:00,long_views,7577,events,23478,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=22:00,long_view_rate,0.3227276599369623,fraction,23478,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=23:00,interactions,17587,events,17587,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=23:00,long_views,5666,events,17587,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=0; hour=23:00,long_view_rate,0.32216978449991474,fraction,17587,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=00:00,interactions,9547,events,9547,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=00:00,long_views,3056,events,9547,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=00:00,long_view_rate,0.3201005551482141,fraction,9547,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=01:00,interactions,5391,events,5391,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=01:00,long_views,1793,events,5391,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=01:00,long_view_rate,0.3325913559636431,fraction,5391,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=02:00,interactions,3265,events,3265,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=02:00,long_views,1102,events,3265,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=02:00,long_view_rate,0.33751914241960185,fraction,3265,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=03:00,interactions,2398,events,2398,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=03:00,long_views,806,events,2398,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=03:00,long_view_rate,0.33611342785654713,fraction,2398,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=04:00,interactions,1894,events,1894,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=04:00,long_views,625,events,1894,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=04:00,long_view_rate,0.32998944033790917,fraction,1894,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=05:00,interactions,2506,events,2506,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=05:00,long_views,873,events,2506,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=05:00,long_view_rate,0.34836392657621706,fraction,2506,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=06:00,interactions,5231,events,5231,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=06:00,long_views,1934,events,5231,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=06:00,long_view_rate,0.3697189829860447,fraction,5231,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=07:00,interactions,7817,events,7817,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=07:00,long_views,2826,events,7817,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=07:00,long_view_rate,0.36151976461558144,fraction,7817,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=08:00,interactions,8591,events,8591,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=08:00,long_views,2997,events,8591,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=08:00,long_view_rate,0.3488534512862298,fraction,8591,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=09:00,interactions,9564,events,9564,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=09:00,long_views,3088,events,9564,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=09:00,long_view_rate,0.3228774571309076,fraction,9564,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=10:00,interactions,9693,events,9693,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=10:00,long_views,3077,events,9693,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=10:00,long_view_rate,0.3174455792840194,fraction,9693,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=11:00,interactions,11181,events,11181,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=11:00,long_views,3585,events,11181,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=11:00,long_view_rate,0.32063321706466325,fraction,11181,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=12:00,interactions,14050,events,14050,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=12:00,long_views,4948,events,14050,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=12:00,long_view_rate,0.3521708185053381,fraction,14050,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=13:00,interactions,12308,events,12308,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=13:00,long_views,4220,events,12308,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=13:00,long_view_rate,0.34286642833929154,fraction,12308,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=14:00,interactions,9908,events,9908,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=14:00,long_views,3162,events,9908,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=14:00,long_view_rate,0.3191360516754138,fraction,9908,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=15:00,interactions,9910,events,9910,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=15:00,long_views,3064,events,9910,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=15:00,long_view_rate,0.30918264379414734,fraction,9910,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=16:00,interactions,10573,events,10573,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=16:00,long_views,3159,events,10573,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=16:00,long_view_rate,0.2987799110942968,fraction,10573,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=17:00,interactions,11646,events,11646,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=17:00,long_views,3651,events,11646,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=17:00,long_view_rate,0.31349819680577024,fraction,11646,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=18:00,interactions,11885,events,11885,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=18:00,long_views,3942,events,11885,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=18:00,long_view_rate,0.33167858645351284,fraction,11885,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=19:00,interactions,12276,events,12276,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=19:00,long_views,4081,events,12276,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=19:00,long_view_rate,0.3324372759856631,fraction,12276,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=20:00,interactions,13123,events,13123,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=20:00,long_views,4284,events,13123,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=20:00,long_view_rate,0.3264497447230054,fraction,13123,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=21:00,interactions,13663,events,13663,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=21:00,long_views,4435,events,13663,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=21:00,long_view_rate,0.32459928273439215,fraction,13663,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=22:00,interactions,12713,events,12713,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=22:00,long_views,4123,events,12713,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=22:00,long_view_rate,0.3243136946432785,fraction,12713,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=23:00,interactions,9869,events,9869,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=23:00,long_views,3136,events,9869,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=1; hour=23:00,long_view_rate,0.3177626912554464,fraction,9869,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=00:00,interactions,5650,events,5650,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=00:00,long_views,1708,events,5650,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=00:00,long_view_rate,0.3023008849557522,fraction,5650,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=01:00,interactions,3332,events,3332,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=01:00,long_views,1055,events,3332,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=01:00,long_view_rate,0.31662665066026413,fraction,3332,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=02:00,interactions,2139,events,2139,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=02:00,long_views,695,events,2139,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=02:00,long_view_rate,0.3249181860682562,fraction,2139,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=03:00,interactions,1390,events,1390,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=03:00,long_views,463,events,1390,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=03:00,long_view_rate,0.33309352517985613,fraction,1390,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=04:00,interactions,1161,events,1161,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=04:00,long_views,371,events,1161,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=04:00,long_view_rate,0.3195521102497847,fraction,1161,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=05:00,interactions,1596,events,1596,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=05:00,long_views,477,events,1596,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=05:00,long_view_rate,0.29887218045112784,fraction,1596,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=06:00,interactions,2910,events,2910,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=06:00,long_views,949,events,2910,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=06:00,long_view_rate,0.3261168384879725,fraction,2910,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=07:00,interactions,4359,events,4359,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=07:00,long_views,1495,events,4359,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=07:00,long_view_rate,0.3429685707731131,fraction,4359,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=08:00,interactions,4766,events,4766,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=08:00,long_views,1627,events,4766,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=08:00,long_view_rate,0.3413764162819975,fraction,4766,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=09:00,interactions,5620,events,5620,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=09:00,long_views,1721,events,5620,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=09:00,long_view_rate,0.30622775800711743,fraction,5620,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=10:00,interactions,6024,events,6024,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=10:00,long_views,1791,events,6024,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=10:00,long_view_rate,0.29731075697211157,fraction,6024,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=11:00,interactions,6823,events,6823,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=11:00,long_views,2039,events,6823,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=11:00,long_view_rate,0.29884215154624066,fraction,6823,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=12:00,interactions,8795,events,8795,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=12:00,long_views,2911,events,8795,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=12:00,long_view_rate,0.33098351335986353,fraction,8795,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=13:00,interactions,7680,events,7680,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=13:00,long_views,2557,events,7680,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=13:00,long_view_rate,0.33294270833333334,fraction,7680,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=14:00,interactions,6478,events,6478,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=14:00,long_views,2034,events,6478,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=14:00,long_view_rate,0.31398579808582894,fraction,6478,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=15:00,interactions,6843,events,6843,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=15:00,long_views,2062,events,6843,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=15:00,long_view_rate,0.3013298260996639,fraction,6843,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=16:00,interactions,7547,events,7547,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=16:00,long_views,2313,events,7547,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=16:00,long_view_rate,0.3064793957864052,fraction,7547,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=17:00,interactions,8173,events,8173,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=17:00,long_views,2545,events,8173,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=17:00,long_view_rate,0.31139116603450384,fraction,8173,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=18:00,interactions,8815,events,8815,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=18:00,long_views,2766,events,8815,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=18:00,long_view_rate,0.31378332387975044,fraction,8815,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=19:00,interactions,8911,events,8911,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=19:00,long_views,2754,events,8911,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=19:00,long_view_rate,0.30905622264616767,fraction,8911,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=20:00,interactions,9924,events,9924,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=20:00,long_views,3031,events,9924,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=20:00,long_view_rate,0.3054212011285772,fraction,9924,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=21:00,interactions,10523,events,10523,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=21:00,long_views,3235,events,10523,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=21:00,long_view_rate,0.30742183787893185,fraction,10523,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=22:00,interactions,10112,events,10112,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=22:00,long_views,3188,events,10112,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=22:00,long_view_rate,0.31526898734177217,fraction,10112,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=23:00,interactions,7628,events,7628,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=23:00,long_views,2441,events,7628,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=2; hour=23:00,long_view_rate,0.3200052438384898,fraction,7628,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=00:00,interactions,4683,events,4683,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=00:00,long_views,1485,events,4683,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=00:00,long_view_rate,0.3171044202434337,fraction,4683,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=01:00,interactions,2793,events,2793,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=01:00,long_views,895,events,2793,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=01:00,long_view_rate,0.32044396706050843,fraction,2793,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=02:00,interactions,1685,events,1685,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=02:00,long_views,520,events,1685,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=02:00,long_view_rate,0.3086053412462908,fraction,1685,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=03:00,interactions,1171,events,1171,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=03:00,long_views,375,events,1171,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=03:00,long_view_rate,0.32023911187019644,fraction,1171,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=04:00,interactions,996,events,996,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=04:00,long_views,327,events,996,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=04:00,long_view_rate,0.32831325301204817,fraction,996,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=05:00,interactions,1374,events,1374,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=05:00,long_views,412,events,1374,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=05:00,long_view_rate,0.29985443959243085,fraction,1374,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=06:00,interactions,2506,events,2506,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=06:00,long_views,776,events,2506,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=06:00,long_view_rate,0.30965682362330404,fraction,2506,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=07:00,interactions,3483,events,3483,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=07:00,long_views,1125,events,3483,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=07:00,long_view_rate,0.32299741602067183,fraction,3483,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=08:00,interactions,4029,events,4029,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=08:00,long_views,1242,events,4029,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=08:00,long_view_rate,0.308265078183172,fraction,4029,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=09:00,interactions,4268,events,4268,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=09:00,long_views,1237,events,4268,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=09:00,long_view_rate,0.28983130271790064,fraction,4268,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=10:00,interactions,5160,events,5160,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=10:00,long_views,1511,events,5160,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=10:00,long_view_rate,0.2928294573643411,fraction,5160,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=11:00,interactions,5815,events,5815,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=11:00,long_views,1803,events,5815,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=11:00,long_view_rate,0.31006018916595013,fraction,5815,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=12:00,interactions,7219,events,7219,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=12:00,long_views,2303,events,7219,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=12:00,long_view_rate,0.31901925474442444,fraction,7219,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=13:00,interactions,6691,events,6691,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=13:00,long_views,2054,events,6691,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=13:00,long_view_rate,0.3069795247347183,fraction,6691,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=14:00,interactions,5675,events,5675,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=14:00,long_views,1699,events,5675,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=14:00,long_view_rate,0.2993832599118943,fraction,5675,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=15:00,interactions,5536,events,5536,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=15:00,long_views,1728,events,5536,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=15:00,long_view_rate,0.31213872832369943,fraction,5536,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=16:00,interactions,6193,events,6193,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=16:00,long_views,1843,events,6193,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=16:00,long_view_rate,0.29759405780720166,fraction,6193,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=17:00,interactions,6779,events,6779,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=17:00,long_views,2122,events,6779,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=17:00,long_view_rate,0.31302551998819883,fraction,6779,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=18:00,interactions,6806,events,6806,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=18:00,long_views,2200,events,6806,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=18:00,long_view_rate,0.32324419629738466,fraction,6806,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=19:00,interactions,6791,events,6791,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=19:00,long_views,2180,events,6791,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=19:00,long_view_rate,0.3210131055809159,fraction,6791,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=20:00,interactions,7235,events,7235,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=20:00,long_views,2270,events,7235,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=20:00,long_view_rate,0.31375259156876295,fraction,7235,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=21:00,interactions,7602,events,7602,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=21:00,long_views,2437,events,7602,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=21:00,long_view_rate,0.3205735332807156,fraction,7602,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=22:00,interactions,7803,events,7803,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=22:00,long_views,2605,events,7803,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=22:00,long_view_rate,0.33384595668332695,fraction,7803,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=23:00,interactions,6118,events,6118,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=23:00,long_views,1939,events,6118,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=3; hour=23:00,long_view_rate,0.3169336384439359,fraction,6118,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=00:00,interactions,3578,events,3578,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=00:00,long_views,1174,events,3578,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=00:00,long_view_rate,0.32811626607043043,fraction,3578,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=01:00,interactions,2182,events,2182,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=01:00,long_views,724,events,2182,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=01:00,long_view_rate,0.3318056828597617,fraction,2182,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=02:00,interactions,1386,events,1386,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=02:00,long_views,472,events,1386,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=02:00,long_view_rate,0.34054834054834054,fraction,1386,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=03:00,interactions,958,events,958,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=03:00,long_views,327,events,958,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=03:00,long_view_rate,0.34133611691022964,fraction,958,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=04:00,interactions,785,events,785,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=04:00,long_views,243,events,785,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=04:00,long_view_rate,0.3095541401273885,fraction,785,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=05:00,interactions,1041,events,1041,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=05:00,long_views,327,events,1041,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=05:00,long_view_rate,0.31412103746397696,fraction,1041,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=06:00,interactions,1823,events,1823,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=06:00,long_views,650,events,1823,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=06:00,long_view_rate,0.35655512890839275,fraction,1823,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=07:00,interactions,2729,events,2729,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=07:00,long_views,971,events,2729,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=07:00,long_view_rate,0.3558079882740931,fraction,2729,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=08:00,interactions,3110,events,3110,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=08:00,long_views,1115,events,3110,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=08:00,long_view_rate,0.35852090032154343,fraction,3110,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=09:00,interactions,3853,events,3853,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=09:00,long_views,1299,events,3853,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=09:00,long_view_rate,0.33713989099403063,fraction,3853,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=10:00,interactions,4250,events,4250,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=10:00,long_views,1318,events,4250,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=10:00,long_view_rate,0.31011764705882355,fraction,4250,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=11:00,interactions,4784,events,4784,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=11:00,long_views,1529,events,4784,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=11:00,long_view_rate,0.31960702341137126,fraction,4784,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=12:00,interactions,5794,events,5794,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=12:00,long_views,1996,events,5794,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=12:00,long_view_rate,0.3444943044528823,fraction,5794,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=13:00,interactions,5661,events,5661,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=13:00,long_views,1934,events,5661,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=13:00,long_view_rate,0.34163575340045926,fraction,5661,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=14:00,interactions,4592,events,4592,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=14:00,long_views,1507,events,4592,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=14:00,long_view_rate,0.3281794425087108,fraction,4592,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=15:00,interactions,4880,events,4880,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=15:00,long_views,1613,events,4880,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=15:00,long_view_rate,0.3305327868852459,fraction,4880,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=16:00,interactions,6049,events,6049,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=16:00,long_views,1887,events,6049,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=16:00,long_view_rate,0.3119523888245991,fraction,6049,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=17:00,interactions,7305,events,7305,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=17:00,long_views,2475,events,7305,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=17:00,long_view_rate,0.33880903490759756,fraction,7305,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=18:00,interactions,7241,events,7241,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=18:00,long_views,2648,events,7241,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=18:00,long_view_rate,0.36569534594669245,fraction,7241,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=19:00,interactions,7349,events,7349,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=19:00,long_views,2487,events,7349,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=19:00,long_view_rate,0.33841338957681316,fraction,7349,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=20:00,interactions,7551,events,7551,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=20:00,long_views,2547,events,7551,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=20:00,long_view_rate,0.33730631704410013,fraction,7551,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=21:00,interactions,8188,events,8188,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=21:00,long_views,2700,events,8188,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=21:00,long_view_rate,0.32975085490962386,fraction,8188,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=22:00,interactions,8751,events,8751,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=22:00,long_views,3015,events,8751,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=22:00,long_view_rate,0.3445320534796023,fraction,8751,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=23:00,interactions,7337,events,7337,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=23:00,long_views,2517,events,7337,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=4; hour=23:00,long_view_rate,0.3430557448548453,fraction,7337,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=00:00,interactions,4770,events,4770,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=00:00,long_views,1656,events,4770,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=00:00,long_view_rate,0.3471698113207547,fraction,4770,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=01:00,interactions,2898,events,2898,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=01:00,long_views,1062,events,2898,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=01:00,long_view_rate,0.36645962732919257,fraction,2898,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=02:00,interactions,1797,events,1797,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=02:00,long_views,637,events,1797,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=02:00,long_view_rate,0.3544796883695047,fraction,1797,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=03:00,interactions,1128,events,1128,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=03:00,long_views,406,events,1128,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=03:00,long_view_rate,0.3599290780141844,fraction,1128,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=04:00,interactions,817,events,817,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=04:00,long_views,281,events,817,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=04:00,long_view_rate,0.34394124847001223,fraction,817,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=05:00,interactions,1004,events,1004,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=05:00,long_views,342,events,1004,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=05:00,long_view_rate,0.34063745019920316,fraction,1004,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=06:00,interactions,1968,events,1968,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=06:00,long_views,716,events,1968,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=06:00,long_view_rate,0.3638211382113821,fraction,1968,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=07:00,interactions,3474,events,3474,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=07:00,long_views,1382,events,3474,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=07:00,long_view_rate,0.3978123200921128,fraction,3474,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=08:00,interactions,4573,events,4573,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=08:00,long_views,1745,events,4573,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=08:00,long_view_rate,0.38158757926962605,fraction,4573,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=09:00,interactions,5242,events,5242,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=09:00,long_views,2007,events,5242,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=09:00,long_view_rate,0.38286913391835176,fraction,5242,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=10:00,interactions,6013,events,6013,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=10:00,long_views,2259,events,6013,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=10:00,long_view_rate,0.37568601363711956,fraction,6013,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=11:00,interactions,6369,events,6369,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=11:00,long_views,2420,events,6369,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=11:00,long_view_rate,0.3799654576856649,fraction,6369,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=12:00,interactions,7139,events,7139,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=12:00,long_views,2625,events,7139,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=12:00,long_view_rate,0.3676985572208993,fraction,7139,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=13:00,interactions,7268,events,7268,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=13:00,long_views,2651,events,7268,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=13:00,long_view_rate,0.3647495872317006,fraction,7268,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=14:00,interactions,7282,events,7282,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=14:00,long_views,2593,events,7282,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=14:00,long_view_rate,0.3560834935457292,fraction,7282,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=15:00,interactions,8125,events,8125,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=15:00,long_views,2755,events,8125,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=15:00,long_view_rate,0.33907692307692305,fraction,8125,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=16:00,interactions,9813,events,9813,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=16:00,long_views,3504,events,9813,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=16:00,long_view_rate,0.3570773463772547,fraction,9813,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=17:00,interactions,10719,events,10719,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=17:00,long_views,3775,events,10719,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=17:00,long_view_rate,0.35217837484840003,fraction,10719,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=18:00,interactions,11084,events,11084,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=18:00,long_views,3876,events,11084,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=18:00,long_view_rate,0.3496932515337423,fraction,11084,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=19:00,interactions,12556,events,12556,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=19:00,long_views,3962,events,12556,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=19:00,long_view_rate,0.31554635234151,fraction,12556,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=20:00,interactions,14128,events,14128,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=20:00,long_views,4567,events,14128,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=20:00,long_view_rate,0.32325877689694227,fraction,14128,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=21:00,interactions,16740,events,16740,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=21:00,long_views,5363,events,16740,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=21:00,long_view_rate,0.32037037037037036,fraction,16740,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=22:00,interactions,17602,events,17602,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=22:00,long_views,5807,events,17602,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=22:00,long_view_rate,0.32990569253493923,fraction,17602,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=23:00,interactions,14013,events,14013,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=23:00,long_views,4791,events,14013,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=5; hour=23:00,long_view_rate,0.3418968101049026,fraction,14013,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=00:00,interactions,9326,events,9326,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=00:00,long_views,3108,events,9326,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=00:00,long_view_rate,0.33326184859532487,fraction,9326,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=01:00,interactions,5857,events,5857,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=01:00,long_views,1974,events,5857,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=01:00,long_view_rate,0.3370326105514769,fraction,5857,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=02:00,interactions,3954,events,3954,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=02:00,long_views,1417,events,3954,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=02:00,long_view_rate,0.35837126960040466,fraction,3954,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=03:00,interactions,2487,events,2487,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=03:00,long_views,825,events,2487,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=03:00,long_view_rate,0.33172496984318456,fraction,2487,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=04:00,interactions,1872,events,1872,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=04:00,long_views,685,events,1872,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=04:00,long_view_rate,0.3659188034188034,fraction,1872,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=05:00,interactions,2526,events,2526,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=05:00,long_views,875,events,2526,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=05:00,long_view_rate,0.34639746634996044,fraction,2526,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=06:00,interactions,5286,events,5286,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=06:00,long_views,2093,events,5286,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=06:00,long_view_rate,0.3959515701853954,fraction,5286,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=07:00,interactions,9342,events,9342,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=07:00,long_views,3779,events,9342,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=07:00,long_view_rate,0.4045172339970028,fraction,9342,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=08:00,interactions,12519,events,12519,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=08:00,long_views,5068,events,12519,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=08:00,long_view_rate,0.4048246665069095,fraction,12519,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=09:00,interactions,14318,events,14318,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=09:00,long_views,5356,events,14318,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=09:00,long_view_rate,0.3740745914233832,fraction,14318,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=10:00,interactions,15112,events,15112,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=10:00,long_views,5457,events,15112,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=10:00,long_view_rate,0.36110375860243515,fraction,15112,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=11:00,interactions,16301,events,16301,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=11:00,long_views,5731,events,16301,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=11:00,long_view_rate,0.35157352309674256,fraction,16301,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=12:00,interactions,17873,events,17873,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=12:00,long_views,6353,events,17873,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=12:00,long_view_rate,0.35545235830582445,fraction,17873,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=13:00,interactions,17571,events,17571,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=13:00,long_views,6231,events,17571,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=13:00,long_view_rate,0.3546184053269592,fraction,17571,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=14:00,interactions,16721,events,16721,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=14:00,long_views,5935,events,16721,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=14:00,long_view_rate,0.35494288619101727,fraction,16721,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=15:00,interactions,16183,events,16183,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=15:00,long_views,5395,events,16183,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=15:00,long_view_rate,0.3333745288265464,fraction,16183,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=16:00,interactions,16942,events,16942,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=16:00,long_views,5529,events,16942,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=16:00,long_view_rate,0.3263487191594853,fraction,16942,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=17:00,interactions,17178,events,17178,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=17:00,long_views,5515,events,17178,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=17:00,long_view_rate,0.3210501804633834,fraction,17178,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=18:00,interactions,17584,events,17584,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=18:00,long_views,5611,events,17584,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=18:00,long_view_rate,0.31909690627843496,fraction,17584,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=19:00,interactions,19246,events,19246,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=19:00,long_views,6019,events,19246,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=19:00,long_view_rate,0.3127403096747376,fraction,19246,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=20:00,interactions,21131,events,21131,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=20:00,long_views,6584,events,21131,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=20:00,long_view_rate,0.3115801429179878,fraction,21131,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=21:00,interactions,25204,events,25204,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=21:00,long_views,7898,events,25204,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=21:00,long_view_rate,0.31336295826059357,fraction,25204,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=22:00,interactions,24131,events,24131,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=22:00,long_views,7750,events,24131,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=22:00,long_view_rate,0.32116364841904604,fraction,24131,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=23:00,interactions,17836,events,17836,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=23:00,long_views,5751,events,17836,artifacts/behaviour/kuairand-behaviour-metrics.json
+behaviour,standard logs,heatmap,weekday=6; hour=23:00,long_view_rate,0.32243776631531734,fraction,17836,artifacts/behaviour/kuairand-behaviour-metrics.json
+audience,K-means,training,selection,k,2,,27057,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,selection,seed,42,,27057,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,selection,training_probe_rows,2000,,27057,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,selection,silhouette,0.21951288679375933,,27057,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,selection,minimum_pairwise_ari,0.9798701412598694,,27057,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,all,training_viewers,27057,viewers,,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-1,count,14.753948640807995,,9307,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-1,active_days,6.744278500053723,,9307,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-1,avg_watch_seconds,40.112148064670926,,9307,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-1,long_view_rate,0.48060661200637783,fraction,9307,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-1,share_0,0.08080227105649937,,9307,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-1,share_1,0.20328184170785168,,9307,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-1,share_2,0.29592140838476777,,9307,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-1,share_3,0.41999447885088126,,9307,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-1,train_viewers,9307,viewers,,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,May 8,segment-1,holdout_returning_viewers,1641,,2650,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,May 8,segment-1,holdout_interactions,2650,,2650,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,May 8,segment-1,holdout_long_views,1143,,2650,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,May 8,segment-1,holdout_long_view_rate,0.4313207547169811,fraction,2650,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-2,count,72.32185915492958,,17750,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-2,active_days,15.702929577464788,,17750,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-2,avg_watch_seconds,21.854237352403832,,17750,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-2,long_view_rate,0.3178284433525094,fraction,17750,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-2,share_0,0.09107287393579097,,17750,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-2,share_1,0.21525077929475822,,17750,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-2,share_2,0.30928131696291494,,17750,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-2,share_3,0.38439502980653584,,17750,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,training,segment-2,train_viewers,17750,viewers,,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,May 8,segment-2,holdout_returning_viewers,6776,,12902,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,May 8,segment-2,holdout_interactions,12902,,12902,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,May 8,segment-2,holdout_long_views,3878,,12902,artifacts/audience/kuairand-audience-metrics.json
+audience,K-means,May 8,segment-2,holdout_long_view_rate,0.3005735544876763,fraction,12902,artifacts/audience/kuairand-audience-metrics.json
+qa,demo readiness,2026-12-16T06:30:41+00:00,Dashboard pages,status,passed,,,local readiness report
+qa,demo readiness,2026-12-16T06:30:41+00:00,Verified results,status,passed,,,local readiness report
+qa,demo readiness,2026-12-16T06:30:41+00:00,Prediction and explanation,status,passed,,,local readiness report
+qa,demo readiness,2026-12-16T06:30:41+00:00,Draft and simulator logic,status,passed,,,local readiness report
+qa,demo readiness,2026-12-16T06:30:41+00:00,"Browser draft, scenario and Reports workflow",status,not_run,,,local readiness report
+simulation,assumption only,,,impressions,"budget / CPM × 1,000",formula,,
+simulation,assumption only,,,baseline CTR,supplied assumption,formula,,
+simulation,assumption only,,,scenario CTR,baseline CTR × (1 + assumed relative improvement),formula,,
+simulation,assumption only,,,clicks,impressions × CTR (fraction),formula,,
+simulation,assumption only,,,cost per click,budget / clicks,formula,,

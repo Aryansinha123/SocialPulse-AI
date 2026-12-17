@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "dataset": "KuaiRand-Pure",
+  "archive_sha256": "c814bf6f3624c0cfae83c57de3df26b2ed206e5c57bab4c4dcbfabbabe20cbf0",
+  "metrics_file": "kuairand-audience-metrics.json",
+  "metrics_sha256": "d74efbcf99e4f0a03a750674d1c1ccb7a3c2bd9c36e16f456896a928896b3141",
+  "created_at_utc": "2026-12-15T14:22:39.930142+00:00"
+}

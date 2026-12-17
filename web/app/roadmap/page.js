@@ -1,0 +1,4 @@
+import Workspace from "../workspace";
+export default function Page(){return <Workspace active="/roadmap" label="Project status" title="Planned modules" intro="These areas are not presented as working features or populated with fake results.">
+<section className="work-panel"><ol><li><strong>Audience Intelligence and Behaviour Analytics:</strong> verify dataset aggregates and define reproducible segments.</li><li><strong>Explainable AI:</strong> validate pre-exposure features and model explanations before segment-level scoring.</li><li><strong>Reports and Settings:</strong> add draft persistence, authentication and downloadable reports.</li><li><strong>Performance Analytics:</strong> require real campaign integration and outcomes. Ad delivery is outside this prototype.</li></ol></section>
+</Workspace>}

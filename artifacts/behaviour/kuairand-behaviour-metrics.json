@@ -1,0 +1,1190 @@
+{
+  "schema_version": 1,
+  "dataset": "KuaiRand-Pure",
+  "timezone": "Asia/Shanghai",
+  "source_logs": [
+    "log_standard_4_08_to_4_21_pure.csv",
+    "log_standard_4_22_to_5_08_pure.csv"
+  ],
+  "source_rows": {
+    "log_standard_4_08_to_4_21_pure.csv": 1141112,
+    "log_standard_4_22_to_5_08_pure.csv": 295497
+  },
+  "summary": {
+    "interactions": 1436609,
+    "long_views": 476724,
+    "long_view_rate": 0.331839769902597,
+    "first_date": "2022-04-09",
+    "last_date": "2022-05-08"
+  },
+  "daily": [
+    {
+      "date": "2022-04-09",
+      "interactions": 54295,
+      "long_views": 18203
+    },
+    {
+      "date": "2022-04-10",
+      "interactions": 228109,
+      "long_views": 77811
+    },
+    {
+      "date": "2022-04-11",
+      "interactions": 278868,
+      "long_views": 92829
+    },
+    {
+      "date": "2022-04-12",
+      "interactions": 165085,
+      "long_views": 54841
+    },
+    {
+      "date": "2022-04-13",
+      "interactions": 94463,
+      "long_views": 29970
+    },
+    {
+      "date": "2022-04-14",
+      "interactions": 71053,
+      "long_views": 22715
+    },
+    {
+      "date": "2022-04-15",
+      "interactions": 59080,
+      "long_views": 21484
+    },
+    {
+      "date": "2022-04-16",
+      "interactions": 60714,
+      "long_views": 22893
+    },
+    {
+      "date": "2022-04-17",
+      "interactions": 43808,
+      "long_views": 15948
+    },
+    {
+      "date": "2022-04-18",
+      "interactions": 24500,
+      "long_views": 8104
+    },
+    {
+      "date": "2022-04-19",
+      "interactions": 20445,
+      "long_views": 6590
+    },
+    {
+      "date": "2022-04-20",
+      "interactions": 20866,
+      "long_views": 6503
+    },
+    {
+      "date": "2022-04-21",
+      "interactions": 20014,
+      "long_views": 6298
+    },
+    {
+      "date": "2022-04-22",
+      "interactions": 22374,
+      "long_views": 7110
+    },
+    {
+      "date": "2022-04-23",
+      "interactions": 26544,
+      "long_views": 8989
+    },
+    {
+      "date": "2022-04-24",
+      "interactions": 18203,
+      "long_views": 5512
+    },
+    {
+      "date": "2022-04-25",
+      "interactions": 14898,
+      "long_views": 4656
+    },
+    {
+      "date": "2022-04-26",
+      "interactions": 14544,
+      "long_views": 4536
+    },
+    {
+      "date": "2022-04-27",
+      "interactions": 14300,
+      "long_views": 4252
+    },
+    {
+      "date": "2022-04-28",
+      "interactions": 13972,
+      "long_views": 4039
+    },
+    {
+      "date": "2022-04-29",
+      "interactions": 15889,
+      "long_views": 4784
+    },
+    {
+      "date": "2022-04-30",
+      "interactions": 21232,
+      "long_views": 6872
+    },
+    {
+      "date": "2022-05-01",
+      "interactions": 20799,
+      "long_views": 6635
+    },
+    {
+      "date": "2022-05-02",
+      "interactions": 19532,
+      "long_views": 6256
+    },
+    {
+      "date": "2022-05-03",
+      "interactions": 18928,
+      "long_views": 6000
+    },
+    {
+      "date": "2022-05-04",
+      "interactions": 17570,
+      "long_views": 5503
+    },
+    {
+      "date": "2022-05-05",
+      "interactions": 13372,
+      "long_views": 4036
+    },
+    {
+      "date": "2022-05-06",
+      "interactions": 13834,
+      "long_views": 4097
+    },
+    {
+      "date": "2022-05-07",
+      "interactions": 13737,
+      "long_views": 4225
+    },
+    {
+      "date": "2022-05-08",
+      "interactions": 15581,
+      "long_views": 5033
+    }
+  ],
+  "heatmap": [
+    {
+      "weekday": 0,
+      "hour": 0,
+      "interactions": 9805,
+      "long_views": 3211
+    },
+    {
+      "weekday": 0,
+      "hour": 1,
+      "interactions": 5718,
+      "long_views": 1890
+    },
+    {
+      "weekday": 0,
+      "hour": 2,
+      "interactions": 3720,
+      "long_views": 1205
+    },
+    {
+      "weekday": 0,
+      "hour": 3,
+      "interactions": 2616,
+      "long_views": 842
+    },
+    {
+      "weekday": 0,
+      "hour": 4,
+      "interactions": 2411,
+      "long_views": 871
+    },
+    {
+      "weekday": 0,
+      "hour": 5,
+      "interactions": 3296,
+      "long_views": 1191
+    },
+    {
+      "weekday": 0,
+      "hour": 6,
+      "interactions": 7186,
+      "long_views": 2729
+    },
+    {
+      "weekday": 0,
+      "hour": 7,
+      "interactions": 11074,
+      "long_views": 4101
+    },
+    {
+      "weekday": 0,
+      "hour": 8,
+      "interactions": 12358,
+      "long_views": 4367
+    },
+    {
+      "weekday": 0,
+      "hour": 9,
+      "interactions": 13506,
+      "long_views": 4568
+    },
+    {
+      "weekday": 0,
+      "hour": 10,
+      "interactions": 15118,
+      "long_views": 4980
+    },
+    {
+      "weekday": 0,
+      "hour": 11,
+      "interactions": 16550,
+      "long_views": 5584
+    },
+    {
+      "weekday": 0,
+      "hour": 12,
+      "interactions": 21065,
+      "long_views": 7520
+    },
+    {
+      "weekday": 0,
+      "hour": 13,
+      "interactions": 18848,
+      "long_views": 6525
+    },
+    {
+      "weekday": 0,
+      "hour": 14,
+      "interactions": 15315,
+      "long_views": 5015
+    },
+    {
+      "weekday": 0,
+      "hour": 15,
+      "interactions": 14992,
+      "long_views": 4767
+    },
+    {
+      "weekday": 0,
+      "hour": 16,
+      "interactions": 16124,
+      "long_views": 4851
+    },
+    {
+      "weekday": 0,
+      "hour": 17,
+      "interactions": 18102,
+      "long_views": 5618
+    },
+    {
+      "weekday": 0,
+      "hour": 18,
+      "interactions": 19101,
+      "long_views": 6131
+    },
+    {
+      "weekday": 0,
+      "hour": 19,
+      "interactions": 20029,
+      "long_views": 6589
+    },
+    {
+      "weekday": 0,
+      "hour": 20,
+      "interactions": 23650,
+      "long_views": 7579
+    },
+    {
+      "weekday": 0,
+      "hour": 21,
+      "interactions": 26149,
+      "long_views": 8468
+    },
+    {
+      "weekday": 0,
+      "hour": 22,
+      "interactions": 23478,
+      "long_views": 7577
+    },
+    {
+      "weekday": 0,
+      "hour": 23,
+      "interactions": 17587,
+      "long_views": 5666
+    },
+    {
+      "weekday": 1,
+      "hour": 0,
+      "interactions": 9547,
+      "long_views": 3056
+    },
+    {
+      "weekday": 1,
+      "hour": 1,
+      "interactions": 5391,
+      "long_views": 1793
+    },
+    {
+      "weekday": 1,
+      "hour": 2,
+      "interactions": 3265,
+      "long_views": 1102
+    },
+    {
+      "weekday": 1,
+      "hour": 3,
+      "interactions": 2398,
+      "long_views": 806
+    },
+    {
+      "weekday": 1,
+      "hour": 4,
+      "interactions": 1894,
+      "long_views": 625
+    },
+    {
+      "weekday": 1,
+      "hour": 5,
+      "interactions": 2506,
+      "long_views": 873
+    },
+    {
+      "weekday": 1,
+      "hour": 6,
+      "interactions": 5231,
+      "long_views": 1934
+    },
+    {
+      "weekday": 1,
+      "hour": 7,
+      "interactions": 7817,
+      "long_views": 2826
+    },
+    {
+      "weekday": 1,
+      "hour": 8,
+      "interactions": 8591,
+      "long_views": 2997
+    },
+    {
+      "weekday": 1,
+      "hour": 9,
+      "interactions": 9564,
+      "long_views": 3088
+    },
+    {
+      "weekday": 1,
+      "hour": 10,
+      "interactions": 9693,
+      "long_views": 3077
+    },
+    {
+      "weekday": 1,
+      "hour": 11,
+      "interactions": 11181,
+      "long_views": 3585
+    },
+    {
+      "weekday": 1,
+      "hour": 12,
+      "interactions": 14050,
+      "long_views": 4948
+    },
+    {
+      "weekday": 1,
+      "hour": 13,
+      "interactions": 12308,
+      "long_views": 4220
+    },
+    {
+      "weekday": 1,
+      "hour": 14,
+      "interactions": 9908,
+      "long_views": 3162
+    },
+    {
+      "weekday": 1,
+      "hour": 15,
+      "interactions": 9910,
+      "long_views": 3064
+    },
+    {
+      "weekday": 1,
+      "hour": 16,
+      "interactions": 10573,
+      "long_views": 3159
+    },
+    {
+      "weekday": 1,
+      "hour": 17,
+      "interactions": 11646,
+      "long_views": 3651
+    },
+    {
+      "weekday": 1,
+      "hour": 18,
+      "interactions": 11885,
+      "long_views": 3942
+    },
+    {
+      "weekday": 1,
+      "hour": 19,
+      "interactions": 12276,
+      "long_views": 4081
+    },
+    {
+      "weekday": 1,
+      "hour": 20,
+      "interactions": 13123,
+      "long_views": 4284
+    },
+    {
+      "weekday": 1,
+      "hour": 21,
+      "interactions": 13663,
+      "long_views": 4435
+    },
+    {
+      "weekday": 1,
+      "hour": 22,
+      "interactions": 12713,
+      "long_views": 4123
+    },
+    {
+      "weekday": 1,
+      "hour": 23,
+      "interactions": 9869,
+      "long_views": 3136
+    },
+    {
+      "weekday": 2,
+      "hour": 0,
+      "interactions": 5650,
+      "long_views": 1708
+    },
+    {
+      "weekday": 2,
+      "hour": 1,
+      "interactions": 3332,
+      "long_views": 1055
+    },
+    {
+      "weekday": 2,
+      "hour": 2,
+      "interactions": 2139,
+      "long_views": 695
+    },
+    {
+      "weekday": 2,
+      "hour": 3,
+      "interactions": 1390,
+      "long_views": 463
+    },
+    {
+      "weekday": 2,
+      "hour": 4,
+      "interactions": 1161,
+      "long_views": 371
+    },
+    {
+      "weekday": 2,
+      "hour": 5,
+      "interactions": 1596,
+      "long_views": 477
+    },
+    {
+      "weekday": 2,
+      "hour": 6,
+      "interactions": 2910,
+      "long_views": 949
+    },
+    {
+      "weekday": 2,
+      "hour": 7,
+      "interactions": 4359,
+      "long_views": 1495
+    },
+    {
+      "weekday": 2,
+      "hour": 8,
+      "interactions": 4766,
+      "long_views": 1627
+    },
+    {
+      "weekday": 2,
+      "hour": 9,
+      "interactions": 5620,
+      "long_views": 1721
+    },
+    {
+      "weekday": 2,
+      "hour": 10,
+      "interactions": 6024,
+      "long_views": 1791
+    },
+    {
+      "weekday": 2,
+      "hour": 11,
+      "interactions": 6823,
+      "long_views": 2039
+    },
+    {
+      "weekday": 2,
+      "hour": 12,
+      "interactions": 8795,
+      "long_views": 2911
+    },
+    {
+      "weekday": 2,
+      "hour": 13,
+      "interactions": 7680,
+      "long_views": 2557
+    },
+    {
+      "weekday": 2,
+      "hour": 14,
+      "interactions": 6478,
+      "long_views": 2034
+    },
+    {
+      "weekday": 2,
+      "hour": 15,
+      "interactions": 6843,
+      "long_views": 2062
+    },
+    {
+      "weekday": 2,
+      "hour": 16,
+      "interactions": 7547,
+      "long_views": 2313
+    },
+    {
+      "weekday": 2,
+      "hour": 17,
+      "interactions": 8173,
+      "long_views": 2545
+    },
+    {
+      "weekday": 2,
+      "hour": 18,
+      "interactions": 8815,
+      "long_views": 2766
+    },
+    {
+      "weekday": 2,
+      "hour": 19,
+      "interactions": 8911,
+      "long_views": 2754
+    },
+    {
+      "weekday": 2,
+      "hour": 20,
+      "interactions": 9924,
+      "long_views": 3031
+    },
+    {
+      "weekday": 2,
+      "hour": 21,
+      "interactions": 10523,
+      "long_views": 3235
+    },
+    {
+      "weekday": 2,
+      "hour": 22,
+      "interactions": 10112,
+      "long_views": 3188
+    },
+    {
+      "weekday": 2,
+      "hour": 23,
+      "interactions": 7628,
+      "long_views": 2441
+    },
+    {
+      "weekday": 3,
+      "hour": 0,
+      "interactions": 4683,
+      "long_views": 1485
+    },
+    {
+      "weekday": 3,
+      "hour": 1,
+      "interactions": 2793,
+      "long_views": 895
+    },
+    {
+      "weekday": 3,
+      "hour": 2,
+      "interactions": 1685,
+      "long_views": 520
+    },
+    {
+      "weekday": 3,
+      "hour": 3,
+      "interactions": 1171,
+      "long_views": 375
+    },
+    {
+      "weekday": 3,
+      "hour": 4,
+      "interactions": 996,
+      "long_views": 327
+    },
+    {
+      "weekday": 3,
+      "hour": 5,
+      "interactions": 1374,
+      "long_views": 412
+    },
+    {
+      "weekday": 3,
+      "hour": 6,
+      "interactions": 2506,
+      "long_views": 776
+    },
+    {
+      "weekday": 3,
+      "hour": 7,
+      "interactions": 3483,
+      "long_views": 1125
+    },
+    {
+      "weekday": 3,
+      "hour": 8,
+      "interactions": 4029,
+      "long_views": 1242
+    },
+    {
+      "weekday": 3,
+      "hour": 9,
+      "interactions": 4268,
+      "long_views": 1237
+    },
+    {
+      "weekday": 3,
+      "hour": 10,
+      "interactions": 5160,
+      "long_views": 1511
+    },
+    {
+      "weekday": 3,
+      "hour": 11,
+      "interactions": 5815,
+      "long_views": 1803
+    },
+    {
+      "weekday": 3,
+      "hour": 12,
+      "interactions": 7219,
+      "long_views": 2303
+    },
+    {
+      "weekday": 3,
+      "hour": 13,
+      "interactions": 6691,
+      "long_views": 2054
+    },
+    {
+      "weekday": 3,
+      "hour": 14,
+      "interactions": 5675,
+      "long_views": 1699
+    },
+    {
+      "weekday": 3,
+      "hour": 15,
+      "interactions": 5536,
+      "long_views": 1728
+    },
+    {
+      "weekday": 3,
+      "hour": 16,
+      "interactions": 6193,
+      "long_views": 1843
+    },
+    {
+      "weekday": 3,
+      "hour": 17,
+      "interactions": 6779,
+      "long_views": 2122
+    },
+    {
+      "weekday": 3,
+      "hour": 18,
+      "interactions": 6806,
+      "long_views": 2200
+    },
+    {
+      "weekday": 3,
+      "hour": 19,
+      "interactions": 6791,
+      "long_views": 2180
+    },
+    {
+      "weekday": 3,
+      "hour": 20,
+      "interactions": 7235,
+      "long_views": 2270
+    },
+    {
+      "weekday": 3,
+      "hour": 21,
+      "interactions": 7602,
+      "long_views": 2437
+    },
+    {
+      "weekday": 3,
+      "hour": 22,
+      "interactions": 7803,
+      "long_views": 2605
+    },
+    {
+      "weekday": 3,
+      "hour": 23,
+      "interactions": 6118,
+      "long_views": 1939
+    },
+    {
+      "weekday": 4,
+      "hour": 0,
+      "interactions": 3578,
+      "long_views": 1174
+    },
+    {
+      "weekday": 4,
+      "hour": 1,
+      "interactions": 2182,
+      "long_views": 724
+    },
+    {
+      "weekday": 4,
+      "hour": 2,
+      "interactions": 1386,
+      "long_views": 472
+    },
+    {
+      "weekday": 4,
+      "hour": 3,
+      "interactions": 958,
+      "long_views": 327
+    },
+    {
+      "weekday": 4,
+      "hour": 4,
+      "interactions": 785,
+      "long_views": 243
+    },
+    {
+      "weekday": 4,
+      "hour": 5,
+      "interactions": 1041,
+      "long_views": 327
+    },
+    {
+      "weekday": 4,
+      "hour": 6,
+      "interactions": 1823,
+      "long_views": 650
+    },
+    {
+      "weekday": 4,
+      "hour": 7,
+      "interactions": 2729,
+      "long_views": 971
+    },
+    {
+      "weekday": 4,
+      "hour": 8,
+      "interactions": 3110,
+      "long_views": 1115
+    },
+    {
+      "weekday": 4,
+      "hour": 9,
+      "interactions": 3853,
+      "long_views": 1299
+    },
+    {
+      "weekday": 4,
+      "hour": 10,
+      "interactions": 4250,
+      "long_views": 1318
+    },
+    {
+      "weekday": 4,
+      "hour": 11,
+      "interactions": 4784,
+      "long_views": 1529
+    },
+    {
+      "weekday": 4,
+      "hour": 12,
+      "interactions": 5794,
+      "long_views": 1996
+    },
+    {
+      "weekday": 4,
+      "hour": 13,
+      "interactions": 5661,
+      "long_views": 1934
+    },
+    {
+      "weekday": 4,
+      "hour": 14,
+      "interactions": 4592,
+      "long_views": 1507
+    },
+    {
+      "weekday": 4,
+      "hour": 15,
+      "interactions": 4880,
+      "long_views": 1613
+    },
+    {
+      "weekday": 4,
+      "hour": 16,
+      "interactions": 6049,
+      "long_views": 1887
+    },
+    {
+      "weekday": 4,
+      "hour": 17,
+      "interactions": 7305,
+      "long_views": 2475
+    },
+    {
+      "weekday": 4,
+      "hour": 18,
+      "interactions": 7241,
+      "long_views": 2648
+    },
+    {
+      "weekday": 4,
+      "hour": 19,
+      "interactions": 7349,
+      "long_views": 2487
+    },
+    {
+      "weekday": 4,
+      "hour": 20,
+      "interactions": 7551,
+      "long_views": 2547
+    },
+    {
+      "weekday": 4,
+      "hour": 21,
+      "interactions": 8188,
+      "long_views": 2700
+    },
+    {
+      "weekday": 4,
+      "hour": 22,
+      "interactions": 8751,
+      "long_views": 3015
+    },
+    {
+      "weekday": 4,
+      "hour": 23,
+      "interactions": 7337,
+      "long_views": 2517
+    },
+    {
+      "weekday": 5,
+      "hour": 0,
+      "interactions": 4770,
+      "long_views": 1656
+    },
+    {
+      "weekday": 5,
+      "hour": 1,
+      "interactions": 2898,
+      "long_views": 1062
+    },
+    {
+      "weekday": 5,
+      "hour": 2,
+      "interactions": 1797,
+      "long_views": 637
+    },
+    {
+      "weekday": 5,
+      "hour": 3,
+      "interactions": 1128,
+      "long_views": 406
+    },
+    {
+      "weekday": 5,
+      "hour": 4,
+      "interactions": 817,
+      "long_views": 281
+    },
+    {
+      "weekday": 5,
+      "hour": 5,
+      "interactions": 1004,
+      "long_views": 342
+    },
+    {
+      "weekday": 5,
+      "hour": 6,
+      "interactions": 1968,
+      "long_views": 716
+    },
+    {
+      "weekday": 5,
+      "hour": 7,
+      "interactions": 3474,
+      "long_views": 1382
+    },
+    {
+      "weekday": 5,
+      "hour": 8,
+      "interactions": 4573,
+      "long_views": 1745
+    },
+    {
+      "weekday": 5,
+      "hour": 9,
+      "interactions": 5242,
+      "long_views": 2007
+    },
+    {
+      "weekday": 5,
+      "hour": 10,
+      "interactions": 6013,
+      "long_views": 2259
+    },
+    {
+      "weekday": 5,
+      "hour": 11,
+      "interactions": 6369,
+      "long_views": 2420
+    },
+    {
+      "weekday": 5,
+      "hour": 12,
+      "interactions": 7139,
+      "long_views": 2625
+    },
+    {
+      "weekday": 5,
+      "hour": 13,
+      "interactions": 7268,
+      "long_views": 2651
+    },
+    {
+      "weekday": 5,
+      "hour": 14,
+      "interactions": 7282,
+      "long_views": 2593
+    },
+    {
+      "weekday": 5,
+      "hour": 15,
+      "interactions": 8125,
+      "long_views": 2755
+    },
+    {
+      "weekday": 5,
+      "hour": 16,
+      "interactions": 9813,
+      "long_views": 3504
+    },
+    {
+      "weekday": 5,
+      "hour": 17,
+      "interactions": 10719,
+      "long_views": 3775
+    },
+    {
+      "weekday": 5,
+      "hour": 18,
+      "interactions": 11084,
+      "long_views": 3876
+    },
+    {
+      "weekday": 5,
+      "hour": 19,
+      "interactions": 12556,
+      "long_views": 3962
+    },
+    {
+      "weekday": 5,
+      "hour": 20,
+      "interactions": 14128,
+      "long_views": 4567
+    },
+    {
+      "weekday": 5,
+      "hour": 21,
+      "interactions": 16740,
+      "long_views": 5363
+    },
+    {
+      "weekday": 5,
+      "hour": 22,
+      "interactions": 17602,
+      "long_views": 5807
+    },
+    {
+      "weekday": 5,
+      "hour": 23,
+      "interactions": 14013,
+      "long_views": 4791
+    },
+    {
+      "weekday": 6,
+      "hour": 0,
+      "interactions": 9326,
+      "long_views": 3108
+    },
+    {
+      "weekday": 6,
+      "hour": 1,
+      "interactions": 5857,
+      "long_views": 1974
+    },
+    {
+      "weekday": 6,
+      "hour": 2,
+      "interactions": 3954,
+      "long_views": 1417
+    },
+    {
+      "weekday": 6,
+      "hour": 3,
+      "interactions": 2487,
+      "long_views": 825
+    },
+    {
+      "weekday": 6,
+      "hour": 4,
+      "interactions": 1872,
+      "long_views": 685
+    },
+    {
+      "weekday": 6,
+      "hour": 5,
+      "interactions": 2526,
+      "long_views": 875
+    },
+    {
+      "weekday": 6,
+      "hour": 6,
+      "interactions": 5286,
+      "long_views": 2093
+    },
+    {
+      "weekday": 6,
+      "hour": 7,
+      "interactions": 9342,
+      "long_views": 3779
+    },
+    {
+      "weekday": 6,
+      "hour": 8,
+      "interactions": 12519,
+      "long_views": 5068
+    },
+    {
+      "weekday": 6,
+      "hour": 9,
+      "interactions": 14318,
+      "long_views": 5356
+    },
+    {
+      "weekday": 6,
+      "hour": 10,
+      "interactions": 15112,
+      "long_views": 5457
+    },
+    {
+      "weekday": 6,
+      "hour": 11,
+      "interactions": 16301,
+      "long_views": 5731
+    },
+    {
+      "weekday": 6,
+      "hour": 12,
+      "interactions": 17873,
+      "long_views": 6353
+    },
+    {
+      "weekday": 6,
+      "hour": 13,
+      "interactions": 17571,
+      "long_views": 6231
+    },
+    {
+      "weekday": 6,
+      "hour": 14,
+      "interactions": 16721,
+      "long_views": 5935
+    },
+    {
+      "weekday": 6,
+      "hour": 15,
+      "interactions": 16183,
+      "long_views": 5395
+    },
+    {
+      "weekday": 6,
+      "hour": 16,
+      "interactions": 16942,
+      "long_views": 5529
+    },
+    {
+      "weekday": 6,
+      "hour": 17,
+      "interactions": 17178,
+      "long_views": 5515
+    },
+    {
+      "weekday": 6,
+      "hour": 18,
+      "interactions": 17584,
+      "long_views": 5611
+    },
+    {
+      "weekday": 6,
+      "hour": 19,
+      "interactions": 19246,
+      "long_views": 6019
+    },
+    {
+      "weekday": 6,
+      "hour": 20,
+      "interactions": 21131,
+      "long_views": 6584
+    },
+    {
+      "weekday": 6,
+      "hour": 21,
+      "interactions": 25204,
+      "long_views": 7898
+    },
+    {
+      "weekday": 6,
+      "hour": 22,
+      "interactions": 24131,
+      "long_views": 7750
+    },
+    {
+      "weekday": 6,
+      "hour": 23,
+      "interactions": 17836,
+      "long_views": 5751
+    }
+  ],
+  "action_totals": {
+    "long_view": 476724,
+    "is_like": 26546,
+    "is_comment": 3657,
+    "is_forward": 1382,
+    "is_follow": 1543,
+    "is_hate": 710
+  }
+}

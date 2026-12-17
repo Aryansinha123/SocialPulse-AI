@@ -1,0 +1,2486 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (KuaiRand\055Pure Detailed Data Dictionary)
+/Subject (AdIntel AI \174 Six\055file dataset reference)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 23
+/Kids [ 4 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 53 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 8 0 R
+/Parent 2 0 R
+/Annots [ 56 0 R 59 0 R 62 0 R 65 0 R 68 0 R 71 0 R ]
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier
+>>
+endobj
+8 0 obj
+<<
+/Length 4313
+>>
+stream
+0.055 0.130 0.170 rg 0 557 612 235 re f
+0.280 0.870 0.740 rg 43 729 30 3 re f
+BT /F2 12 Tf 0.550 0.890 0.840 rg 1 0 0 1 43 707 Tm (ADINTEL AI   /   DATA REFERENCE) Tj ET
+BT /F2 38 Tf 1.000 1.000 1.000 rg 1 0 0 1 43 650 Tm (KuaiRand-Pure) Tj ET
+BT /F1 27 Tf 1.000 1.000 1.000 rg 1 0 0 1 43 608 Tm (Detailed Data Dictionary) Tj ET
+BT /F2 11 Tf 0.700 0.860 0.860 rg 1 0 0 1 43 579 Tm (6 CSV files   /   152 column entries   /   one verified release) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 533 Tm (CONTENTS  /  CLICK A FILE TO JUMP) Tj ET
+BT /F2 10 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 505 Tm (01) Tj ET
+BT /F2 13 Tf 0.100 0.150 0.210 rg 1 0 0 1 72 505 Tm (Early standard log) Tj ET
+BT /F3 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 72 491 Tm (log_standard_4_08_to_4_21_pure.csv) Tj ET
+BT /F2 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 468 505 Tm (19 columns) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 543 505 Tm (02) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 482 m 569 482 l S
+BT /F2 10 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 462 Tm (02) Tj ET
+BT /F2 13 Tf 0.100 0.150 0.210 rg 1 0 0 1 72 462 Tm (Later standard log) Tj ET
+BT /F3 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 72 448 Tm (log_standard_4_22_to_5_08_pure.csv) Tj ET
+BT /F2 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 468 462 Tm (19 columns) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 543 462 Tm (05) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 439 m 569 439 l S
+BT /F2 10 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 419 Tm (03) Tj ET
+BT /F2 13 Tf 0.100 0.150 0.210 rg 1 0 0 1 72 419 Tm (Random-exposure log) Tj ET
+BT /F3 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 72 405 Tm (log_random_4_22_to_5_08_pure.csv) Tj ET
+BT /F2 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 468 419 Tm (19 columns) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 543 419 Tm (08) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 396 m 569 396 l S
+BT /F2 10 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 376 Tm (04) Tj ET
+BT /F2 13 Tf 0.100 0.150 0.210 rg 1 0 0 1 72 376 Tm (User attributes) Tj ET
+BT /F3 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 72 362 Tm (user_features_pure.csv) Tj ET
+BT /F2 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 468 376 Tm (31 columns) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 543 376 Tm (11) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 353 m 569 353 l S
+BT /F2 10 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 333 Tm (05) Tj ET
+BT /F2 13 Tf 0.100 0.150 0.210 rg 1 0 0 1 72 333 Tm (Basic video metadata) Tj ET
+BT /F3 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 72 319 Tm (video_features_basic_pure.csv) Tj ET
+BT /F2 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 468 333 Tm (12 columns) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 543 333 Tm (15) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 310 m 569 310 l S
+BT /F2 10 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 290 Tm (06) Tj ET
+BT /F2 13 Tf 0.100 0.150 0.210 rg 1 0 0 1 72 290 Tm (Video aggregate statistics) Tj ET
+BT /F3 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 72 276 Tm (video_features_statistic_pure.csv) Tj ET
+BT /F2 9 Tf 0.260 0.340 0.410 rg 1 0 0 1 468 290 Tm (52 columns) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 543 290 Tm (17) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 267 m 569 267 l S
+0.940 0.970 0.980 rg 43 96 526 139 re f
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 56 217 Tm (WHERE THE CSV FILES LIVE) Tj ET
+BT /F3 9.5 Tf 0.100 0.150 0.210 rg 1 0 0 1 56 199 Tm (data\\raw\\kuairand-pure\\KuaiRand-Pure.tar.gz) Tj ET
+BT /F1 9.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 56 183 Tm (All six are inside the archive under KuaiRand-Pure/data/. For the verified) Tj ET
+BT /F1 9.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 56 170 Tm (engagement notebook, use the intact archive rather than uploading six extracted) Tj ET
+BT /F1 9.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 56 157 Tm (CSVs.) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 56 146 Tm (HOW TO READ THE ROLE LABELS) Tj ET
+BT /F1 9.2 Tf 0.260 0.340 0.410 rg 1 0 0 1 56 130 Tm (FEATURE = candidate as documented; TARGET = outcome to predict; OUTCOME = observed after) Tj ET
+BT /F1 9.2 Tf 0.260 0.340 0.410 rg 1 0 0 1 56 118 Tm (the impression. KEY/AUDIT aid joins and checks. METADATA requires point-in-time) Tj ET
+BT /F1 9.2 Tf 0.260 0.340 0.410 rg 1 0 0 1 56 106 Tm (verification; SNAPSHOT/AGGREGATE require a proven cutoff.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 01) Tj ET
+endstream
+endobj
+9 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 10 0 R
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 6512
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (01  Early standard log) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (log_standard_4_08_to_4_21_pure.csv) Tj ET
+BT /F3 8.2 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 676 Tm (KuaiRand-Pure/data/log_standard_4_08_to_4_21_pure.csv) Tj ET
+0.940 0.970 0.980 rg 43 634 526 27 re f
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 55 643 Tm (1,141,112 DATA ROWS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 210 643 Tm (19 COLUMNS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 345 643 Tm (ARCHIVE ORDER) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 612 Tm (April 8 to April 21, 2022. Standard recommendations for the earlier period; is_rand) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 598 Tm (is 0 in every row.) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 576 Tm (Build earlier user or video history only using events before the scored impression.) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 562 Tm (This filtered release is not a complete user timeline.) Tj ET
+0.055 0.130 0.170 rg 43 526 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 535 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 535 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 535 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 02) Tj ET
+0.940 0.970 0.980 rg 43 465 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 504 Tm (01) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 504 Tm (user_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 489 Tm (int ID  /  KEY) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 477 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 505.0 Tm (Re-indexed user identifier. Join the user table on this) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 493.5 Tm (field; do not use its numeric order.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 465 m 569 465 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 448 Tm (02) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 448 Tm (video_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 433 Tm (int ID  /  KEY) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 421 Tm (Example: 1527) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 449.0 Tm (Re-indexed video identifier. Join video metadata and) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 437.5 Tm (statistics on this field; do not treat it as a number) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 426.0 Tm (with magnitude.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 408.5 m 569 408.5 l S
+0.940 0.970 0.980 rg 43 352.0 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 391.5 Tm (03) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 391.5 Tm (date) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 376.5 Tm (int YYYYMMDD  /  AUDIT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 364.5 Tm (Example: 20220411) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 392.5 Tm (Released interaction calendar date. Check against the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 381.0 Tm (timestamp and do not use it as the final authority for) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 369.5 Tm (chronological splits.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 352.0 m 569 352.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 335.0 Tm (04) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 335.0 Tm (hourmin) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 320.0 Tm (int time code  /  AUDIT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 308.0 Tm (Example: 1900) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 336.0 Tm (Released hour code. Each log has 24 distinct values) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 324.5 Tm (presented as whole-hour codes such as 1900. Derive) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 313.0 Tm (Asia/Shanghai hour from time_ms for modeling and) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 301.5 Tm (ordering.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 284.0 m 569 284.0 l S
+0.940 0.970 0.980 rg 43 227.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 267.0 Tm (05) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 267.0 Tm (time_ms) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 252.0 Tm (int, epoch ms  /  FEATURE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 240.0 Tm (Example: 1649675512388) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 268.0 Tm (Interaction timestamp in milliseconds. Use it for) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 256.5 Tm (temporal splits and derive the hour in Asia/Shanghai.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 245.0 Tm (Keep the raw timestamp for ordering and audit.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 227.5 m 569 227.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 210.5 Tm (06) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 210.5 Tm (is_click) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 195.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 183.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 211.5 Tm (Click in the two-column interface, but a valid-play flag) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 200.0 Tm (in the one-column interface. Valid play is full length) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 188.5 Tm (for videos at most 7 seconds and more than 7 seconds) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 177.0 Tm (otherwise. It is not a universal ad-click label.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 159.5 m 569 159.5 l S
+0.940 0.970 0.980 rg 43 103.0 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 142.5 Tm (07) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 142.5 Tm (is_like) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 127.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 115.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 143.5 Tm (Whether the viewer pressed Like for this interaction.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 132.0 Tm (Exclude from the current-row prediction; past events can) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 120.5 Tm (inform time-safe history.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 103.0 m 569 103.0 l S
+endstream
+endobj
+11 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 12 0 R
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 7544
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (01  Early standard log) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (log_standard_4_08_to_4_21_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 03) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (08) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (is_follow) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Whether the viewer followed the video's author in) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (connection with this interaction. It is not the user's) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (existing follow count.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 576.5 m 569 576.5 l S
+0.940 0.970 0.980 rg 43 520.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 559.5 Tm (09) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 559.5 Tm (is_comment) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 544.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 532.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 560.5 Tm (Whether the viewer posted a comment on the video during) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.0 Tm (the interaction. It does not count multiple comments.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 520.5 m 569 520.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 503.5 Tm (10) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 503.5 Tm (is_forward) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 488.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 476.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 504.5 Tm (Whether the viewer forwarded the video in this) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 493.0 Tm (interaction. Do not equate it with the separate) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 481.5 Tm (aggregate sharing statistics.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 464.0 m 569 464.0 l S
+0.940 0.970 0.980 rg 43 407.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 447.0 Tm (11) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 447.0 Tm (is_hate) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 432.0 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 420.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 448.0 Tm (Whether the interaction registered the publisher's) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 436.5 Tm (explicit negative or hate feedback. A zero does not) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 425.0 Tm (prove the viewer liked the video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 407.5 m 569 407.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 390.5 Tm (12) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 390.5 Tm (long_view) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 375.5 Tm (0/1  /  TARGET) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 363.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 391.5 Tm (The AdIntel engagement label. A watch qualifies if it) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 380.0 Tm (reaches the entire duration for videos up to 18,000 ms,) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 368.5 Tm (or at least 18,000 ms for longer videos.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 351.0 m 569 351.0 l S
+0.940 0.970 0.980 rg 43 294.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 334.0 Tm (13) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 334.0 Tm (play_time_ms) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 319.0 Tm (int, ms  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 307.0 Tm (Example: 1385) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 335.0 Tm (How long the viewer played the video. It directly) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 323.5 Tm (determines long_view with duration_ms, so using it on) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 312.0 Tm (the same row leaks the answer.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 294.5 m 569 294.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 277.5 Tm (14) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 277.5 Tm (duration_ms) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 262.5 Tm (int, ms  /  FEATURE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 250.5 Tm (Example: 209900) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 278.5 Tm (Full video length, available before viewing if served) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 267.0 Tm (with the video. Convert to seconds for display, but) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 255.5 Tm (retain the underlying numeric scale consistently.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 238.0 m 569 238.0 l S
+0.940 0.970 0.980 rg 43 181.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 221.0 Tm (15) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 221.0 Tm (profile_stay_time) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 206.0 Tm (int duration  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 194.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 222.0 Tm (Time spent on the author's profile after entering it.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 210.5 Tm (The upstream schema does not clearly specify units here.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 199.0 Tm (Keep raw for audit and exclude as a current-row feature.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 181.5 m 569 181.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 164.5 Tm (16) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 164.5 Tm (comment_stay_time) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 149.5 Tm (int duration  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 137.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 165.5 Tm (Time spent in the video's comments section. The upstream) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 154.0 Tm (schema does not clearly specify units here. Do not) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 142.5 Tm (assume zero means a separate event was observed.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 125.0 m 569 125.0 l S
+0.940 0.970 0.980 rg 43 69.0 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 108.0 Tm (17) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 108.0 Tm (is_profile_enter) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 93.0 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 81.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 109.0 Tm (Whether the viewer opened the author's profile. This is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 97.5 Tm (a response, not an impression-time input.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 69.0 m 569 69.0 l S
+endstream
+endobj
+13 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 14 0 R
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 2281
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (01  Early standard log) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (log_standard_4_08_to_4_21_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 04) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (18) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (is_rand) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (0/1  /  AUDIT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Whether the video came from random intervention. Keep to) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (distinguish collection policies and slices; not a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (production engagement feature by default.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 576.5 m 569 576.5 l S
+0.940 0.970 0.980 rg 43 508.5 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 559.5 Tm (19) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 559.5 Tm (tab) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 544.5 Tm (int category  /  FEATURE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 532.5 Tm (Example: 1) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 560.5 Tm (App screen or recommendation scenario as an encoded) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.0 Tm (category \(0 to 14 per publisher\). Keep categorical; a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 537.5 Tm (full code-to-name mapping is not supplied in the cited) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 526.0 Tm (schema.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 508.5 m 569 508.5 l S
+endstream
+endobj
+15 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 16 0 R
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 6624
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (02  Later standard log) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (log_standard_4_22_to_5_08_pure.csv) Tj ET
+BT /F3 8.2 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 676 Tm (KuaiRand-Pure/data/log_standard_4_22_to_5_08_pure.csv) Tj ET
+0.940 0.970 0.980 rg 43 634 526 27 re f
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 55 643 Tm (295,497 DATA ROWS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 210 643 Tm (19 COLUMNS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 345 643 Tm (ARCHIVE ORDER) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 612 Tm (April 22 to May 8, 2022. Standard recommendations during the experiment period;) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 598 Tm (is_rand is 0 throughout.) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 576 Tm (The current engagement notebook uses this file. Convert time_ms to Asia/Shanghai,) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 562 Tm (then hold out May 8 \(15,581 rows\). The current features are duration_ms, tab and hour) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 548 Tm (derived from time_ms.) Tj ET
+0.055 0.130 0.170 rg 43 512 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 521 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 521 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 521 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 05) Tj ET
+0.940 0.970 0.980 rg 43 451 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 490 Tm (01) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 490 Tm (user_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 475 Tm (int ID  /  KEY) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 463 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 491.0 Tm (Re-indexed user identifier. Join the user table on this) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 479.5 Tm (field; do not use its numeric order.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 451 m 569 451 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 434 Tm (02) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 434 Tm (video_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 419 Tm (int ID  /  KEY) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 407 Tm (Example: 7531) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 435.0 Tm (Re-indexed video identifier. Join video metadata and) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 423.5 Tm (statistics on this field; do not treat it as a number) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 412.0 Tm (with magnitude.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 394.5 m 569 394.5 l S
+0.940 0.970 0.980 rg 43 338.0 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 377.5 Tm (03) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 377.5 Tm (date) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 362.5 Tm (int YYYYMMDD  /  AUDIT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 350.5 Tm (Example: 20220422) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 378.5 Tm (Released interaction calendar date. Check against the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 367.0 Tm (timestamp and do not use it as the final authority for) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 355.5 Tm (chronological splits.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 338.0 m 569 338.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 321.0 Tm (04) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 321.0 Tm (hourmin) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 306.0 Tm (int time code  /  AUDIT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 294.0 Tm (Example: 1600) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 322.0 Tm (Released hour code. Each log has 24 distinct values) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 310.5 Tm (presented as whole-hour codes such as 1900. Derive) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 299.0 Tm (Asia/Shanghai hour from time_ms for modeling and) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 287.5 Tm (ordering.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 270.0 m 569 270.0 l S
+0.940 0.970 0.980 rg 43 213.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 253.0 Tm (05) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 253.0 Tm (time_ms) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 238.0 Tm (int, epoch ms  /  FEATURE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 226.0 Tm (Example: 1650615878629) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 254.0 Tm (Interaction timestamp in milliseconds. Use it for) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 242.5 Tm (temporal splits and derive the hour in Asia/Shanghai.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 231.0 Tm (Keep the raw timestamp for ordering and audit.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 213.5 m 569 213.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 196.5 Tm (06) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 196.5 Tm (is_click) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 181.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 169.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 197.5 Tm (Click in the two-column interface, but a valid-play flag) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 186.0 Tm (in the one-column interface. Valid play is full length) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 174.5 Tm (for videos at most 7 seconds and more than 7 seconds) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 163.0 Tm (otherwise. It is not a universal ad-click label.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 145.5 m 569 145.5 l S
+0.940 0.970 0.980 rg 43 89.0 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 128.5 Tm (07) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 128.5 Tm (is_like) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 113.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 101.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 129.5 Tm (Whether the viewer pressed Like for this interaction.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 118.0 Tm (Exclude from the current-row prediction; past events can) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 106.5 Tm (inform time-safe history.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 89.0 m 569 89.0 l S
+endstream
+endobj
+17 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 18 0 R
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 7541
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (02  Later standard log) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (log_standard_4_22_to_5_08_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 06) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (08) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (is_follow) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Whether the viewer followed the video's author in) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (connection with this interaction. It is not the user's) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (existing follow count.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 576.5 m 569 576.5 l S
+0.940 0.970 0.980 rg 43 520.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 559.5 Tm (09) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 559.5 Tm (is_comment) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 544.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 532.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 560.5 Tm (Whether the viewer posted a comment on the video during) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.0 Tm (the interaction. It does not count multiple comments.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 520.5 m 569 520.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 503.5 Tm (10) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 503.5 Tm (is_forward) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 488.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 476.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 504.5 Tm (Whether the viewer forwarded the video in this) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 493.0 Tm (interaction. Do not equate it with the separate) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 481.5 Tm (aggregate sharing statistics.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 464.0 m 569 464.0 l S
+0.940 0.970 0.980 rg 43 407.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 447.0 Tm (11) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 447.0 Tm (is_hate) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 432.0 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 420.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 448.0 Tm (Whether the interaction registered the publisher's) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 436.5 Tm (explicit negative or hate feedback. A zero does not) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 425.0 Tm (prove the viewer liked the video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 407.5 m 569 407.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 390.5 Tm (12) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 390.5 Tm (long_view) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 375.5 Tm (0/1  /  TARGET) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 363.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 391.5 Tm (The AdIntel engagement label. A watch qualifies if it) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 380.0 Tm (reaches the entire duration for videos up to 18,000 ms,) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 368.5 Tm (or at least 18,000 ms for longer videos.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 351.0 m 569 351.0 l S
+0.940 0.970 0.980 rg 43 294.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 334.0 Tm (13) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 334.0 Tm (play_time_ms) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 319.0 Tm (int, ms  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 307.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 335.0 Tm (How long the viewer played the video. It directly) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 323.5 Tm (determines long_view with duration_ms, so using it on) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 312.0 Tm (the same row leaks the answer.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 294.5 m 569 294.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 277.5 Tm (14) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 277.5 Tm (duration_ms) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 262.5 Tm (int, ms  /  FEATURE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 250.5 Tm (Example: 134156) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 278.5 Tm (Full video length, available before viewing if served) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 267.0 Tm (with the video. Convert to seconds for display, but) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 255.5 Tm (retain the underlying numeric scale consistently.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 238.0 m 569 238.0 l S
+0.940 0.970 0.980 rg 43 181.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 221.0 Tm (15) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 221.0 Tm (profile_stay_time) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 206.0 Tm (int duration  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 194.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 222.0 Tm (Time spent on the author's profile after entering it.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 210.5 Tm (The upstream schema does not clearly specify units here.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 199.0 Tm (Keep raw for audit and exclude as a current-row feature.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 181.5 m 569 181.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 164.5 Tm (16) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 164.5 Tm (comment_stay_time) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 149.5 Tm (int duration  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 137.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 165.5 Tm (Time spent in the video's comments section. The upstream) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 154.0 Tm (schema does not clearly specify units here. Do not) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 142.5 Tm (assume zero means a separate event was observed.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 125.0 m 569 125.0 l S
+0.940 0.970 0.980 rg 43 69.0 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 108.0 Tm (17) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 108.0 Tm (is_profile_enter) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 93.0 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 81.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 109.0 Tm (Whether the viewer opened the author's profile. This is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 97.5 Tm (a response, not an impression-time input.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 69.0 m 569 69.0 l S
+endstream
+endobj
+19 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 20 0 R
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 2281
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (02  Later standard log) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (log_standard_4_22_to_5_08_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 07) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (18) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (is_rand) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (0/1  /  AUDIT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Whether the video came from random intervention. Keep to) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (distinguish collection policies and slices; not a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (production engagement feature by default.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 576.5 m 569 576.5 l S
+0.940 0.970 0.980 rg 43 508.5 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 559.5 Tm (19) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 559.5 Tm (tab) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 544.5 Tm (int category  /  FEATURE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 532.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 560.5 Tm (App screen or recommendation scenario as an encoded) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.0 Tm (category \(0 to 14 per publisher\). Keep categorical; a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 537.5 Tm (full code-to-name mapping is not supplied in the cited) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 526.0 Tm (schema.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 508.5 m 569 508.5 l S
+endstream
+endobj
+21 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 22 0 R
+/Parent 2 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 6658
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (03  Random-exposure log) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (log_random_4_22_to_5_08_pure.csv) Tj ET
+BT /F3 8.2 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 676 Tm (KuaiRand-Pure/data/log_random_4_22_to_5_08_pure.csv) Tj ET
+0.940 0.970 0.980 rg 43 634 526 27 re f
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 55 643 Tm (1,186,059 DATA ROWS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 210 643 Tm (19 COLUMNS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 345 643 Tm (ARCHIVE ORDER) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 612 Tm (April 22 to May 8, 2022. Interactions following randomly inserted videos from the) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 598 Tm (candidate pool; is_rand is 1 throughout.) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 576 Tm (Evaluate a separately trained engagement model on this policy slice. Keep scores) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 562 Tm (separate from standard exposures. Random exposure here is not the Criteo ad treatment) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 548 Tm (and does not make this an uplift dataset.) Tj ET
+0.055 0.130 0.170 rg 43 512 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 521 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 521 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 521 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 08) Tj ET
+0.940 0.970 0.980 rg 43 451 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 490 Tm (01) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 490 Tm (user_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 475 Tm (int ID  /  KEY) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 463 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 491.0 Tm (Re-indexed user identifier. Join the user table on this) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 479.5 Tm (field; do not use its numeric order.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 451 m 569 451 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 434 Tm (02) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 434 Tm (video_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 419 Tm (int ID  /  KEY) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 407 Tm (Example: 5543) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 435.0 Tm (Re-indexed video identifier. Join video metadata and) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 423.5 Tm (statistics on this field; do not treat it as a number) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 412.0 Tm (with magnitude.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 394.5 m 569 394.5 l S
+0.940 0.970 0.980 rg 43 338.0 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 377.5 Tm (03) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 377.5 Tm (date) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 362.5 Tm (int YYYYMMDD  /  AUDIT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 350.5 Tm (Example: 20220430) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 378.5 Tm (Released interaction calendar date. Check against the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 367.0 Tm (timestamp and do not use it as the final authority for) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 355.5 Tm (chronological splits.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 338.0 m 569 338.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 321.0 Tm (04) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 321.0 Tm (hourmin) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 306.0 Tm (int time code  /  AUDIT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 294.0 Tm (Example: 1800) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 322.0 Tm (Released hour code. Each log has 24 distinct values) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 310.5 Tm (presented as whole-hour codes such as 1900. Derive) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 299.0 Tm (Asia/Shanghai hour from time_ms for modeling and) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 287.5 Tm (ordering.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 270.0 m 569 270.0 l S
+0.940 0.970 0.980 rg 43 213.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 253.0 Tm (05) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 253.0 Tm (time_ms) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 238.0 Tm (int, epoch ms  /  FEATURE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 226.0 Tm (Example: 1651314030792) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 254.0 Tm (Interaction timestamp in milliseconds. Use it for) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 242.5 Tm (temporal splits and derive the hour in Asia/Shanghai.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 231.0 Tm (Keep the raw timestamp for ordering and audit.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 213.5 m 569 213.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 196.5 Tm (06) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 196.5 Tm (is_click) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 181.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 169.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 197.5 Tm (Click in the two-column interface, but a valid-play flag) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 186.0 Tm (in the one-column interface. Valid play is full length) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 174.5 Tm (for videos at most 7 seconds and more than 7 seconds) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 163.0 Tm (otherwise. It is not a universal ad-click label.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 145.5 m 569 145.5 l S
+0.940 0.970 0.980 rg 43 89.0 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 128.5 Tm (07) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 128.5 Tm (is_like) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 113.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 101.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 129.5 Tm (Whether the viewer pressed Like for this interaction.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 118.0 Tm (Exclude from the current-row prediction; past events can) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 106.5 Tm (inform time-safe history.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 89.0 m 569 89.0 l S
+endstream
+endobj
+23 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 24 0 R
+/Parent 2 0 R
+>>
+endobj
+24 0 obj
+<<
+/Length 7541
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (03  Random-exposure log) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (log_random_4_22_to_5_08_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 09) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (08) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (is_follow) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Whether the viewer followed the video's author in) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (connection with this interaction. It is not the user's) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (existing follow count.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 576.5 m 569 576.5 l S
+0.940 0.970 0.980 rg 43 520.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 559.5 Tm (09) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 559.5 Tm (is_comment) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 544.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 532.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 560.5 Tm (Whether the viewer posted a comment on the video during) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.0 Tm (the interaction. It does not count multiple comments.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 520.5 m 569 520.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 503.5 Tm (10) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 503.5 Tm (is_forward) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 488.5 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 476.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 504.5 Tm (Whether the viewer forwarded the video in this) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 493.0 Tm (interaction. Do not equate it with the separate) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 481.5 Tm (aggregate sharing statistics.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 464.0 m 569 464.0 l S
+0.940 0.970 0.980 rg 43 407.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 447.0 Tm (11) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 447.0 Tm (is_hate) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 432.0 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 420.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 448.0 Tm (Whether the interaction registered the publisher's) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 436.5 Tm (explicit negative or hate feedback. A zero does not) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 425.0 Tm (prove the viewer liked the video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 407.5 m 569 407.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 390.5 Tm (12) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 390.5 Tm (long_view) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 375.5 Tm (0/1  /  TARGET) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 363.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 391.5 Tm (The AdIntel engagement label. A watch qualifies if it) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 380.0 Tm (reaches the entire duration for videos up to 18,000 ms,) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 368.5 Tm (or at least 18,000 ms for longer videos.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 351.0 m 569 351.0 l S
+0.940 0.970 0.980 rg 43 294.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 334.0 Tm (13) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 334.0 Tm (play_time_ms) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 319.0 Tm (int, ms  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 307.0 Tm (Example: 863) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 335.0 Tm (How long the viewer played the video. It directly) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 323.5 Tm (determines long_view with duration_ms, so using it on) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 312.0 Tm (the same row leaks the answer.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 294.5 m 569 294.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 277.5 Tm (14) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 277.5 Tm (duration_ms) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 262.5 Tm (int, ms  /  FEATURE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 250.5 Tm (Example: 30066) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 278.5 Tm (Full video length, available before viewing if served) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 267.0 Tm (with the video. Convert to seconds for display, but) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 255.5 Tm (retain the underlying numeric scale consistently.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 238.0 m 569 238.0 l S
+0.940 0.970 0.980 rg 43 181.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 221.0 Tm (15) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 221.0 Tm (profile_stay_time) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 206.0 Tm (int duration  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 194.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 222.0 Tm (Time spent on the author's profile after entering it.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 210.5 Tm (The upstream schema does not clearly specify units here.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 199.0 Tm (Keep raw for audit and exclude as a current-row feature.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 181.5 m 569 181.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 164.5 Tm (16) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 164.5 Tm (comment_stay_time) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 149.5 Tm (int duration  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 137.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 165.5 Tm (Time spent in the video's comments section. The upstream) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 154.0 Tm (schema does not clearly specify units here. Do not) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 142.5 Tm (assume zero means a separate event was observed.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 125.0 m 569 125.0 l S
+0.940 0.970 0.980 rg 43 69.0 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 108.0 Tm (17) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 108.0 Tm (is_profile_enter) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 93.0 Tm (0/1  /  OUTCOME) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 81.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 109.0 Tm (Whether the viewer opened the author's profile. This is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 97.5 Tm (a response, not an impression-time input.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 69.0 m 569 69.0 l S
+endstream
+endobj
+25 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 26 0 R
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 2280
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (03  Random-exposure log) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (log_random_4_22_to_5_08_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 10) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (18) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (is_rand) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (0/1  /  AUDIT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 1) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Whether the video came from random intervention. Keep to) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (distinguish collection policies and slices; not a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (production engagement feature by default.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 576.5 m 569 576.5 l S
+0.940 0.970 0.980 rg 43 508.5 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 559.5 Tm (19) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 559.5 Tm (tab) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 544.5 Tm (int category  /  FEATURE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 532.5 Tm (Example: 1) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 560.5 Tm (App screen or recommendation scenario as an encoded) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.0 Tm (category \(0 to 14 per publisher\). Keep categorical; a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 537.5 Tm (full code-to-name mapping is not supplied in the cited) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 526.0 Tm (schema.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 508.5 m 569 508.5 l S
+endstream
+endobj
+27 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 28 0 R
+/Parent 2 0 R
+>>
+endobj
+28 0 obj
+<<
+/Length 6501
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (04  User attributes) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (user_features_pure.csv) Tj ET
+BT /F3 8.2 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 676 Tm (KuaiRand-Pure/data/user_features_pure.csv) Tj ET
+0.940 0.970 0.980 rg 43 634 526 27 re f
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 55 643 Tm (27,285 DATA ROWS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 210 643 Tm (31 COLUMNS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 345 643 Tm (ARCHIVE ORDER) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 612 Tm (One record per viewer ID in the release. Contains account attributes and 18 encoded) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 598 Tm (columns.) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 576 Tm (Join on user_id only within KuaiRand-Pure. Check unique keys and missing joins. Treat) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 562 Tm (snapshot-derived values as unavailable at impression time unless the cutoff is) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 548 Tm (established.) Tj ET
+0.055 0.130 0.170 rg 43 512 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 521 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 521 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 521 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 11) Tj ET
+0.940 0.970 0.980 rg 43 450.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 490 Tm (01) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 490 Tm (user_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 475 Tm (int ID  /  KEY) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 463 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 491.0 Tm (Re-indexed identifier of the viewer. Left-join onto the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 479.5 Tm (logs by user_id and confirm there is no row) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 468.0 Tm (multiplication.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 450.5 m 569 450.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 433.5 Tm (02) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 433.5 Tm (user_active_degree) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 418.5 Tm (string category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 406.5 Tm (Example: full_active) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 434.5 Tm (Released activity tier. Nine values occur, including) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 423.0 Tm (full_active, 2_14_day_new and UNKNOWN. Preserve unknown) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 411.5 Tm (as a distinct label and avoid assuming an ordinal scale.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 394.0 m 569 394.0 l S
+0.940 0.970 0.980 rg 43 337.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 377.0 Tm (03) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 377.0 Tm (is_lowactive_period) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 362.0 Tm (flag code  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 350.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 378.0 Tm (Indicates a low-activity period. Publisher does not give) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 366.5 Tm (the decision rule or historical timestamp for this) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 355.0 Tm (snapshot.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 337.5 m 569 337.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 320.5 Tm (04) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 320.5 Tm (is_live_streamer) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 305.5 Tm (flag code  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 293.5 Tm (Example: 1) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 321.5 Tm (Indicates whether the user is a live streamer. Raw -124) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 310.0 Tm (occurs; treat it as a separate unknown/sentinel) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 298.5 Tm (candidate, not as false.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 281.0 m 569 281.0 l S
+0.940 0.970 0.980 rg 43 224.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 264.0 Tm (05) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 264.0 Tm (is_video_author) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 249.0 Tm (flag code  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 237.0 Tm (Example: 1) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 265.0 Tm (Indicates whether the user has uploaded a video. It is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 253.5 Tm (different from author_id, which identifies the creator) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 242.0 Tm (tied to a video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 224.5 m 569 224.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 207.5 Tm (06) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 207.5 Tm (follow_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 192.5 Tm (int count  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 180.5 Tm (Example: 514) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 208.5 Tm (Number of other users this account follows. This is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 197.0 Tm (outgoing; it is not fan count or the post-impression) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 185.5 Tm (is_follow label.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 168.0 m 569 168.0 l S
+0.940 0.970 0.980 rg 43 111.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 151.0 Tm (07) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 151.0 Tm (follow_user_num_range) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 136.0 Tm (string bucket  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 124.0 Tm (Example: 500+) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 152.0 Tm (Binned version of outgoing follow count, e.g. \(0,10] or) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 140.5 Tm (500+. Treat as a label; usually pick either this or) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 129.0 Tm (follow_user_num.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 111.5 m 569 111.5 l S
+endstream
+endobj
+29 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 30 0 R
+/Parent 2 0 R
+>>
+endobj
+30 0 obj
+<<
+/Length 6807
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (04  User attributes) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (user_features_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 12) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (08) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (fans_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (int count  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 150) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Number of fans or followers of this account. This is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (incoming audience size.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 577 m 569 577 l S
+0.940 0.970 0.980 rg 43 521 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 560 Tm (09) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 560 Tm (fans_user_num_range) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 545 Tm (string bucket  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 533 Tm (Example: [100,1k\)) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 561.0 Tm (Binned fan count, e.g. [100,1k\). Preserve interval) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.5 Tm (spelling and handle unseen buckets explicitly.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 521 m 569 521 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 504 Tm (10) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 504 Tm (friend_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 489 Tm (int count  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 477 Tm (Example: 34) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 505.0 Tm (Number of friends as defined by the platform. Do not) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 493.5 Tm (equate this count with followers.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 465 m 569 465 l S
+0.940 0.970 0.980 rg 43 409 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 448 Tm (11) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 448 Tm (friend_user_num_range) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 433 Tm (string bucket  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 421 Tm (Example: [30,60\)) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 449.0 Tm (Binned friend count, e.g. [30,60\). Use as an alternate) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 437.5 Tm (representation of friend_user_num.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 409 m 569 409 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 392 Tm (12) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 392 Tm (register_days) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 377 Tm (int, days  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 365 Tm (Example: 799) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 393.0 Tm (Days since account registration as measured at the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 381.5 Tm (source snapshot. Not an event-specific tenure value) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 370.0 Tm (without a known snapshot date.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 352.5 m 569 352.5 l S
+0.940 0.970 0.980 rg 43 296.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 335.5 Tm (13) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 335.5 Tm (register_days_range) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 320.5 Tm (string bucket  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 308.5 Tm (Example: 730+) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 336.5 Tm (Binned account tenure, e.g. 181-365 or 730+. Missing or) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 325.0 Tm (unrecognized buckets should be kept distinct.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 296.5 m 569 296.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 279.5 Tm (14) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 279.5 Tm (onehot_feat0) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 264.5 Tm (binary category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 252.5 Tm (Example: 1) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 280.5 Tm (Encoded user attribute #0; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 269.0 Tm (from 0 to 1. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 257.5 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 246.0 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 228.5 m 569 228.5 l S
+0.940 0.970 0.980 rg 43 160.5 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 211.5 Tm (15) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 211.5 Tm (onehot_feat1) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 196.5 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 184.5 Tm (Example: 1) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 212.5 Tm (Encoded user attribute #1; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 201.0 Tm (from 0 to 6. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 189.5 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 178.0 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 160.5 m 569 160.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 143.5 Tm (16) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 143.5 Tm (onehot_feat2) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 128.5 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 116.5 Tm (Example: 29) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 144.5 Tm (Encoded user attribute #2; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 133.0 Tm (from 0 to 49. Its business meaning is not published.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 121.5 Tm (Keep it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 110.0 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 92.5 m 569 92.5 l S
+endstream
+endobj
+31 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 32 0 R
+/Parent 2 0 R
+>>
+endobj
+32 0 obj
+<<
+/Length 6815
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (04  User attributes) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (user_features_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 13) Tj ET
+0.940 0.970 0.980 rg 43 553.5 526 79.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (17) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (onehot_feat3) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 949) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Encoded user attribute #3; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (from 0 to 1470. Its business meaning is not published.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (Keep it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 582.5 Tm (separate representation. Fit rare-code handling on) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 571.0 Tm (training data only.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 553.5 m 569 553.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 536.5 Tm (18) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 536.5 Tm (onehot_feat4) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 521.5 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 509.5 Tm (Example: 1.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 537.5 Tm (Encoded user attribute #4; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 526.0 Tm (from 0 to 14. Its business meaning is not published.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 514.5 Tm (Keep it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 503.0 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 485.5 m 569 485.5 l S
+0.940 0.970 0.980 rg 43 417.5 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 468.5 Tm (19) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 468.5 Tm (onehot_feat5) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 453.5 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 441.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 469.5 Tm (Encoded user attribute #5; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 458.0 Tm (from 0 to 33. Its business meaning is not published.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 446.5 Tm (Keep it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 435.0 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 417.5 m 569 417.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 400.5 Tm (20) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 400.5 Tm (onehot_feat6) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 385.5 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 373.5 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 401.5 Tm (Encoded user attribute #6; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 390.0 Tm (from 0 to 2. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 378.5 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 367.0 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 349.5 m 569 349.5 l S
+0.940 0.970 0.980 rg 43 270.0 526 79.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 332.5 Tm (21) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 332.5 Tm (onehot_feat7) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 317.5 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 305.5 Tm (Example: 14) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 333.5 Tm (Encoded user attribute #7; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 322.0 Tm (from 0 to 117. Its business meaning is not published.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 310.5 Tm (Keep it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 299.0 Tm (separate representation. Fit rare-code handling on) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 287.5 Tm (training data only.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 270.0 m 569 270.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 253.0 Tm (22) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 253.0 Tm (onehot_feat8) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 238.0 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 226.0 Tm (Example: 135) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 254.0 Tm (Encoded user attribute #8; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 242.5 Tm (from 0 to 453. Its business meaning is not published.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 231.0 Tm (Keep it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 219.5 Tm (separate representation. Fit rare-code handling on) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 208.0 Tm (training data only.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 190.5 m 569 190.5 l S
+0.940 0.970 0.980 rg 43 122.5 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 173.5 Tm (23) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 173.5 Tm (onehot_feat9) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 158.5 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 146.5 Tm (Example: 6) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 174.5 Tm (Encoded user attribute #9; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 163.0 Tm (from 0 to 6. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 151.5 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 140.0 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 122.5 m 569 122.5 l S
+endstream
+endobj
+33 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 34 0 R
+/Parent 2 0 R
+>>
+endobj
+34 0 obj
+<<
+/Length 7280
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (04  User attributes) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (user_features_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 14) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (24) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (onehot_feat10) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 3) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Encoded user attribute #10; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (from 0 to 4. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 582.5 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 565.0 m 569 565.0 l S
+0.940 0.970 0.980 rg 43 497.0 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 548.0 Tm (25) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 548.0 Tm (onehot_feat11) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 533.0 Tm (encoded category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 521.0 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.0 Tm (Encoded user attribute #11; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 537.5 Tm (from 0 to 4. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 526.0 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 514.5 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 497.0 m 569 497.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 480.0 Tm (26) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 480.0 Tm (onehot_feat12) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 465.0 Tm (binary category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 453.0 Tm (Example: 0.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 481.0 Tm (Encoded user attribute #12; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 469.5 Tm (from 0 to 1. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 458.0 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 446.5 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 429.0 m 569 429.0 l S
+0.940 0.970 0.980 rg 43 361.0 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 412.0 Tm (27) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 412.0 Tm (onehot_feat13) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 397.0 Tm (binary category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 385.0 Tm (Example: 1.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 413.0 Tm (Encoded user attribute #13; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 401.5 Tm (from 0 to 1. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 390.0 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 378.5 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 361.0 m 569 361.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 344.0 Tm (28) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 344.0 Tm (onehot_feat14) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 329.0 Tm (binary category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 317.0 Tm (Example: 0.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 345.0 Tm (Encoded user attribute #14; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 333.5 Tm (from 0 to 1. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 322.0 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 310.5 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 293.0 m 569 293.0 l S
+0.940 0.970 0.980 rg 43 225.0 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 276.0 Tm (29) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 276.0 Tm (onehot_feat15) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 261.0 Tm (binary category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 249.0 Tm (Example: 0.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 277.0 Tm (Encoded user attribute #15; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 265.5 Tm (from 0 to 1. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 254.0 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 242.5 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 225.0 m 569 225.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 208.0 Tm (30) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 208.0 Tm (onehot_feat16) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 193.0 Tm (binary category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 181.0 Tm (Example: 0.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 209.0 Tm (Encoded user attribute #16; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 197.5 Tm (from 0 to 1. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 186.0 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 174.5 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 157.0 m 569 157.0 l S
+0.940 0.970 0.980 rg 43 89.0 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 140.0 Tm (31) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 140.0 Tm (onehot_feat17) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 125.0 Tm (binary category  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 113.0 Tm (Example: 0.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 141.0 Tm (Encoded user attribute #17; publisher documents codes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 129.5 Tm (from 0 to 1. Its business meaning is not published. Keep) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 118.0 Tm (it categorical and give missing or unseen codes a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 106.5 Tm (separate representation.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 89.0 m 569 89.0 l S
+endstream
+endobj
+35 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 36 0 R
+/Parent 2 0 R
+>>
+endobj
+36 0 obj
+<<
+/Length 6653
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (05  Basic video metadata) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (video_features_basic_pure.csv) Tj ET
+BT /F3 8.2 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 676 Tm (KuaiRand-Pure/data/video_features_basic_pure.csv) Tj ET
+0.940 0.970 0.980 rg 43 634 526 27 re f
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 55 643 Tm (7,583 DATA ROWS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 210 643 Tm (12 COLUMNS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 345 643 Tm (ARCHIVE ORDER) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 612 Tm (One record per video in the candidate pool. Covers content attributes, creator,) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 598 Tm (upload and technical metadata.) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 576 Tm (Join on video_id. Use only metadata known at impression time. Some integer-like) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 562 Tm (values have a decimal suffix; preserve missing values and parse IDs losslessly.) Tj ET
+0.055 0.130 0.170 rg 43 526 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 535 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 535 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 535 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 15) Tj ET
+0.940 0.970 0.980 rg 43 465 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 504 Tm (01) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 504 Tm (video_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 489 Tm (int ID  /  KEY) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 477 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 505.0 Tm (Re-indexed video key for a left join from the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 493.5 Tm (interaction logs. Verify one row per ID before merging.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 465 m 569 465 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 448 Tm (02) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 448 Tm (author_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 433 Tm (int ID  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 421 Tm (Example: 7349781) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 449.0 Tm (Identifier for the video's author. It belongs to the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 437.5 Tm (creator namespace; do not assume it matches the viewer) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 426.0 Tm (user_id or its range.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 408.5 m 569 408.5 l S
+0.940 0.970 0.980 rg 43 340.5 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 391.5 Tm (03) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 391.5 Tm (video_type) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 376.5 Tm (string category  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 364.5 Tm (Example: NORMAL) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 392.5 Tm (Content type: NORMAL and AD are documented; the archive) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 381.0 Tm (also contains one UNKNOWN value. This item category does) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 369.5 Tm (not make engagement prediction an ad-click or uplift) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 358.0 Tm (task.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 340.5 m 569 340.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 323.5 Tm (04) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 323.5 Tm (upload_dt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 308.5 Tm (string YYYY-MM-DD  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 296.5 Tm (Example: 2022-04-10) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 324.5 Tm (Upload date. Parse carefully and compare to event time) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 313.0 Tm (before deriving video age; do not use impossible) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 301.5 Tm (negative age silently.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 284.0 m 569 284.0 l S
+0.940 0.970 0.980 rg 43 227.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 267.0 Tm (05) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 267.0 Tm (upload_type) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 252.0 Tm (string category  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 240.0 Tm (Example: LongImport) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 268.0 Tm (Source upload type, such as ShortImport, LongImport or) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 256.5 Tm (Kmovie. Exact category semantics are not fully) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 245.0 Tm (documented.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 227.5 m 569 227.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 210.5 Tm (06) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 210.5 Tm (visible_status) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 195.5 Tm (numeric code  /  SNAPSHOT) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 183.5 Tm (Example: 0.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 211.5 Tm (Visibility state in the upstream snapshot. All 7,583) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 200.0 Tm (rows have 0.0 here, so it does not separate videos in) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 188.5 Tm (this release. The code mapping and event-time value are) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 177.0 Tm (not documented.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 159.5 m 569 159.5 l S
+0.940 0.970 0.980 rg 43 91.5 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 142.5 Tm (07) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 142.5 Tm (video_duration) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 127.5 Tm (numeric, ms  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 115.5 Tm (Example: 87433.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 143.5 Tm (Metadata length in milliseconds, sometimes serialized) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 132.0 Tm (with .0. This may be compared to the event's) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 120.5 Tm (duration_ms; do not silently replace one with the other) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 109.0 Tm (if they disagree.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 91.5 m 569 91.5 l S
+endstream
+endobj
+37 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 38 0 R
+/Parent 2 0 R
+>>
+endobj
+38 0 obj
+<<
+/Length 4325
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (05  Basic video metadata) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (video_features_basic_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 16) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (08) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (server_width) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (numeric width  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 720.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Server-stored frame width, normally interpreted in) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (pixels. Check missing or nonpositive dimensions before) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (deriving aspect ratio.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 576.5 m 569 576.5 l S
+0.940 0.970 0.980 rg 43 520.0 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 559.5 Tm (09) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 559.5 Tm (server_height) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 544.5 Tm (numeric height  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 532.5 Tm (Example: 1280.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 560.5 Tm (Server-stored frame height, normally interpreted in) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.0 Tm (pixels. Use with server_width only after validating both) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 537.5 Tm (values.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 520.0 m 569 520.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 503.0 Tm (10) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 503.0 Tm (music_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 488.0 Tm (int ID  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 476.0 Tm (Example: 9155697141) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 504.0 Tm (Background soundtrack identifier. Use an unknown) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 492.5 Tm (category where needed; values can exceed signed 32-bit) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 481.0 Tm (integer range.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 463.5 m 569 463.5 l S
+0.940 0.970 0.980 rg 43 407.0 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 446.5 Tm (11) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 446.5 Tm (music_type) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 431.5 Tm (numeric code  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 419.5 Tm (Example: 9.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 447.5 Tm (Category code for the background soundtrack type. The) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 436.0 Tm (published schema does not decode the numbers. Empty rows) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 424.5 Tm (occur; retain missing distinct from a code.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 407.0 m 569 407.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 390.0 Tm (12) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 390.0 Tm (tag) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 375.0 Tm (string list  /  METADATA) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 363.0 Tm (Example: 39) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 391.0 Tm (One or more video-category labels stored as) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 379.5 Tm (comma-separated IDs within a single CSV field. Use a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 368.0 Tm (real CSV parser before splitting that field; do not) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 356.5 Tm (infer label names.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 339.0 m 569 339.0 l S
+endstream
+endobj
+39 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 40 0 R
+/Parent 2 0 R
+>>
+endobj
+40 0 obj
+<<
+/Length 6039
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (06  Video aggregate statistics) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (video_features_statistic_pure.csv) Tj ET
+BT /F3 8.2 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 676 Tm (KuaiRand-Pure/data/video_features_statistic_pure.csv) Tj ET
+0.940 0.970 0.980 rg 43 634 526 27 re f
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 55 643 Tm (7,583 DATA ROWS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 210 643 Tm (52 COLUMNS) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 345 643 Tm (ARCHIVE ORDER) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 612 Tm (One row per video. The publisher describes averages over day-by-scenario records in) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 598 Tm (about one month; counts can exceed the number of days.) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 576 Tm (Use for descriptive analysis. These are not per-viewer metrics or full-window totals.) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 562 Tm (No point-in-time cutoff is supplied by row, so do not use these released aggregates) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 548 Tm (for the temporal engagement benchmark; rebuild strictly prior aggregates if needed.) Tj ET
+0.055 0.130 0.170 rg 43 512 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 521 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 521 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 521 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 17) Tj ET
+0.940 0.970 0.980 rg 43 450.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 490 Tm (01) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 490 Tm (video_id) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 475 Tm (int ID  /  KEY) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 463 Tm (Example: 0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 491.0 Tm (Re-indexed video key. Use to join audit summaries to) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 479.5 Tm (videos, not as evidence that they existed before any) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 468.0 Tm (given interaction.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 450.5 m 569 450.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 433.5 Tm (02) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 433.5 Tm (counts) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 418.5 Tm (int count  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 406.5 Tm (Example: 102) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 434.5 Tm (Number of underlying day-by-scenario records) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 423.0 Tm (contributing to the released statistics. Multiple) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 411.5 Tm (scenarios can contribute on a single day; it is not the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 400.0 Tm (number of days or impressions.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 382.5 m 569 382.5 l S
+0.940 0.970 0.980 rg 43 326.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 365.5 Tm (03) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 365.5 Tm (show_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 350.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 338.5 Tm (Example: 2,579.686) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 366.5 Tm (Average number of times the video was shown.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 326.5 m 569 326.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 309.5 Tm (04) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 309.5 Tm (show_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 294.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 282.5 Tm (Example: 2,308.324) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 310.5 Tm (Average number of distinct users shown the video within) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 299.0 Tm (each reporting slice.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 270.5 m 569 270.5 l S
+0.940 0.970 0.980 rg 43 214.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 253.5 Tm (05) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 253.5 Tm (play_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 238.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 226.5 Tm (Example: 816.882) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 254.5 Tm (Average number of play events; a viewer can contribute) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 243.0 Tm (more than one event.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 214.5 m 569 214.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 197.5 Tm (06) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 197.5 Tm (play_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 182.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 170.5 Tm (Example: 713.176) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 198.5 Tm (Average number of distinct viewers who played the video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 158.5 m 569 158.5 l S
+0.940 0.970 0.980 rg 43 102.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 141.5 Tm (07) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 141.5 Tm (play_duration) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 126.5 Tm (decimal mean, ms  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 114.5 Tm (Example: 27,679,151.657) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 142.5 Tm (Average of the slices' summed playback duration in) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 131.0 Tm (milliseconds. It is not average duration per play.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 102.5 m 569 102.5 l S
+endstream
+endobj
+41 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 42 0 R
+/Parent 2 0 R
+>>
+endobj
+42 0 obj
+<<
+/Length 6843
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (06  Video aggregate statistics) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (video_features_statistic_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 18) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (08) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (complete_play_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 195.255) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Average number of plays whose watch duration reached or) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (exceeded the full video length.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 577 m 569 577 l S
+0.940 0.970 0.980 rg 43 521 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 560 Tm (09) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 560 Tm (complete_play_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 545 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 533 Tm (Example: 183.098) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 561.0 Tm (Average number of viewers who completed at least one) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.5 Tm (play in each slice.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 521 m 569 521 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 504 Tm (10) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 504 Tm (valid_play_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 489 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 477 Tm (Example: 443.020) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 505.0 Tm (Average count of qualifying plays: full-length if the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 493.5 Tm (video is at most 7 seconds, more than 7 seconds) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 482.0 Tm (otherwise.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 464.5 m 569 464.5 l S
+0.940 0.970 0.980 rg 43 396.5 526 68.0 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 447.5 Tm (11) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 447.5 Tm (valid_play_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 432.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 420.5 Tm (Example: 414.431) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 448.5 Tm (Corresponding user count for valid plays by field) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 437.0 Tm (naming. One upstream description says complete play;) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 425.5 Tm (treat that mismatch as unresolved if this metric is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 414.0 Tm (important.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 396.5 m 569 396.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 379.5 Tm (12) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 379.5 Tm (long_time_play_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 364.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 352.5 Tm (Example: 318.971) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 380.5 Tm (Average count of long plays: full-length up to 18) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 369.0 Tm (seconds, at least 18 seconds for longer videos. This is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 357.5 Tm (directly related to the target and has serious leakage) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 346.0 Tm (risk.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 328.5 m 569 328.5 l S
+0.940 0.970 0.980 rg 43 272.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 311.5 Tm (13) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 311.5 Tm (long_time_play_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 296.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 284.5 Tm (Example: 299.333) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 312.5 Tm (Average number of viewers with a qualifying long play in) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 301.0 Tm (each slice; not the full-window distinct count.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 272.5 m 569 272.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 255.5 Tm (14) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 255.5 Tm (short_time_play_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 240.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 228.5 Tm (Example: 227.098) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 256.5 Tm (Average count of plays shorter than the lesser of three) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 245.0 Tm (seconds and the clip's duration.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 216.5 m 569 216.5 l S
+0.940 0.970 0.980 rg 43 160.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 199.5 Tm (15) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 199.5 Tm (short_time_play_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 184.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 172.5 Tm (Example: 206.373) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 200.5 Tm (Average number of viewers with at least one qualifying) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 189.0 Tm (short play in a slice.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 160.5 m 569 160.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 143.5 Tm (16) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 143.5 Tm (play_progress) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 128.5 Tm (decimal ratio  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 116.5 Tm (Example: 0.117) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 144.5 Tm (Released average playback-progress ratio. The publisher) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 133.0 Tm (describes a play-duration to video-duration ratio; do) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 121.5 Tm (not treat it as an interaction label or assume it is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 110.0 Tm (bounded without checking.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 92.5 m 569 92.5 l S
+endstream
+endobj
+43 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 44 0 R
+/Parent 2 0 R
+>>
+endobj
+44 0 obj
+<<
+/Length 6150
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (06  Video aggregate statistics) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (video_features_statistic_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 19) Tj ET
+0.940 0.970 0.980 rg 43 576.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (17) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (comment_stay_duration) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (decimal duration  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 203,428.167) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Average of slice-level time spent in the comments) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (section. Field-specific units are not stated in the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 594.0 Tm (cited table; avoid converting blindly.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 576.5 m 569 576.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 559.5 Tm (18) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 559.5 Tm (like_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 544.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 532.5 Tm (Example: 6.471) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 560.5 Tm (Average count of video likes, before subtracting) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.0 Tm (canceled likes.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 520.5 m 569 520.5 l S
+0.940 0.970 0.980 rg 43 464.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 503.5 Tm (19) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 503.5 Tm (like_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 488.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 476.5 Tm (Example: 6.392) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 504.5 Tm (Average number of distinct users who liked the video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 464.5 m 569 464.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 447.5 Tm (20) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 447.5 Tm (click_like_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 432.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 420.5 Tm (Example: 2.922) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 448.5 Tm (Likes attributed to a click gesture. The publisher says) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 437.0 Tm (double-click here yet separately documents) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 425.5 Tm (double_click_cnt; do not collapse them or assume a) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 414.0 Tm (partition.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 396.5 m 569 396.5 l S
+0.940 0.970 0.980 rg 43 340.0 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 379.5 Tm (21) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 379.5 Tm (double_click_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 364.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 352.5 Tm (Example: 3.520) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 380.5 Tm (Average double-click activity on the video. Publisher) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 369.0 Tm (describes users; do not assume from the suffix alone) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 357.5 Tm (that all repeat gestures are counted.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 340.0 m 569 340.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 323.0 Tm (22) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 323.0 Tm (cancel_like_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 308.0 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 296.0 Tm (Example: 0.696) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 324.0 Tm (Average count of video likes subsequently canceled.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 284.0 m 569 284.0 l S
+0.940 0.970 0.980 rg 43 228.0 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 267.0 Tm (23) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 267.0 Tm (cancel_like_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 252.0 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 240.0 Tm (Example: 0.657) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 268.0 Tm (Average number of distinct users who canceled a video) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 256.5 Tm (like.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 228.0 m 569 228.0 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 211.0 Tm (24) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 211.0 Tm (comment_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 196.0 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 184.0 Tm (Example: 0.196) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 212.0 Tm (Average number of comments on the video in each slice.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 172.0 m 569 172.0 l S
+0.940 0.970 0.980 rg 43 116.0 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 155.0 Tm (25) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 155.0 Tm (comment_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 140.0 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 128.0 Tm (Example: 0.196) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 156.0 Tm (Average number of users who posted a comment.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 116.0 m 569 116.0 l S
+endstream
+endobj
+45 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 46 0 R
+/Parent 2 0 R
+>>
+endobj
+46 0 obj
+<<
+/Length 6266
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (06  Video aggregate statistics) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (video_features_statistic_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 20) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (26) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (direct_comment_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 0.157) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Average number of top-level comments directly under the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 605.5 Tm (video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 577 m 569 577 l S
+0.940 0.970 0.980 rg 43 521 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 560 Tm (27) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 560 Tm (reply_comment_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 545 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 533 Tm (Example: 0.039) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 561.0 Tm (Average number of reply comments below the top-level) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.5 Tm (depth.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 521 m 569 521 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 504 Tm (28) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 504 Tm (delete_comment_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 489 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 477 Tm (Example: 0.020) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 505.0 Tm (Average number of deleted comments.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 465 m 569 465 l S
+0.940 0.970 0.980 rg 43 409 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 448 Tm (29) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 448 Tm (delete_comment_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 433 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 421 Tm (Example: 0.020) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 449.0 Tm (Average number of users who deleted their comments.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 409 m 569 409 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 392 Tm (30) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 392 Tm (comment_like_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 377 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 365 Tm (Example: 0.039) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 393.0 Tm (Average number of likes on comments, distinct from likes) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 381.5 Tm (on the video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 353 m 569 353 l S
+0.940 0.970 0.980 rg 43 297 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 336 Tm (31) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 336 Tm (comment_like_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 321 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 309 Tm (Example: 0.039) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 337.0 Tm (Average number of users who liked comments.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 297 m 569 297 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 280 Tm (32) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 280 Tm (follow_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 265 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 253 Tm (Example: 0.843) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 281.0 Tm (Average count of new follows of the video's author) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 269.5 Tm (attributed to this video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 241 m 569 241 l S
+0.940 0.970 0.980 rg 43 184.5 526 56.5 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 224 Tm (33) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 224 Tm (follow_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 209 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 197 Tm (Example: 0.824) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 225.0 Tm (Average number of viewers who followed the author from) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 213.5 Tm (this video. Unlike the same name in the user CSV, it is) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 202.0 Tm (not an account's outgoing follow count.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 184.5 m 569 184.5 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 167.5 Tm (34) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 167.5 Tm (cancel_follow_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 152.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 140.5 Tm (Example: 0.520) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 168.5 Tm (Average count of reversals of author follows attributed) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 157.0 Tm (to the video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 128.5 m 569 128.5 l S
+0.940 0.970 0.980 rg 43 72.5 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 111.5 Tm (35) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 111.5 Tm (cancel_follow_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 96.5 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 84.5 Tm (Example: 0.510) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 112.5 Tm (Average number of users canceling such author follows.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 72.5 m 569 72.5 l S
+endstream
+endobj
+47 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 48 0 R
+/Parent 2 0 R
+>>
+endobj
+48 0 obj
+<<
+/Length 5954
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (06  Video aggregate statistics) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (video_features_statistic_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 21) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (36) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (share_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 0.059) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Average count of successful share events.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 577 m 569 577 l S
+0.940 0.970 0.980 rg 43 521 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 560 Tm (37) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 560 Tm (share_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 545 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 533 Tm (Example: 0.059) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 561.0 Tm (Average number of users who successfully shared the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.5 Tm (video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 521 m 569 521 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 504 Tm (38) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 504 Tm (download_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 489 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 477 Tm (Example: 0.020) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 505.0 Tm (Average number of video download events.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 465 m 569 465 l S
+0.940 0.970 0.980 rg 43 409 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 448 Tm (39) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 448 Tm (download_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 433 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 421 Tm (Example: 0.020) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 449.0 Tm (Average number of distinct users who downloaded the) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 437.5 Tm (video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 409 m 569 409 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 392 Tm (40) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 392 Tm (report_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 377 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 365 Tm (Example: 0.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 393.0 Tm (Average number of report actions on the video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 353 m 569 353 l S
+0.940 0.970 0.980 rg 43 297 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 336 Tm (41) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 336 Tm (report_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 321 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 309 Tm (Example: 0.0) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 337.0 Tm (Average number of distinct users who reported the video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 297 m 569 297 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 280 Tm (42) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 280 Tm (reduce_similar_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 265 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 253 Tm (Example: 0.961) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 281.0 Tm (Average number of requests to show fewer items similar) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 269.5 Tm (to this video.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 241 m 569 241 l S
+0.940 0.970 0.980 rg 43 185 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 224 Tm (43) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 224 Tm (reduce_similar_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 209 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 197 Tm (Example: 0.912) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 225.0 Tm (Average number of distinct users who asked to see fewer) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 213.5 Tm (similar items.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 185 m 569 185 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 168 Tm (44) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 168 Tm (collect_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 153 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 141 Tm (Example: 0.902) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 169.0 Tm (Average number of additions to favorites or collections.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 129 m 569 129 l S
+0.940 0.970 0.980 rg 43 73 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 112 Tm (45) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 112 Tm (collect_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 97 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 85 Tm (Example: 0.882) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 113.0 Tm (Average number of users who added the video to) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 101.5 Tm (favorites.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 73 m 569 73 l S
+endstream
+endobj
+49 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 50 0 R
+/Parent 2 0 R
+>>
+endobj
+50 0 obj
+<<
+/Length 4623
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 756 Tm (KUAIRAND-PURE   /   DATA DICTIONARY) Tj ET
+BT /F2 25 Tf 0.100 0.150 0.210 rg 1 0 0 1 45 718 Tm (06  Video aggregate statistics) Tj ET
+BT /F3 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 694 Tm (video_features_statistic_pure.csv) Tj ET
+BT /F1 10 Tf 0.260 0.340 0.410 rg 1 0 0 1 45 671 Tm (Column definitions continued) Tj ET
+0.055 0.130 0.170 rg 43 638 526 24 re f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 50 647 Tm (#) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 73 647 Tm (COLUMN / TYPE & ROLE) Tj ET
+BT /F2 8 Tf 1.000 1.000 1.000 rg 1 0 0 1 283 647 Tm (MEANING / HANDLING) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 22) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 616 Tm (46) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 616 Tm (cancel_collect_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 601 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 589 Tm (Example: 0.235) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 617.0 Tm (Average number of removals from favorites.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 577 m 569 577 l S
+0.940 0.970 0.980 rg 43 521 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 560 Tm (47) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 560 Tm (cancel_collect_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 545 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 533 Tm (Example: 0.235) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 561.0 Tm (Average number of distinct users who removed the video) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 549.5 Tm (from favorites.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 521 m 569 521 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 504 Tm (48) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 504 Tm (direct_comment_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 489 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 477 Tm (Example: 0.157) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 505.0 Tm (Average number of users posting top-level comments.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 465 m 569 465 l S
+0.940 0.970 0.980 rg 43 409 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 448 Tm (49) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 448 Tm (reply_comment_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 433 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 421 Tm (Example: 0.039) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 449.0 Tm (Average number of users replying to existing comments.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 409 m 569 409 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 392 Tm (50) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 392 Tm (share_all_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 377 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 365 Tm (Example: 0.118) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 393.0 Tm (Average number of share actions including those not) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 381.5 Tm (recorded as successful.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 353 m 569 353 l S
+0.940 0.970 0.980 rg 43 297 526 56 re f
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 336 Tm (51) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 336 Tm (share_all_user_num) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 321 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 309 Tm (Example: 0.108) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 337.0 Tm (Average number of users who initiated a share,) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 325.5 Tm (regardless of success.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 297 m 569 297 l S
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 50 280 Tm (52) Tj ET
+BT /F3 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 73 280 Tm (outsite_share_all_cnt) Tj ET
+BT /F2 8 Tf 0.035 0.400 0.380 rg 1 0 0 1 73 265 Tm (decimal mean  /  AGGREGATE) Tj ET
+BT /F1 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 73 253 Tm (Example: 0.078) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 281.0 Tm (Average number of shares directed outside Kuaishou.) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 269.5 Tm (Exact success filtering is not detailed in the cited) Tj ET
+BT /F1 9 Tf 0.100 0.150 0.210 rg 1 0 0 1 283 258.0 Tm (schema.) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 240.5 m 569 240.5 l S
+endstream
+endobj
+51 0 obj
+<<
+/Type /Page
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+>>
+>>
+/Contents 52 0 R
+/Parent 2 0 R
+/Annots [ 74 0 R 75 0 R 76 0 R ]
+>>
+endobj
+52 0 obj
+<<
+/Length 3203
+>>
+stream
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 750 Tm (REFERENCE  /  USING THE SCHEMA) Tj ET
+BT /F2 28 Tf 0.100 0.150 0.210 rg 1 0 0 1 43 712 Tm (Use the right data at the right time) Tj ET
+BT /F2 12 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 675 Tm (01 / Establish the event clock) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 656 Tm (Use the epoch-millisecond timestamp to order rows and derive the local hour. The) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 642 Tm (project audit found disagreement between the released date and the derived date on) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 628 Tm (some later-log rows; use one consistent timestamp policy for training and testing.) Tj ET
+BT /F2 12 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 592 Tm (02 / Keep one row per impression) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 573 Tm (Start with the later standard log. Left-join only verified item or user features.) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 559 Tm (Check key uniqueness, row counts and missing values after a join. Keep same-row) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 545 Tm (outcomes and unsafely timed snapshots out of the inputs.) Tj ET
+BT /F2 12 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 509 Tm (03 / Separate collection policies) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 490 Tm (The standard files reflect recommendation policy. The random file changes which) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 476 Tm (videos appear, not whether an ad was assigned in Criteo. Report standard holdout) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 462 Tm (and randomized-exposure performance separately.) Tj ET
+BT /F2 12 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 426 Tm (04 / Interpret scope and source caveats) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 407 Tm (The files retain the candidate video pool; absence is not proof a viewer had no) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 393 Tm (other activity. Examples are raw values from the first record of their own CSV) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 379 Tm (\(long decimals rounded for legibility\). Numeric-looking category codes do not have) Tj ET
+BT /F1 10.5 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 365 Tm (a measured magnitude.) Tj ET
+BT /F2 9 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 329 Tm (PRIMARY REFERENCES) Tj ET
+BT /F2 10 Tf 0.100 0.150 0.210 rg 1 0 0 1 43 310 Tm (Publisher repository and field descriptions) Tj ET
+BT /F3 8.5 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 295 Tm (https://github.com/chongminggao/KuaiRand#data-descriptions) Tj ET
+BT /F2 10 Tf 0.100 0.150 0.210 rg 1 0 0 1 43 269 Tm (KuaiRand release archive and checksum) Tj ET
+BT /F3 8.5 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 254 Tm (https://zenodo.org/records/10439422) Tj ET
+BT /F2 10 Tf 0.100 0.150 0.210 rg 1 0 0 1 43 228 Tm (Gao et al., KuaiRand \(CIKM 2022\)) Tj ET
+BT /F3 8.5 Tf 0.035 0.400 0.380 rg 1 0 0 1 43 213 Tm (https://doi.org/10.1145/3511808.3557624) Tj ET
+0.840 0.890 0.910 RG 0.6 w 43 48 m 569 48 l S
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 43 31 Tm (ADINTEL AI / DATA REFERENCE) Tj ET
+BT /F2 8 Tf 0.260 0.340 0.410 rg 1 0 0 1 520 31 Tm (PAGE 23) Tj ET
+endstream
+endobj
+53 0 obj
+<<
+/First 55 0 R
+/Count 7
+/Last 73 0 R
+>>
+endobj
+54 0 obj
+<<
+/D [ 9 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+55 0 obj
+<<
+/A 54 0 R
+/Title (01 Early standard log)
+/Parent 53 0 R
+/Count 0
+/Next 58 0 R
+>>
+endobj
+56 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 42 487 569 516 ]
+/Border [ 0 0 0 ]
+/Dest [ 1 /Fit ]
+/P 4 0 R
+>>
+endobj
+57 0 obj
+<<
+/D [ 15 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+58 0 obj
+<<
+/A 57 0 R
+/Title (02 Later standard log)
+/Prev 55 0 R
+/Parent 53 0 R
+/Count 0
+/Next 61 0 R
+>>
+endobj
+59 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 42 444 569 473 ]
+/Border [ 0 0 0 ]
+/Dest [ 4 /Fit ]
+/P 4 0 R
+>>
+endobj
+60 0 obj
+<<
+/D [ 21 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+61 0 obj
+<<
+/A 60 0 R
+/Title (03 Random\055exposure log)
+/Prev 58 0 R
+/Parent 53 0 R
+/Count 0
+/Next 64 0 R
+>>
+endobj
+62 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 42 401 569 430 ]
+/Border [ 0 0 0 ]
+/Dest [ 7 /Fit ]
+/P 4 0 R
+>>
+endobj
+63 0 obj
+<<
+/D [ 27 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+64 0 obj
+<<
+/A 63 0 R
+/Title (04 User attributes)
+/Prev 61 0 R
+/Parent 53 0 R
+/Count 0
+/Next 67 0 R
+>>
+endobj
+65 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 42 358 569 387 ]
+/Border [ 0 0 0 ]
+/Dest [ 10 /Fit ]
+/P 4 0 R
+>>
+endobj
+66 0 obj
+<<
+/D [ 35 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+67 0 obj
+<<
+/A 66 0 R
+/Title (05 Basic video metadata)
+/Prev 64 0 R
+/Parent 53 0 R
+/Count 0
+/Next 70 0 R
+>>
+endobj
+68 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 42 315 569 344 ]
+/Border [ 0 0 0 ]
+/Dest [ 14 /Fit ]
+/P 4 0 R
+>>
+endobj
+69 0 obj
+<<
+/D [ 39 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+70 0 obj
+<<
+/A 69 0 R
+/Title (06 Video aggregate statistics)
+/Prev 67 0 R
+/Parent 53 0 R
+/Count 0
+/Next 73 0 R
+>>
+endobj
+71 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 42 272 569 301 ]
+/Border [ 0 0 0 ]
+/Dest [ 16 /Fit ]
+/P 4 0 R
+>>
+endobj
+72 0 obj
+<<
+/D [ 51 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+73 0 obj
+<<
+/A 72 0 R
+/Title (Using the schema and sources)
+/Prev 70 0 R
+/Parent 53 0 R
+/Count 0
+>>
+endobj
+74 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 43 292 550 318 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057chongminggao\057KuaiRand\043data\055descriptions)
+>>
+/P 51 0 R
+>>
+endobj
+75 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 43 251 550 277 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057zenodo\056org\057records\05710439422)
+>>
+/P 51 0 R
+>>
+endobj
+76 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 43 210 550 236 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057doi\056org\05710\0561145\0573511808\0563557624)
+>>
+/P 51 0 R
+>>
+endobj
+xref
+0 77
+0000000000 65535 f 
+0000000015 00000 n 
+0000000162 00000 n 
+0000000375 00000 n 
+0000000441 00000 n 
+0000000643 00000 n 
+0000000713 00000 n 
+0000000788 00000 n 
+0000000856 00000 n 
+0000005221 00000 n 
+0000005370 00000 n 
+0000011935 00000 n 
+0000012085 00000 n 
+0000019682 00000 n 
+0000019832 00000 n 
+0000022166 00000 n 
+0000022316 00000 n 
+0000028993 00000 n 
+0000029143 00000 n 
+0000036737 00000 n 
+0000036887 00000 n 
+0000039221 00000 n 
+0000039371 00000 n 
+0000046082 00000 n 
+0000046232 00000 n 
+0000053826 00000 n 
+0000053976 00000 n 
+0000056309 00000 n 
+0000056459 00000 n 
+0000063013 00000 n 
+0000063163 00000 n 
+0000070023 00000 n 
+0000070173 00000 n 
+0000077041 00000 n 
+0000077191 00000 n 
+0000084524 00000 n 
+0000084674 00000 n 
+0000091380 00000 n 
+0000091530 00000 n 
+0000095908 00000 n 
+0000096058 00000 n 
+0000102150 00000 n 
+0000102300 00000 n 
+0000109196 00000 n 
+0000109346 00000 n 
+0000115549 00000 n 
+0000115699 00000 n 
+0000122018 00000 n 
+0000122168 00000 n 
+0000128175 00000 n 
+0000128325 00000 n 
+0000133001 00000 n 
+0000133184 00000 n 
+0000136440 00000 n 
+0000136498 00000 n 
+0000136547 00000 n 
+0000136647 00000 n 
+0000136766 00000 n 
+0000136816 00000 n 
+0000136929 00000 n 
+0000137048 00000 n 
+0000137098 00000 n 
+0000137215 00000 n 
+0000137334 00000 n 
+0000137384 00000 n 
+0000137494 00000 n 
+0000137614 00000 n 
+0000137664 00000 n 
+0000137779 00000 n 
+0000137899 00000 n 
+0000137949 00000 n 
+0000138070 00000 n 
+0000138190 00000 n 
+0000138240 00000 n 
+0000138347 00000 n 
+0000138571 00000 n 
+0000138766 00000 n 
+trailer
+<<
+/Size 77
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+138971
+%%EOF

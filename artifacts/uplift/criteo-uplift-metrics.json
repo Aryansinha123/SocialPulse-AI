@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "benchmark": "criteo_uplift_v2_1",
+  "outcome": "visit",
+  "split_results": {
+    "validation": {
+      "rows": 37500,
+      "treatment_rate": 0.85,
+      "visit_rate": 0.04805333333333334,
+      "expected_random_targeting": {
+        "auuc": 0.005050980392156997,
+        "qini": 0.0
+      },
+      "logistic_t_learner": {
+        "auuc": 0.011458189106753988,
+        "qini": 0.006407208714596991
+      }
+    },
+    "test": {
+      "rows": 50000,
+      "treatment_rate": 0.85,
+      "visit_rate": 0.04584,
+      "expected_random_targeting": {
+        "auuc": 0.0028862745098040404,
+        "qini": 0.0
+      },
+      "logistic_t_learner": {
+        "auuc": 0.005799098039215832,
+        "qini": 0.0029128235294117915
+      }
+    }
+  }
+}

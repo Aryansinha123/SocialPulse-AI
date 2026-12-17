@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "benchmark": "kuairand_engagement_deepfm_v1",
+  "metrics_sha256": "d7c5b4b4a7afe76e4aac0328d253db41715dbe2a4b5e66cabf6dcc62e2a21357",
+  "identity": {
+    "dataset": "KuaiRand-Pure",
+    "archive_sha256": "c814bf6f3624c0cfae83c57de3df26b2ed206e5c57bab4c4dcbfabbabe20cbf0",
+    "interaction_file": "log_standard_4_22_to_5_08_pure.csv",
+    "target": "long_view",
+    "positive_class": 1,
+    "holdout_day": "2022-05-08",
+    "holdout_timezone": "UTC+08:00",
+    "holdout_rows": 15581,
+    "eligible_train_rows": 279916,
+    "sampled_train_rows": 60000,
+    "seed": 42,
+    "sampling": "stream_order_seeded_reservoir_v1",
+    "features": [
+      "log1p_duration_seconds",
+      "one_hot_tab",
+      "cyclic_hour_minute_utc_plus_08"
+    ]
+  },
+  "train_fingerprint": "ea70787da117fff9db550e581986d3d1ea08fac2f92be7efbf18f42052a09e02",
+  "holdout_fingerprint": "4fe6e6639f7de6300d53b1b620da05618f5ee2e2efe6cedfa3f596c2f81472c6",
+  "fm_config": {
+    "rank": 8,
+    "hidden": [],
+    "epochs": 15,
+    "batch_size": 512,
+    "learning_rate": 0.005,
+    "weight_decay": 0.0001,
+    "random_state": 42
+  },
+  "deepfm_config": {
+    "rank": 8,
+    "hidden": [
+      32,
+      16
+    ],
+    "epochs": 15,
+    "batch_size": 512,
+    "learning_rate": 0.005,
+    "weight_decay": 0.0001,
+    "random_state": 42
+  },
+  "logistic_config": {
+    "max_iter": 250,
+    "random_state": 42
+  },
+  "sklearn_version": "1.6.1",
+  "torch_version": "2.14.1+cu130",
+  "trained_at_utc": "2026-12-16T05:50:54.192551+00:00"
+}
