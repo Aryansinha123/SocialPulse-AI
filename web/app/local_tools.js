@@ -1,10 +1,12 @@
 "use client";
 import {useEffect,useState} from "react";
 import {validDraft} from "./campaign_math.mjs";
+import {storageKey,useStorageScope} from "./auth-context";
 const key = "adintel.campaignDraft.v1";
 export function useDraft(){
+  const scope=useStorageScope();
   const [draft,setDraft]=useState(undefined);
-  useEffect(()=>{try{const x=JSON.parse(localStorage.getItem(key));setDraft(validDraft(x)?x:null);}catch{setDraft(null);}},[]);
+  useEffect(()=>{try{const x=JSON.parse(localStorage.getItem(storageKey(key,scope)));setDraft(validDraft(x)?x:null);}catch{setDraft(null);}},[]);
   return draft;
 }
 function csv(value) {
@@ -31,13 +33,15 @@ export function Reports(){
     <p>For a PDF, open <a href="/models">Model Intelligence</a> and use Print → Save as PDF. Automated report generation is not configured.</p></section>
 }
 export function Settings(){
+  const scope=useStorageScope();
   const [enabled,setEnabled]=useState(false);
   const [notice,setNotice]=useState("");
-  useEffect(()=>{try{setEnabled(localStorage.getItem("adintel.compact")==="true");}catch{}},[]);
+  useEffect(()=>{try{setEnabled(localStorage.getItem(storageKey("adintel.compact",scope))==="true");}catch{}},[]);
   return <section className="work-panel"><h2>Workspace preferences</h2><label className="work-option"><input type="checkbox" checked={enabled}
-    onChange={e=>{try{localStorage.setItem("adintel.compact",String(e.target.checked));setEnabled(e.target.checked);document.documentElement.classList.toggle("compact-workspace",e.target.checked);setNotice("Saved on this browser.");}catch{setNotice("Storage blocked.");}}}/> Compact sidebar spacing</label><p role="status">{notice}</p><p>No account sign-in or external ad account is connected.</p></section>;
+    onChange={e=>{try{localStorage.setItem(storageKey("adintel.compact",scope),String(e.target.checked));setEnabled(e.target.checked);document.documentElement.classList.toggle("compact-workspace",e.target.checked);setNotice("Saved on this browser.");}catch{setNotice("Storage blocked.");}}}/> Compact sidebar spacing</label><p role="status">{notice}</p><p>No external ad account is connected.</p></section>;
 }
 export function PreferenceMount(){
-  useEffect(()=>{try{document.documentElement.classList.toggle("compact-workspace",localStorage.getItem("adintel.compact")==="true");}catch{}},[]);
+  const scope=useStorageScope();
+  useEffect(()=>{try{document.documentElement.classList.toggle("compact-workspace",localStorage.getItem(storageKey("adintel.compact",scope))==="true");}catch{}},[]);
   return null;
 }

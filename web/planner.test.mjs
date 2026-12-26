@@ -1,3 +1,4 @@
+import {budgetBoundary} from "./app/guide/budget.mjs";
 import assert from "node:assert/strict";
 import {parseGoal} from "./app/copilot.mjs";
 import {parseDecision,decideSimultaneous} from "./app/campaign-decision-math.mjs";
@@ -36,3 +37,12 @@ for(const route of ["simulate-policy","counterfactual","compile-policy"]){
 }
 assert.equal((await fetch(url+"/predict-engagement",{method:"POST",body:"x".repeat(65537)})).status,413);
 console.log("PASS planner, Copilot, assumptions, evidence gates and bridge limits");
+
+const short = parseDecision({budget:"24999.99",cost:"10",minimum:"250"});
+const boundary = budgetBoundary(data,short,decide(data,short));
+assert.equal(boundary.shortfall,1);
+assert.equal(boundary.priceLimit,999);
+assert.equal(boundary.budget,manual.budget);
+assert.equal(budgetBoundary(data,manual,result).fixed,true);
+assert.equal(budgetBoundary(data,manual,{state:"pilot_evidence"}),null);
+console.log("PASS budget boundary, price rounding and missing evidence");

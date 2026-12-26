@@ -1,8 +1,27 @@
 # AdIntel AI roadmap
 
-**Updated 26 December 2026** · Offline research and campaign planning
+**Updated 26 December 2026** · Marketing decision platform
 
-**Current work** ? [Stage 2 model reliability audit](docs/STAGE2_RELIABILITY.md) completed. Run the three-day engagement comparison before changing the default predictor. The research phases below describe the separate experiment engine.
+## Product delivery
+
+[Phase 1 audit, architecture and CSV contracts](docs/CAMPAIGN_PRODUCT.md) define the two independent engines. The research milestones below continue separately. Phase 2 audience import is implemented in Campaign Manager, with account-scoped MongoDB audience records. [Audience Finder](docs/AUDIENCE_FINDER.md) now estimates conversion lift by segment. The next milestone is the incremental budget simulator.
+
+| Phase | Deliverable | Acceptance check |
+| --- | --- | --- |
+| 1 · Foundation | Source audit, data contracts and decision navigation | Four questions lead to existing tools or an explicit evidence gap. |
+| 2 · Campaign import (local) | Start with audience.csv, mapping, preview and campaign storage | Preserve leading zeros, reject duplicate IDs with row numbers, count exclusions and isolate campaigns. A bad upload cannot replace a valid one. |
+| 3 · Audience Finder | Add history.csv, conversion benchmark and compatible first-party scoring | Validate against random and no-ad policies on held-out data. Show four estimated groups plus uncertainty. Abstain on incompatible data. |
+| 4 · Budget Simulator | Cost, conversion value and spend slider | Reconcile selected counts, incremental conversions, intervals and ROI with the worked example. Never exceed budget. |
+| 5 · Content Recommender | Evaluate video types on KuaiRand random exposures and support content.csv | Report held-out performance and coverage by cohort. No cross-dataset user joins. |
+| 6 · Fatigue and explanations | Compare engagement and hate by time and frequency | Detect a seeded decline, suppress sparse alerts and explain every recommendation. |
+| 7 · Experiment Planner | Power calculation, holdout assignment and outcomes.csv | Reproduce assignments, prevent overlap and recover known lift. Reject incomplete outcomes. |
+| 8 · Ad Copilot | Campaign-grounded questions | Reconcile waste estimates to saved evidence and identify missing inputs. |
+| 9 · Services | Scoring API, target export, weekly report and drift alerts | Match UI scores, exclude suppressed and holdout IDs, deduplicate reports and flag simulated drift. |
+| 10 · Release | End-to-end verification | Test import through measurement, account isolation, deletion, accessibility, mobile layout and failure recovery. |
+
+## Research track
+
+**Current work** — [Stage 2 model reliability audit](docs/STAGE2_RELIABILITY.md) completed. XGBoost passed the three-day retrospective comparison. Evaluate frozen recipes on fresh later data before changing the default predictor. The research phases below describe the separate experiment engine.
 
 **Next research milestone** — When the Policy Sandbox withholds a recommendation, explain exactly why and determine whether a randomized pilot could resolve the decision. Start with the decision rules already in the repository. Keep experimental designs in simulation until their statistical properties have been tested.
 

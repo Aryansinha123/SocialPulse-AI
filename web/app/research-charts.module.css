@@ -21,3 +21,5 @@
 .dot{position:absolute;top:11.5px;transform:translate(-50%,-50%);height:10px;width:10px;border-radius:50%;background:var(--chart-accent)}
 .bar{position:absolute;left:0;top:5px;bottom:5px;background:var(--chart-accent);border-radius:0 4px 4px 0}
 .note{margin-bottom:0}
+
+:global(html[data-theme="dark"]) .chart{--chart-accent:#5eead4;--chart-grid:#34465e;--chart-selected:#193b39}

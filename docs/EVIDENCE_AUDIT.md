@@ -2,11 +2,12 @@
 
 ## Consolidation on 26 December 2026
 
-The initial inventory found 15 page routes and 14 sidebar links. The application now has six pages. Legacy paths are temporary redirects in `web/next.config.mjs`. They have no page components or sidebar entries. Service and API routes remain separate.
+The initial inventory found 15 page routes and 14 sidebar links. The initial consolidation produced six pages. The advertiser guide adds a seventh destination. Legacy paths are temporary redirects in `web/next.config.mjs`. They have no page components or sidebar entries. Service and API routes remain separate.
 
 | Destination | Previous pages | What an advertiser can do |
 | --- | --- | --- |
 | `/` | `/`, `/dashboard`, preferences from `/settings` | Resume the last saved draft or choose a question. The former roadmap bookmark opens the overview. Project plans live in [roadmap.md](../roadmap.md). |
+| `/guide` | New advertiser guide | Review eight questions in one place. Start with the last saved draft, check visit assumptions, estimate a long view and see evidence limits. Changes are temporary. Campaign advisor uses the same visit rule as Campaign Manager. Name and category provide context only. A standalone HTML report captures the displayed assessment, user assumptions and separate viewing evidence. It stays in local downloads unless shared. |
 | `/audiences` | `/audiences`, `/behaviour`, activity summary from `/reports` | Inspect training groups, holdout coverage and historical activity. Copy aggregate notes or review a cohort in the campaign editor. |
 | `/campaigns` | `/campaigns`, `/targeting`, `/sandbox` | Choose a strategy for an objective, save a draft, check the visit threshold and inspect separate ranked versus random evidence. |
 | `/simulator` | `/simulator`, `/analytics` | Compare named hypothetical scenarios, including saved inputs, clicks and CPC. Filter by UTC save date. |
@@ -20,6 +21,14 @@ The initial inventory found 15 page routes and 14 sidebar links. The application
 - Budget, CPM, CTR and relative change are assumptions. Earlier saved scenarios may include defaults. No simulation estimates causal visits. A strategy selection does not train a model or create an audience.
 - Current browser keys remain `adintel.campaignDraft.v1`, `adintel.campaigns.v2`, `adintel.simulations.v1` and `adintel.compact`. There is no migration. Use the same browser, hostname and port to see existing saves. The simulator starts from the last saved draft, excluding unsaved edits.
 - Browser tests use an isolated Edge profile and test inputs. Python contract tests use temporary fixtures. Neither supplies application results.
+
+## Advisor budget sensitivity
+
+The guide presents a goal, a decision and one next action. The calculation, study limitations, strategies and eight questions expand on demand. Downloads expand all assessment details and omit interactive controls.
+
+The budget check uses the validation order and the assumed price in integer paise. For an unaffordable plan it finds the smallest eligible group. For an affordable plan it considers only groups earlier in the fixed order. It reports the next cost boundary and rounds the maximum affordable price down to a whole paisa. Trying that budget reruns the same decision rule without saving. It never selects a group by comparing held-out visit outcomes. If the first group already fits, more budget alone cannot change the selection. Insufficient evidence disables the price suggestion.
+
+This diagnoses an affordability constraint separately from uncertainty. It cannot predict the outcome of a new experiment or prove a method is novel.
 
 ## Verification and remaining gaps
 

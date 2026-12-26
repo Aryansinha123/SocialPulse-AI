@@ -1,0 +1,5 @@
+experiment_id,customer_id,assigned_at,segment,treatment,converted
+pilot-1,0001,2025-01-01T00:00:00Z,Returning,1,1
+pilot-1,0002,2025-01-01T00:00:00Z,Returning,0,0
+pilot-1,0003,2025-01-01T00:00:00Z,New,1,0
+pilot-1,0004,2025-01-01T00:00:00Z,New,0,0

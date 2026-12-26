@@ -1,21 +1,26 @@
 "use client";
 import { useState } from "react";
 import { PreferenceMount } from "./local_tools";
+import { AccountPanel } from "./auth-ui";
 
 const NAV_SECTIONS = [
-  { name: "Workspace", links: [
-    ["Overview", "/"],
+  { name: "Campaign planning", links: [
+    ["Campaign decisions", "/"],
+    ["Advertiser guide", "/guide"],
     ["Campaign Manager", "/campaigns"],
-    ["Scenario comparison", "/simulator"],
+    ["Budget scenarios", "/simulator"],
   ] },
-  { name: "Research", links: [
-    ["Audience insights", "/audiences"],
+  { name: "Content research", links: [
+    ["Viewer groups", "/audiences"],
     ["Video predictor", "/predict"],
+  ] },
+  { name: "Evidence", links: [
     ["Models & reports", "/models"],
   ] },
 ];
 
 const NAV_ICON_PATHS = {
+  "/guide": "M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20 M16 8l-2 6-6 2 2-6z",
   "/": "M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z",
   "/campaigns": "M4 10v4l13 5V5L4 10z M4 10H2v4h2 M7 15l2 6h3l-2-5 M20 9l2-1 M20 15l2 1",
   "/simulator": "M4 6h16 M4 12h16 M4 18h16 M8 3v6 M16 9v6 M11 15v6",
@@ -76,6 +81,7 @@ export default function Workspace({ active, label, title, intro, actions, childr
             </div>
           ))}
         </nav>
+        <AccountPanel />
       </aside>
 
       <div className="workspace-body">

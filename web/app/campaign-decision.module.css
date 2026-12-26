@@ -21,3 +21,11 @@
 .decision details{padding:.85rem;border:1px solid #dae4ea;border-radius:10px}
 .decision caption{text-align:left;padding:.5rem 0}
 .decision button{margin-top:.6rem}
+
+:global(html[data-theme="dark"]) :is(.form small,.result dt,.meta){color:var(--text-secondary)}
+:global(html[data-theme="dark"]) .result{background:#15352f;color:var(--text);border-color:#286156}
+:global(html[data-theme="dark"]) .result[data-state^="pilot"]{background:#3c2d18;border-color:#80653a}
+:global(html[data-theme="dark"]) .result[data-state="no_supported_gain"]{background:var(--surface-alt);border-color:var(--border)}
+:global(html[data-theme="dark"]) .result dl>div{background:var(--surface-alt);border-color:var(--border)}
+:global(html[data-theme="dark"]) .decision details{border-color:var(--border)}
+:global(html[data-theme="dark"]) .error{color:var(--danger)}

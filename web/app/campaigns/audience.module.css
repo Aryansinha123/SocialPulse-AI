@@ -1,0 +1,41 @@
+.panel { overflow-wrap:anywhere; scroll-margin-top:1rem; }
+.panel label { display:grid; gap:8px; font-size:.9rem; font-weight:600; color:#334155; min-width:0; }
+.panel select,.panel input { width:100%; min-width:0; max-width:100%; box-sizing:border-box; padding:10px; background:white; border:1px solid #bacadb; border-radius:8px; color:#122948; }
+.panel button { margin:14px 10px 0 0; }
+.panel label.confirm { display:flex; align-items:flex-start; margin-top:14px; line-height:1.5; }
+.panel label.confirm input { width:18px; height:18px; flex:none; }
+.finding { border-left:4px solid #94a3b8; padding:14px; background:#f8fafc; margin-top:12px; }
+.finding[data-action="Target"] { border-color:#047762; background:#f0fdfa; }
+.finding[data-action="Suppress"] { border-color:#be4030; background:#fff5ee; }
+.panel details { margin-top:16px; }
+.panel h3 { margin-top:22px; }
+.panel summary { cursor:pointer; font-weight:600; }
+.file,.saved,.error { margin-top:18px; padding:16px; border-radius:12px; }
+.file { background:#f8fafc; border:1px dashed #94a3b8; }
+.saved { background:#f0fdfa; border:1px solid #99e4da; }
+.panel .error { color:#912018; background:#fff1ed; }
+.columns,.metrics { display:grid; gap:12px; grid-template-columns:repeat(3,minmax(0,1fr)); }
+.metrics { grid-template-columns:repeat(4,minmax(0,1fr)); margin:16px 0; }
+.metrics div { background:white; padding:12px; border:1px solid #d7e4ee; border-radius:10px; }
+.metrics dt { font-size:.82rem; color:#465e73; }
+.metrics dd { margin:5px 0 0; font-weight:700; color:#122948; font-size:1.45rem; font-variant-numeric:tabular-nums; }
+.metrics div:nth-child(2) dd { color:#047762; }
+.panel caption { text-align:left; padding:8px 0; color:#465e73; }
+@media(max-width:760px) {
+  .metrics { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .columns { grid-template-columns:1fr; }
+}
+
+.help{position:relative;display:inline-flex;align-items:center;vertical-align:middle;margin-left:4px}
+.help button{margin:0;padding:0;display:inline-grid;place-items:center;width:19px;height:19px;min-width:19px;border:1px solid #94a3b8;border-radius:50%;background:#f8fafc;color:#334155;font-size:12px;line-height:1;cursor:help}
+.help span{position:absolute;z-index:20;bottom:calc(100% + 7px);left:50%;transform:translateX(-50%);width:180px;max-width:70vw;padding:8px 10px;background:#0f172a;color:white;border-radius:8px;font-size:.78rem;font-weight:500;line-height:1.4;visibility:hidden;opacity:0;pointer-events:none;box-shadow:0 4px 14px #0f172a25}
+.help:hover span,.help:focus-within span{visibility:visible;opacity:1}
+@media(max-width:480px){.help span{position:fixed;bottom:16px;left:16px;right:16px;transform:none;width:auto;max-width:none}}
+
+:global(html[data-theme="dark"]) .panel label,:global(html[data-theme="dark"]) .metrics dt,:global(html[data-theme="dark"]) .panel caption{color:var(--text-secondary)}
+:global(html[data-theme="dark"]) .panel select,:global(html[data-theme="dark"]) .panel input,:global(html[data-theme="dark"]) .file,:global(html[data-theme="dark"]) .metrics div{background:var(--surface-alt);color:var(--text);border-color:var(--border)}
+:global(html[data-theme="dark"]) .saved{background:#15352f;border-color:#286156}
+:global(html[data-theme="dark"]) .metrics dd{color:var(--text)}
+:global(html[data-theme="dark"]) .metrics div:nth-child(2) dd{color:var(--teal)}
+:global(html[data-theme="dark"]) .panel .error{background:#3d2330;color:#fca5a5}
+:global(html[data-theme="dark"]) .help button{background:var(--surface-alt);color:var(--accent);border-color:var(--border)}

@@ -1,0 +1,64 @@
+.guide {color:#142f4b;line-height:1.55}
+.guide h2,.guide h3 {margin:6px 0;font-weight:680;line-height:1.28}
+.guide h2 {font-size:1.32rem}
+.guide h3 {font-size:1.09rem}
+.guide p {margin:8px 0;color:#475569;font-size:.93rem}
+.guide small {font-size:.74rem;color:#0f766e;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.brief,.answers article,.verdict {background:white;padding:clamp(16px,2vw,26px);border:1px solid #dbe4ed;border-radius:15px;min-width:0}
+.guide form {display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:18px 0 10px;padding:0;background:transparent;border:none}
+.guide label {display:grid;gap:6px;flex:1 1 155px;font-size:.82rem;font-weight:600;min-width:0}
+.guide input,.guide select,.guide button {padding:10px 12px;border-radius:8px;height:44px;width:100%;min-width:0;box-sizing:border-box;border:1px solid #bbcbdc;background:white;color:#142f4b;font-size:1rem}
+.guide button {background:#1855bc;color:white;cursor:pointer;width:auto;border:0;font-size:.92rem;font-weight:600}
+.guide button:disabled {opacity:.6;cursor:default}
+.guide [role=alert] {color:#a02b16}
+.verdict {margin:16px 0 28px;background:#eff6ff;border-color:#bfdbfe}
+.verdict[data-verdict] {background:#fff8ec;border-color:#efd3a2}
+.verdict[data-verdict=supported] {background:#ecfdf5;border-color:#99dfcb}
+.answers {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:16px;margin:16px 0;counter-reset:answer}
+.answers article {display:flex;flex-direction:column;counter-increment:answer}
+.answers article small:before {content:counter(answer,decimal-leading-zero) " / "}
+.answers a,.answers summary {color:#1855bc;font-size:.9rem;font-weight:600;margin-top:auto;padding-top:14px}
+
+.break {flex-basis:100%;height:0}
+.assessment {margin:20px 0 28px;padding:0 clamp(14px,2vw,26px) 18px;background:white;border-radius:16px;border:1px solid #dbe4ed;overflow-wrap:anywhere}
+.assessment .verdict {margin:16px 0}
+.assessment dl,.columns {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px}
+.assessment dl div {padding:12px;background:#ffffffc9;border-radius:10px}
+.assessment dt {font-size:.8rem;color:#475569}
+.assessment dd {margin:4px 0 0;font-weight:700;font-size:1.18rem}
+.columns {grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:24px;margin:20px 0}
+.columns table {width:100%;font-size:.91rem;table-layout:fixed}
+.columns th,.columns td {text-align:left;white-space:normal;vertical-align:top;padding:10px 6px;border-bottom:1px solid #e3eaf3}
+.columns th {width:33%}
+.columns ol {padding-left:22px;font-size:.94rem}
+.columns li {margin-bottom:12px;padding-left:6px}
+.columns li::marker {color:#0f766e;font-weight:700}
+.export {display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid #dbe4ed;padding-top:16px;margin-top:16px;font-size:.86rem;color:#475569}
+
+.guide summary {cursor:pointer;color:#164f96;font-size:.94rem;padding:12px 0}
+.guide summary:focus-visible {outline:2px solid #2464cc;outline-offset:2px}
+.assessment details {border-bottom:1px solid #e1e9f1;padding:4px 0}
+.assessment .reason {margin-bottom:20px}
+.assessment .next {color:#183252;margin:10px 0 16px;max-width:72ch}
+.answers {display:block;background:white;border:1px solid #dbe4ed;border-radius:14px}
+.answers article {padding:0 18px;border:none;border-radius:0;background:transparent}
+.answers article+article {border-top:1px solid #e3eaf3}
+.answers article>details>summary {color:#183252;padding:16px 0;font-size:1rem}
+.answers article>details>summary:before {content:counter(answer,decimal-leading-zero) "   ";color:#087b71;margin-right:10px}
+.answers article small:before {content:none}
+.answers article a {display:inline-block;padding:4px 0 16px}
+.assessment h2 {margin-top:18px}
+.brief form {align-items:flex-end}
+@media(max-width:700px){.brief form {display:grid;grid-template-columns:1fr}.guide button{height:auto;min-height:44px;white-space:normal}}
+
+:global(html[data-theme="dark"]) .guide{color:var(--text)}
+:global(html[data-theme="dark"]) .guide p,:global(html[data-theme="dark"]) .assessment dt,:global(html[data-theme="dark"]) .export{color:var(--text-secondary)}
+:global(html[data-theme="dark"]) .guide small,:global(html[data-theme="dark"]) .columns li::marker{color:var(--teal)}
+:global(html[data-theme="dark"]) :is(.brief,.answers,.assessment,.answers article,.verdict,.assessment dl div){background:var(--surface);color:var(--text);border-color:var(--border)}
+:global(html[data-theme="dark"]) .guide :is(input,select){background:var(--surface-alt);color:var(--text);border-color:var(--border)}
+:global(html[data-theme="dark"]) .guide button{background:#2563eb;color:white}
+:global(html[data-theme="dark"]) .verdict[data-verdict]{background:#3c2d18;border-color:#80653a}
+:global(html[data-theme="dark"]) .verdict[data-verdict="supported"]{background:#153b35;border-color:#286156}
+:global(html[data-theme="dark"]) :is(.answers a,.answers summary,.assessment .next,.guide summary){color:var(--accent)}
+:global(html[data-theme="dark"]) .answers article>details>summary{color:var(--text)}
+:global(html[data-theme="dark"]) :is(.columns th,.columns td,.export,.assessment details,.answers article+article){border-color:var(--border)}

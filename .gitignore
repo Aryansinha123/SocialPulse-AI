@@ -17,3 +17,8 @@ out/
 .next-interactive/
 .next-workspace/
 .next-blueprint/
+
+# Authentication credentials
+.env
+.env.*
+!.env.example

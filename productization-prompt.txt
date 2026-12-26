@@ -1,0 +1,9 @@
+Review the existing AdIntel AI project and improve it based on the following priorities:
+
+1. Simplify the application. Audit all pages and sidebar links, remove unnecessary or redirect-only pages, and merge duplicate results into relevant sections. Keep navigation compact without losing useful functionality.
+
+2. Use only verified real data, trained model results, and existing datasets. No demo data, fake metrics, or hard-coded results. Clearly label user-entered hypothetical simulations and show unavailable when evidence is missing. Keep KuaiRand engagement and Criteo visit uplift separate.
+
+3. Make the product genuinely useful to advertisers. Instead of simply displaying trained-model metrics, build actionable workflows for audience insights, campaign planning, strategy comparison, explainability, recommendations, and decision-making. Ground each recommendation in the available evidence and state limitations.
+
+Audit first, then implement in logical stages. Preserve existing working features and saved drafts, test the complete user journey, and document remaining gaps. Do not push changes without approval.

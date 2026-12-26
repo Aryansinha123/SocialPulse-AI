@@ -180,3 +180,17 @@
 .workspace-body .work-grid,.workspace-body .overview-grid {margin-bottom:18px}
 .workspace-body .table-wrap {max-width:100%;overflow-x:auto}
 .workspace-body {overflow-wrap:anywhere}
+
+
+/* Scenario comparison: scope field spacing and help to assumptions only. */
+.scenario-assumptions .scenario-field{display:grid;gap:8px;margin:18px 0;min-width:0}
+.scenario-assumptions .scenario-field-heading{position:relative;display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.scenario-assumptions .scenario-field label{font-size:.9rem;line-height:1.4;color:#24364d}
+.scenario-assumptions .scenario-field input{display:block;width:100%;min-width:0;min-height:44px;padding:10px 14px;border:1px solid #a8b8ca;border-radius:9px;background:#fff}
+.scenario-assumptions .scenario-help{position:static;display:inline-flex;align-items:center}
+.workspace .scenario-help-button{display:inline-grid;place-items:center;width:23px;height:23px;min-width:23px;padding:0;border:1px solid #93c5fd;border-radius:50%;background:#eff6ff;color:#1d4ed8;font-size:.78rem;font-weight:800;line-height:1;cursor:help}
+.workspace .scenario-help-button:hover,.workspace .scenario-help-button:focus-visible{background:#dbeafe;color:#1e40af;border-color:#60a5fa}
+.scenario-tooltip{position:absolute;z-index:10;bottom:calc(100% + 8px);left:0;width:max-content;max-width:min(270px,100%);padding:8px 11px;border-radius:8px;background:#0f172a;color:#fff;font-size:.78rem;font-weight:500;line-height:1.4;box-shadow:0 4px 14px #0f172a25;visibility:hidden;opacity:0;transition:opacity .15s ease;pointer-events:none}
+.scenario-help:hover .scenario-tooltip,.scenario-help:focus-within .scenario-tooltip{visibility:visible;opacity:1}
+@media(max-width:480px){.scenario-assumptions .scenario-field{margin:16px 0}.scenario-tooltip{position:fixed;bottom:16px;left:16px;right:16px;width:auto;max-width:none}}
+@media(prefers-reduced-motion:reduce){.scenario-tooltip{transition:none}}
