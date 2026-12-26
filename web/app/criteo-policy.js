@@ -1,13 +1,13 @@
 "use client";
 import {useEffect,useState} from "react";
 import {PolicyIntervals} from "./research-charts";
-import CampaignDecision from "./campaign-decision";
+
 
 const formatCount = (n) => new Intl.NumberFormat("en-IN").format(n);
 const formatEstimate = new Intl.NumberFormat("en-IN",{minimumFractionDigits:1,maximumFractionDigits:1});
 const signed = new Intl.NumberFormat("en-IN",{minimumFractionDigits:1,maximumFractionDigits:1,signDisplay:"exceptZero"});
 
-export default function CriteoPolicy({showDecision=false}) {
+export default function CriteoPolicy() {
   const [report,setReport] = useState({state:"loading"});
   const [budget,setBudget] = useState(null);
   useEffect(() => {
@@ -22,11 +22,11 @@ export default function CriteoPolicy({showDecision=false}) {
   const options = study?.test.policies;
   const selected = options?.find(row=>row.budget_pct === (budget ?? study.highlight_budget_pct)) ?? options?.[0];
   const interval = selected?.paired_delta_ci95_visits;
-  return <> {showDecision && <CampaignDecision study={study} reportState={report.state} />}
+  return <>
   <section className="work-panel" aria-labelledby="criteo-policy-title">
     <p className="eng-kicker">Research comparison / Criteo Uplift v2.1</p>
     <h2 id="criteo-policy-title">Ranked vs random targeting</h2>
-    <p>Replay two targeting policies at the same audience size and assumed cost per assignment. This does not spend your draft budget or change its audience.</p>
+    <p>Descriptive comparison from a separate export. Compare two targeting policies at the same audience size and assumed cost per assignment. This does not spend your draft budget or change its audience.</p>
     {!study ? <p role="status">{report.state==="loading" ? "Checking for verified held-out results..." : report.state==="offline" ?
       "Comparison service unavailable." : report.message || "Waiting for both verified Criteo policy JSONs from the same Colab run."}</p> :
       <>

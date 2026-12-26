@@ -10,7 +10,7 @@ From the project root in PowerShell:
 .\start_dashboard.ps1
 ~~~
 
-Open **http://127.0.0.1:3000**. Engagement at **/**, Criteo at **/uplift**, and prediction at **/predict** share the same listener and live API. The script runs a standard Next.js production build into web/.next and starts Next on loopback. Next invokes the local Python model and metrics handlers through bounded standard input/output, not a second TCP service. Use **-SkipBuild** to reuse a current build or **-Port 3005** for a single alternate port if needed. The project does not expose anything publicly.
+Open **http://127.0.0.1:3000**. Research at **/models**, planning at **/campaigns**, and prediction at **/predict** share the same listener and live API. The script runs a standard Next.js production build into web/.next and starts Next on loopback. Next invokes the local Python model and metrics handlers through bounded standard input/output, not a second TCP service. Use **-SkipBuild** to reuse a current build or **-Port 3005** for a single alternate port if needed. The project does not expose anything publicly.
 
 For a fresh checkout, create an isolated Python environment with **python -m venv .venv**, install **requirements-api.lock.txt** in it, then run **npm.cmd ci --ignore-scripts** inside **web/**. See [COLAB_HANDOFF.md](COLAB_HANDOFF.md) to import a validated Colab JSON pair.
 

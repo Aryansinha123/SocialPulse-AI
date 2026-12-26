@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import Workspace from "../workspace";
+
 
 const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 const count = (v) => v.toLocaleString("en-IN");
@@ -22,18 +22,14 @@ export default function Page() {
     return () => a.abort();
   }, []);
 
-  const stats = data.data;
+  const stats = data.state === "ready" ? data.data : null;
   const peak = stats ? Math.max(1, ...stats.heatmap.map((x) => x.interactions)) : 1;
   const actionEntries = stats ? Object.entries(stats.action_totals) : [];
   const maxAction = actionEntries.length ? Math.max(1, ...actionEntries.map(([, v]) => v)) : 1;
 
   return (
-    <Workspace
-      active="/behaviour"
-      label="Intelligence"
-      title="Behaviour Analytics"
-      intro="Explore verified aggregate activity from KuaiRand’s two standard recommendation logs."
-    >
+    <section id="activity">
+      <h2>Historical viewing activity</h2>
       {!stats ? (
         <section className="dash-card">
           <p className="overview-state" role="status">
@@ -104,7 +100,8 @@ export default function Page() {
                       <th scope="row" style={{ fontSize: ".82rem" }}>{day}</th>
                       {Array.from({ length: 24 }, (_, h) => {
                         const point = stats.heatmap.find((x) => x.weekday === d && x.hour === h);
-                        const val = point?.interactions ?? 0;
+                        if (!point) return <td key={h} title="Unavailable">N/A</td>;
+                        const val = point.interactions;
                         const alpha = (0.85 * val) / peak;
                         return (
                           <td
@@ -159,6 +156,6 @@ export default function Page() {
           </section>
         </>
       )}
-    </Workspace>
+    </section>
   );
 }

@@ -14,3 +14,10 @@
 .result dd{margin:0;font-weight:700}
 .error{color:#9f2525}
 .meta{font-size:.88rem;color:#42566b}
+
+.decision{min-width:0;grid-template-columns:minmax(0,1fr)}
+.decision textarea{display:block;width:100%;box-sizing:border-box;margin:.5rem 0;padding:.75rem;border:1px solid #abbacc;border-radius:8px;font:inherit}
+.decision summary{cursor:pointer;font-weight:650}
+.decision details{padding:.85rem;border:1px solid #dae4ea;border-radius:10px}
+.decision caption{text-align:left;padding:.5rem 0}
+.decision button{margin-top:.6rem}

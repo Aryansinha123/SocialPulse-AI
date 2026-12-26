@@ -108,3 +108,7 @@ No campaign drafts, saved scenarios or simulated values are included. Inputs are
 | scenario CTR | baseline CTR × (1 + assumed relative improvement) |
 | clicks | impressions × CTR (fraction) |
 | cost per click | budget / clicks |
+
+## Decision evidence addendum
+
+The campaign-decision export is a separate replay with simultaneous uncertainty. Its validation order is 5%, 10%, 20%, 40%. The first allocation uses 2,500 of 50,000 test records. Its simultaneous 95% lower bound is approximately 201.706 extra visits over equal-size random assignment. The planner checks the unrounded bound. The pointwise targeting-policy chart has a separate interval and does not supply this gate. Neither the historical inventory CSV nor the downloadable model CSV contains user planning inputs or recommendations. See the [evidence audit](../docs/EVIDENCE_AUDIT.md).

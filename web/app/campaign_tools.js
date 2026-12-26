@@ -1,11 +1,27 @@
 "use client";
 import { useEffect, useState } from "react";
+import CampaignDecision from "./campaign-decision";
 import { defaultDraft, limits, objectives, simulate, strategies, validDraft } from "./campaign_math.mjs";
 const KEY = "adintel.campaignDraft.v1";
 const SAVED = "adintel.campaigns.v2";
-export function campaignRecords(){try{const a=JSON.parse(localStorage.getItem(SAVED));return Array.isArray(a)?a.filter(row=>typeof row.id==="string"&&validDraft(row)):[];}catch{return [];}}
 const SIMS = "adintel.simulations.v1";
-export function simulations(){try{const a=JSON.parse(localStorage.getItem(SIMS));return Array.isArray(a)?a.filter(row=>row&&typeof row.name==="string"&&typeof row.savedAt==="string"&&row.assumptions):[];}catch{return [];}}
+
+// Read the unfiltered collection before saving so older entries survive edits.
+function storedList(key) {
+  const raw=localStorage.getItem(key);
+  if(raw===null) return [];
+  const list=JSON.parse(raw);
+  if(!Array.isArray(list)) throw Error("Invalid saved collection");
+  return list;
+}
+function campaignRecords(){
+  try{return storedList(SAVED).filter(row=>typeof row?.id==="string" && validDraft(row));}
+  catch{return [];}
+}
+function simulations(){
+  try{return storedList(SIMS).filter(row=>typeof row?.name==="string" && typeof row.savedAt==="string" && row.assumptions);}
+  catch{return [];}
+}
 function loadDraft() { try { const value = JSON.parse(localStorage.getItem(KEY)); return validDraft(value) ? value : null; } catch { return null; } }
 const money = new Intl.NumberFormat("en-IN", {style:"currency", currency:"INR", maximumFractionDigits:2});
 const integer = new Intl.NumberFormat("en-IN", {maximumFractionDigits:0});
@@ -24,6 +40,9 @@ export function CampaignEditor() {
       .catch(()=>{if(!c.signal.aborted)setCohorts({state:"offline",segments:[]});});
     return ()=>c.abort();
   },[]);
+  const [requested,setRequested]=useState("");
+  useEffect(()=>setRequested(new URLSearchParams(location.search).get("cohort")),[]);
+  const suggestion=cohorts.segments.find(x=>x.segment_id===requested);
   const selectedCohort=cohorts.segments.find(x=>x.segment_id===draft.audienceSegment);
   useEffect(()=>{ setRecords(campaignRecords()); const saved=loadDraft(); if(saved){setDraft(saved);setId(saved.id||"");setPhase(saved.phase||"Draft");setStatus("Saved draft loaded from this browser.");} },[]);
   const update = (key, numeric=false) => (event) => {
@@ -40,18 +59,25 @@ export function CampaignEditor() {
     try {
       const now=new Date().toISOString();
       const next={...draft,id:id||crypto.randomUUID(),phase,updatedAt:now};
-      const list=[...campaignRecords().filter(row=>row.id!==next.id),next];
+      const list=[...storedList(SAVED).filter(row=>row?.id!==next.id),next];
       localStorage.setItem(SAVED,JSON.stringify(list));
       localStorage.setItem(KEY, JSON.stringify(next));
-      setRecords(list);setId(next.id);setStatus("Draft saved in this browser. No campaign was launched.");
+      setRecords(campaignRecords());setId(next.id);setStatus("Draft saved in this browser. No campaign was launched.");
     }
-    catch { setStatus("This browser blocked local storage; the draft was not saved."); }
+    catch { setStatus("Could not complete the save. Check browser storage and existing records."); }
   }
-  return <section className="work-panel"><h2>Create or edit your draft</h2><p>Drafts and statuses are stored in this browser only. Nothing is sent to an ad network.</p>
+  return <><section id="draft" className="work-panel"><h2>Create or edit your draft</h2><p>Drafts and statuses are stored in this browser only. Nothing is sent to an ad network.</p>
     <button type="button" onClick={()=>{setId("");setDraft(defaultDraft);setPhase("Draft");setStatus("New draft");}}>New draft</button>
     {records.length>0&&<div className="table-wrap"><table><thead><tr><th>Campaign</th><th>Status</th><th>Budget</th><th>Updated</th></tr></thead><tbody>{records.map(row=>
-      <tr key={row.id}><th scope="row"><button type="button" onClick={()=>{setId(row.id);setDraft(row);setPhase(row.phase);setStatus("Draft loaded for editing.");}}>{row.name}</button></th>
+      <tr key={row.id}><th scope="row"><button type="button" onClick={()=>{setId(row.id);setDraft(row);setPhase(row.phase || "Draft");setStatus("Draft loaded for editing.");}}>{row.name}</button></th>
       <td>{row.phase}</td><td>{money.format(row.budget)}</td><td>{new Date(row.updatedAt).toLocaleDateString()}</td></tr>)}</tbody></table></div>}
+    {requested && <div className="rec-box">
+      {suggestion ? <button type="button" onClick={()=>{
+        setDraft(current=>({...current,audienceSegment:suggestion.segment_id}));
+        setRequested("");setStatus("Cohort note added. Save to keep this change.");
+      }}>Add {suggestion.segment_id} as a note to this draft</button> :
+      <p>{cohorts.state==="loading"?"Checking cohort...":"Requested cohort unavailable."}</p>}
+    </div>}
     <form onSubmit={save} className="work-form">
       <label>Campaign name<input required maxLength={80} value={draft.name} onChange={update("name")}/></label>
       <label>Product category<input required maxLength={80} value={draft.category} onChange={update("category")}/></label>
@@ -73,28 +99,68 @@ export function CampaignEditor() {
       <label>Workspace status<select value={phase} onChange={e=>{setPhase(e.target.value);setStatus("Unsaved changes");}}>{["Draft","Ready for review","Simulated","Archived"].map(x=><option key={x}>{x}</option>)}</select></label>
       <button type="submit">Save draft</button>
     </form>
-    <p role="status">{status}</p><a className="work-action" href="/targeting">Preview targeting evidence</a>
-  </section>;
+    <p role="status">{status}</p>
+    <a className="work-action" href="#strategy">Review strategy</a>{" "}
+    <a className="overview-link" href="/simulator">Simulate last saved budget</a>
+  </section>
+  <section className="work-panel" id="strategy">
+    <h2>Strategy fit for {draft.objective.toLowerCase()}</h2>
+    <p>Selected in the editor: <strong>{draft.strategy}</strong>. A strategy is a planning choice. No people are selected.</p>
+    <div className="strategy-list">{strategies.map(strategy=>{
+      const visits=draft.objective==="Website visits";
+      const viewing=draft.objective==="Engagement";
+      const guidance={
+        Manual:"Define a baseline and a measurement window for your own test. No historical estimate exists for a custom rule.",
+        "Behavior-informed":viewing?"Review KuaiRand long views to form a creative hypothesis. Confirm it in a new test.":"Viewing patterns cannot establish this objective. Use them only for creative research.",
+        "Uplift-informed":visits?"Check ranked versus random targeting at equal reach using Criteo visits. Your actual campaign lift remains unknown.":"The Criteo outcome is website visits. It cannot estimate engagement or awareness."
+      };
+      return <article key={strategy}>
+        <h3>{strategy}</h3><p>{guidance[strategy]}</p>
+        <button type="button" disabled={draft.strategy===strategy} onClick={()=>{
+          setDraft(current=>({...current,strategy}));setStatus("Unsaved changes");
+        }}>{draft.strategy===strategy?"Selected":"Use in draft"}</button>
+      </article>;
+    })}</div>
+    <p>{draft.objective==="Awareness"?"Awareness evidence unavailable. Define a recall or awareness measure before testing.":draft.objective==="Engagement"?
+      <a href="/predict">Check a video and explain its predicted long-view probability</a>:
+      <a href="#decision">Compare your visit threshold with the study</a>}</p>
+    <a href="#draft">Return to draft to save</a>
+  </section>
+  <div id="decision"><CampaignDecision campaign={draft} key={id+"-"+draft.objective}/></div>
+  </>;
 }
 export function Simulator() {
-  const [assumptions,setAssumptions]=useState({budget:10000,cpm:150,ctr:2,improvement:30});
+  const [assumptions,setAssumptions]=useState({budget:"",cpm:"",ctr:"",improvement:""});
+  const [source,setSource]=useState("");
   const [name,setName]=useState("");
   const [savedStatus,setSavedStatus]=useState("");
+  const [rows,setRows]=useState([]);
   function saveScenario(){
-    try {localStorage.setItem(SIMS,JSON.stringify([...simulations(),{ name:name||"Unnamed scenario", savedAt:new Date().toISOString(), assumptions }]));setSavedStatus("Scenario saved locally for Performance Analytics.");}
+    try {
+      const next=[...storedList(SIMS),{name:name||"Unnamed scenario", savedAt:new Date().toISOString(), assumptions}];
+      localStorage.setItem(SIMS,JSON.stringify(next));
+      setRows(simulations());setSavedStatus("Scenario saved below in this browser.");
+    }
     catch{setSavedStatus("Could not save the scenario in this browser.");}
   }
-  useEffect(()=>{ const draft=loadDraft(); if(draft){setName(draft.name);setAssumptions(v=>({...v,budget:draft.budget}));} },[]);
-  const result=simulate(assumptions);
+  useEffect(()=>{ setRows(simulations()); const draft=loadDraft(); if(draft){setSource(draft.name);setName(draft.name);setAssumptions(v=>({...v,budget:draft.budget}));} },[]);
+  let result;
+  try {result=simulate(assumptions);} catch {result=null;}
   const names={budget:"Budget (INR)",cpm:"CPM (INR)",ctr:"Baseline CTR (%)",improvement:"Assumed relative CTR improvement (%)"};
-  return <div className="work-grid"><section className="work-panel"><h2>Scenario assumptions</h2>
-    <p>{name ? "Budget loaded from saved draft: "+name : "No saved draft loaded; using adjustable starting assumptions."}</p>
-    {Object.entries(limits).map(([key,[min,max]]) => <label className="work-slider" key={key}>{names[key]}: <output>{assumptions[key]}</output>
-      <input aria-label={names[key]} type="range" min={min} max={max} step={key==="ctr"?0.1:1} value={assumptions[key]}
-        onChange={e=>setAssumptions(v=>({...v,[key]:e.target.valueAsNumber}))}/></label>)}
+  return <><div className="work-grid"><section className="work-panel"><h2>Scenario assumptions</h2>
+    <p>{source ? "Starting budget from saved draft: "+source : "Enter your own hypothetical assumptions to calculate a scenario."}</p>
+    <label className="work-slider">Scenario name (optional)
+      <input type="text" maxLength={80} value={name} onChange={e=>{setName(e.target.value);setSavedStatus("");}}/>
+    </label>
+    {Object.entries(limits).map(([key,[min,max]]) => <label className="work-slider" key={key}>{names[key]} ({min}–{max})
+      <input aria-label={names[key]} type="number" required min={min} max={max} step={key==="ctr"?0.1:1} value={assumptions[key]}
+        onChange={e=>{
+          const value=e.target.value===""?"":e.target.valueAsNumber;
+          setSavedStatus("");setAssumptions(v=>({...v,[key]:value}));
+        }}/></label>)}
   </section><section className="work-panel"><h2>Baseline vs scenario</h2>
     <p className="work-note">Hypothetical only. CTR improvement is your assumption, not a model estimate. This does not place ads.</p>
-    <div className="table-wrap"><table><thead><tr><th scope="col">Metric</th><th scope="col">Baseline</th><th scope="col">Scenario</th></tr></thead><tbody>
+    {!result?<p role="status">Provide all four assumptions within the displayed ranges.</p>:<><div className="table-wrap"><table><thead><tr><th scope="col">Metric</th><th scope="col">Baseline</th><th scope="col">Scenario</th></tr></thead><tbody>
       <tr><th scope="row">Impressions</th><td>{integer.format(result.impressions)}</td><td>{integer.format(result.impressions)}</td></tr>
       <tr><th scope="row">Clicks</th><td>{integer.format(result.baseClicks)}</td><td>{integer.format(result.scenarioClicks)}</td></tr>
       <tr><th scope="row">CTR</th><td>{assumptions.ctr.toFixed(1)}%</td><td>{result.scenarioCtr.toFixed(2)}%</td></tr>
@@ -102,18 +168,28 @@ export function Simulator() {
     </tbody></table></div>
     <p>Impressions = budget ÷ CPM × 1,000. Clicks = impressions × CTR. CPC = budget ÷ clicks.</p>
     <button type="button" onClick={saveScenario}>Save hypothetical scenario</button>
-    <p role="status">{savedStatus}</p><a className="work-action" href="/analytics">View saved scenarios</a>
-  </section></div>;
+    <p role="status">{savedStatus}</p></>}<a className="work-action" href="#saved">View saved scenarios</a>
+  </section></div><Performance rows={rows}/></>;
 }
 
-export function Performance(){
- const [rows,setRows]=useState([]);
- const [since,setSince]=useState("");
- useEffect(()=>setRows(simulations()),[]);
- return <section className="work-panel"><h2>Saved hypothetical scenarios</h2>
- <label>Saved on or after<input type="date" value={since} onChange={e=>setSince(e.target.value)}/></label>
- <p>Scenario assumptions only, not ad delivery. Clicks are estimated and conversions are not estimated.</p>
- {rows.length===0?<p>No saved scenarios. <a href="/simulator">Create one in Simulator</a>.</p>:<div className="table-wrap"><table><thead><tr><th>Scenario</th><th>Saved (UTC)</th><th>Impressions</th><th>Scenario clicks</th><th>CPC</th></tr></thead>
- <tbody>{rows.filter(row=>row.savedAt.slice(0,10)>=since).map((row,i)=>{let r;try{r=simulate(row.assumptions);}catch{return null;}return <tr key={row.savedAt+i}><th scope="row">{row.name}</th><td>{row.savedAt.slice(0,10)}</td><td>{integer.format(r.impressions)}</td><td>{integer.format(r.scenarioClicks)}</td><td>{money.format(r.scenarioCpc)}</td></tr>})}</tbody></table></div>}
- </section>;
+function Performance({rows}) {
+  const [since,setSince]=useState("");
+  const visible=rows.filter(row=>row.savedAt.slice(0,10)>=since);
+  return <section id="saved" className="work-panel">
+    <h2>Saved hypothetical scenarios</h2>
+    <label>Saved on or after (UTC) <input type="date" value={since} onChange={e=>setSince(e.target.value)}/></label>
+    <p>Calculated from saved assumptions. Earlier saves may include defaults. Compare CPC across budgets and compare click counts at equal spend.</p>
+    {!visible.length?<p>No saved scenarios for this period.</p>:<div className="table-wrap"><table>
+      <thead><tr>{["Scenario","Saved (UTC)","Budget","CPM","Base CTR","Relative change","Impressions","Base clicks","Scenario clicks","Scenario CPC"].map(h=><th key={h}>{h}</th>)}</tr></thead>
+      <tbody>{visible.map((row,i)=>{
+        const a=row.assumptions;
+        let r;
+        try{r=simulate(a);}catch{return <tr key={i}><th>{row.name}</th><td colSpan={9}>Unavailable. Check saved assumptions.</td></tr>;}
+        return <tr key={i}><th scope="row">{row.name}</th><td>{row.savedAt.slice(0,10)}</td>
+          <td>{money.format(a.budget)}</td><td>{money.format(a.cpm)}</td><td>{a.ctr}%</td><td>{a.improvement}%</td>
+          <td>{integer.format(r.impressions)}</td><td>{integer.format(r.baseClicks)}</td>
+          <td>{integer.format(r.scenarioClicks)}</td><td>{money.format(r.scenarioCpc)}</td></tr>;
+      })}</tbody>
+    </table></div>}
+  </section>;
 }

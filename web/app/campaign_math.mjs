@@ -1,5 +1,5 @@
 export const strategies = ["Manual", "Behavior-informed", "Uplift-informed"];
-export const defaultDraft = { name: "", category: "", objective: "Website visits", budget: 10000, duration: 14, strategy: "Manual", audienceSegment: "" };
+export const defaultDraft = { name: "", category: "", objective: "Website visits", budget: "", duration: "", strategy: "Manual", audienceSegment: "" };
 export const objectives = ["Website visits", "Awareness", "Engagement"];
 export const limits = { budget: [1000,100000], cpm: [50,500], ctr: [.5,5], improvement: [0,100] };
 function inside(value, bounds) { return Number.isFinite(value) && value >= bounds[0] && value <= bounds[1]; }

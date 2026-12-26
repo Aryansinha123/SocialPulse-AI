@@ -1,5 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
+import Activity from "./activity";
+import ScheduleRecommender from "../reports/schedule_recommender";
 import Workspace from "../workspace";
 import {AudienceHoldout} from "../research-charts";
 
@@ -23,7 +25,7 @@ export default function Page() {
     return () => c.abort();
   }, []);
 
-  const x = result.data;
+  const x = result.state === "ready" ? result.data : null;
 
   return (
     <Workspace
@@ -96,6 +98,8 @@ export default function Page() {
                       <span className="dist-pct">{pct(s.training_mean_features.long_view_rate)}</span>
                     </div>
                   </div>
+                  <p>Use this cohort as a historical reference for a creative test. Validate the result with your own viewers.</p>
+                  <a className="overview-link" href={"/campaigns?cohort="+encodeURIComponent(s.segment_id)}>Review as a draft note</a>
                 </section>
               );
             })}
@@ -112,8 +116,10 @@ export default function Page() {
         </section>
       )}
       <p style={{ marginTop: 18 }}>
-        <a className="work-action" href="/behaviour">Explore aggregate behaviour →</a>
+        <a className="work-action" href="#activity">Explore aggregate behaviour →</a>
       </p>
+      <Activity />
+      <ScheduleRecommender />
     </Workspace>
   );
 }

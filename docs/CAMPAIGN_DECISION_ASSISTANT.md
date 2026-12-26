@@ -6,11 +6,15 @@ This is a private prototype for planning, not ad delivery, a patent claim, or ev
 
 In Campaign Manager, enter a budget in INR, an assumed cost per reached person (INR), and a whole minimum increase in website visits that would be worthwhile. The assistant uses integer paise. Capacity is floor(budget / reach cost); required spend is the cost per person times the exact tested allocation; unused budget is the difference when affordable. These prices are assumptions, not measured Criteo costs.
 
-The installed Criteo export gives one recommendation-eligible allocation: 5% selected on validation, 2,500 assignments in the held-out test. Ranked versus expected random produced an estimated +331.5 visits (pointwise paired 95% interval +189.1 to +453.8), with 2,183 treated and 317 control in the ranked selection. That interval applies to this fixed allocation and frozen model, not to choosing several allocations after seeing the test. Other affordable caps are exploratory. Unaffordable and unsupported plans do not extrapolate. A pilot is suggested where the evidence cannot resolve the threshold.
+Open /campaigns#decision. The older /sandbox bookmark leads here. Copy the editor budget explicitly or enter a separate budget. The visit comparison is independent of the draft strategy, category, duration and cohort note. Enter the minimum relative to equal-size random targeting. Change one input and check again to compare the explanation. Copilot accepts three comma-separated phrases in any order, such as “budget INR [amount], INR [price] per person reached, at least [count] extra website visits”. Replace the brackets. Review the interpreted draft, then confirm to run exactly the manual check. Other objectives, frequency caps, shorthand and unrecognized constraints are rejected.
 
-## Pending Colab step: simultaneous-bound decision mode
+Only the verified campaign-decision pair enables planning. The separate targeting-policy export supplies descriptive pointwise charts only. In the audited decision run, validation ranks 5%, 10%, 20%, 40% in that order. The first cap uses 2,500 of 50,000 eligible assignments. It is the cheapest, so increasing a sufficient budget cannot change the chosen cap. Its simultaneous 95% lower bound is about 201.706 additional visits versus random. The unrounded value must be positive and at least the requested minimum. Both arms need at least 50 assignments and 5 visits in each split. Insufficient support or missing uncertainty blocks a decision. No test-driven substitution is permitted.
 
-Open [evaluate_criteo_campaign_decision_colab.ipynb](../Jupyter%20Notebook/evaluate_criteo_campaign_decision_colab.ipynb) in Colab and run it against the corrected Criteo archive. Keep the following outputs together from the same run:
+The pilot outline compares randomized ad versus no-ad assignment for visits within a fixed window. Ranking requires a separate equal-cap comparison. Sample size and cost require a validated power calculation, baseline risk, minimum effect, error rates, allocation and price. No such calculator is installed. No approved experiment links pre-exposure behaviour, randomized repeated exposure and outcomes for fatigue analysis.
+
+## Installing or replacing the decision evidence
+
+Open [evaluate_criteo_campaign_decision_colab.ipynb](../Jupyter%20Notebook/evaluate_criteo_campaign_decision_colab.ipynb) for provenance. Training requires separate approval. Keep the following outputs together from the same run:
 
 - `criteo-campaign-decision-metrics.json`
 - `criteo-campaign-decision-manifest.json`

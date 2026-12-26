@@ -40,7 +40,7 @@ def run():
         with urlopen(req,timeout=35) as response:
             return json.load(response) if read_json else response.read(262144)
     def pages():
-        for route,marker in (("dashboard","Advertising overview"),("campaigns","Campaign Manager"),("simulator","Campaign Simulator"),("analytics","Performance Analytics"),("reports","Reports"),("models","Model intelligence")):
+        for route,marker in (("dashboard","Advertising overview"),("campaigns","Campaign Manager"),("simulator","Campaign Simulator"),("audiences","Audience Intelligence"),("predict","Video engagement predictor"),("models","Model intelligence")):
             assert marker.lower().encode() in call("/"+route,read_json=False).lower(),route
     def artifacts():
         for route in ("engagement-results","engagement-experiment","uplift-results","audience-results","behaviour-results"):

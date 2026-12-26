@@ -13,7 +13,7 @@ npm.cmd --prefix web ci --ignore-scripts
 .\start_dashboard.ps1
 ```
 
-Open http://127.0.0.1:3000/dashboard and use Model Intelligence, Behaviour, or Audience. Predict defaults to logistic regression, and Explainable AI uses the bundled logistic coefficients. To compare against the optional XGBoost candidate, see [candidate setup](XGBOOST_CANDIDATE.md). The dashboard reads the bundled result pairs. No dataset download, Colab login, or fitting is needed to view these results or make a logistic prediction. A fresh setup downloads dependency packages; it does not download datasets. The Next.js server listens on one loopback port and invokes the local Python process without a second web server.
+Open http://127.0.0.1:3000/ and use Models & reports or Audience insights. Video predictor uses the installed logistic model and explains the same submitted inputs. To compare against the optional XGBoost candidate, see [candidate setup](XGBOOST_CANDIDATE.md). The dashboard reads installed result pairs. Missing evidence is marked unavailable. No dataset download, Colab login, or fitting is needed to view these results or make a logistic prediction. A fresh setup downloads dependency packages; it does not download datasets. The Next.js server listens on one loopback port and invokes the local Python process without a second web server.
 
 ## Notebook and result map
 

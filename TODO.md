@@ -48,7 +48,7 @@ Scope: **2 core datasets**, **2 reference baselines**, and separate tracks for e
 - [x] Added descriptive Behaviour analytics and verified exploratory Audience cohorts. Cohorts can be referenced in a local draft but are not real ad audiences.
 - [x] Verified six Demo Readiness checks: dashboard pages, verified results, prediction/explanation, simulator math, disposable-browser campaign/simulator flow, and the Reports CSV download.
 - [x] Saved the [dashboard metrics inventory](reports/ADINTEL_DASHBOARD_METRICS.md), [full aggregate CSV](reports/adintel_dashboard_metrics.csv), and [dashboard benchmark export](reports/AdIntel-verified-model-metrics.csv).
-- [x] Organized the local project into [Jupyter Notebook](Jupyter%20Notebook/), [docs](docs/), and [reports](reports/). The [notebook guide](notebooks.md) and [Criteo policy handoff](docs/CRITEO_POLICY_COMPARISON.md) point to the local notebooks. See [NEXT_STEPS.md](NEXT_STEPS.md) for the current handoff.
+- [x] Organized the local project into [Jupyter Notebook](Jupyter%20Notebook/), [docs](docs/), and [reports](reports/). The [notebook guide](notebooks.md) and [Criteo policy handoff](docs/CRITEO_POLICY_COMPARISON.md) point to the local notebooks. See the [project roadmap](roadmap.md) for current priorities.
 - [x] Verified the adaptive favicon on the live local dashboard.
 
 ## Optional later

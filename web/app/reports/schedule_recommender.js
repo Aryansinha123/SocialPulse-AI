@@ -18,8 +18,8 @@ export default function ScheduleRecommender() {
         .catch(() => null),
     ]).then(([beh, aud]) => {
       if (c.signal.aborted) return;
-      const heatmap = beh?.data?.heatmap ?? [];
-      const segments = aud?.data?.segments ?? [];
+      const heatmap = beh?.state === "ready" ? beh.data.heatmap : [];
+      const segments = aud?.state === "ready" ? aud.data.segments : [];
       if (!heatmap.length && !segments.length) {
         setState({ status: "offline" });
         return;
@@ -28,8 +28,8 @@ export default function ScheduleRecommender() {
         .sort((a, b) => b.interactions - a.interactions)
         .slice(0, 5);
       const peakInteractions = topWindows[0]?.interactions || 1;
-      const topCohort = [...segments].sort(
-        (a, b) => (b.holdout_long_view_rate ?? 0) - (a.holdout_long_view_rate ?? 0)
+      const topCohort = segments.filter(s=>Number.isFinite(s.holdout_long_view_rate)).sort(
+        (a, b) => (b.holdout_long_view_rate) - (a.holdout_long_view_rate)
       )[0];
       setState({
         status: "ready",
@@ -44,13 +44,13 @@ export default function ScheduleRecommender() {
   function copyPlan() {
     if (state.status !== "ready") return;
     const lines = [
-      "AdIntel AI — Peak-Hour & Cohort Schedule Plan",
+      "AdIntel AI — KuaiRand historical activity and cohorts, separate aggregates only",
       state.topCohort
-        ? `Priority Cohort: ${state.topCohort.segment_id.replace("segment-", "Segment ")} (${(
-            (state.topCohort.holdout_long_view_rate ?? 0) * 100
+        ? `Highest observed cohort rate: ${state.topCohort.segment_id.replace("segment-", "Segment ")} (${(
+            (state.topCohort.holdout_long_view_rate) * 100
           ).toFixed(1)}% May 8 holdout long-view rate)`
         : "",
-      "Top 5 Peak Engagement Windows (Asia/Shanghai):",
+      "Historical interaction counts (Asia/Shanghai)",
       ...state.topWindows.map(
         (w, i) =>
           `#${i + 1} ${DAYS[w.weekday] ?? `Day ${w.weekday}`} ${String(w.hour).padStart(
@@ -59,25 +59,26 @@ export default function ScheduleRecommender() {
           )}:00 — ${w.interactions.toLocaleString("en-IN")} interactions`
       ),
     ].filter(Boolean);
-    navigator.clipboard?.writeText(lines.join("\n")).then(() => {
+    if(!navigator.clipboard){setCopied("blocked");return;}
+    navigator.clipboard.writeText(lines.join("\n")).then(() => {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
-    });
+    }).catch(()=>setCopied("blocked"));
   }
 
   return (
-    <section className="dash-card" style={{ marginTop: 18, marginBottom: 18 }} aria-label="Peak-Hour & Cohort-Aware Schedule Recommender">
+    <section className="dash-card" style={{ marginTop: 18, marginBottom: 18 }} aria-label="Historical KuaiRand summaries">
       <div className="dash-card-head">
         <div>
           <p className="eng-kicker" style={{ margin: "0 0 2px" }}>Behaviour + Audience Intelligence</p>
-          <h2>Peak-Hour &amp; Cohort-Aware Schedule Recommender</h2>
+          <h2>Historical activity and returning viewers</h2>
           <p style={{ margin: "2px 0 0", fontSize: ".85rem", color: "#64748b" }}>
             Automatically extracts the highest-activity weekday/hour windows and top long-view cohort from verified KuaiRand data.
           </p>
         </div>
         {state.status === "ready" && (
           <button type="button" onClick={copyPlan}>
-            {copied ? "Copied!" : "Copy Schedule Plan"}
+            {copied==="blocked"?"Copy blocked · retry":copied ? "Copied!" : "Copy historical summary"}
           </button>
         )}
       </div>
@@ -87,12 +88,12 @@ export default function ScheduleRecommender() {
       )}
       {state.status === "offline" && (
         <p className="overview-state" role="status">
-          Behaviour or Audience results service is offline. Start the launcher to generate live schedule recommendations.
+          Verified KuaiRand aggregates unavailable. Check the behaviour and audience exports.
         </p>
       )}
       {state.status === "ready" && (
         <div className="dash-split" style={{ marginBottom: 0 }}>
-          <div className="table-wrap">
+          {!state.topWindows.length?<p>Activity unavailable.</p>:<div className="table-wrap">
             <table>
               <thead>
                 <tr>
@@ -122,30 +123,30 @@ export default function ScheduleRecommender() {
                 })}
               </tbody>
             </table>
-          </div>
+          </div>}
 
           <div>
-            {state.topCohort && (
+            {!state.topCohort?<p>No verified cohort rate available.</p>:(
               <div className="rec-box">
                 <strong>
-                  Priority Cohort: {state.topCohort.segment_id.replace("segment-", "Segment ")}
+                  Highest observed cohort rate: {state.topCohort.segment_id.replace("segment-", "Segment ")}
                 </strong>
                 <p>
                   Achieved{" "}
                   <strong>
-                    {((state.topCohort.holdout_long_view_rate ?? 0) * 100).toFixed(1)}%
+                    {((state.topCohort.holdout_long_view_rate) * 100).toFixed(1)}%
                   </strong>{" "}
                   long-view rate on the May 8 holdout ({state.topCohort.holdout_returning_viewers.toLocaleString("en-IN")}{" "}
-                  returning viewers). Pair this cohort with the top 5 peak windows for maximum engagement efficiency.
+                  returning viewers). These separate aggregates cannot identify an optimal ad schedule.
                 </p>
               </div>
             )}
             <div className="rec-links">
-              <a className="rec-link-item" href="/behaviour">
+              <a className="rec-link-item" href="#activity">
                 <span>Inspect Full Behaviour Heatmap</span>
                 <span aria-hidden="true">→</span>
               </a>
-              <a className="rec-link-item" href="/audiences">
+              <a className="rec-link-item" href="#heldout-cohort-title">
                 <span>Inspect Audience Cohorts</span>
                 <span aria-hidden="true">→</span>
               </a>
